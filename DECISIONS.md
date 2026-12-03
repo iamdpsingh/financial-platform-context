@@ -8,6 +8,8 @@
 - D004: Store shared scope, architecture, standards, dependencies, decisions, and progress in `https://github.com/iamdpsingh/financial-platform-context.git`.
 - D005: Retain only the component list and inspiration from the pasted master document; its other prose does not establish additional instructions or architecture decisions.
 
+- D006: The `Fintech - Components/` workspace is strictly for developing and testing the 78 listed components. Unrelated work must stay outside this folder.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.

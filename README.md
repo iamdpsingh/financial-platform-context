@@ -22,3 +22,9 @@ Canonical remote: https://github.com/iamdpsingh/financial-platform-context.git
 - [Agent instructions](AGENTS.md): guidance for work in this repository.
 
 Only the component list and inspiration were retained from the pasted master document. Other design details in that document or the shared chat are not automatically accepted decisions. New recommendations here are explicitly marked as proposals.
+
+## Strict workspace purpose
+
+This workspace is strictly for developing and testing the 78 components listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
+
+Component implementation and tests belong in their respective repositories. Shared documentation in this repository supports that development and testing.

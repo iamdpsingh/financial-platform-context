@@ -12,3 +12,5 @@ As of 2026-12-03:
 The registry's “Not started” status describes this workspace setup; it does not assert that no related work exists elsewhere.
 
 Update this file with verified work and limitations. Git history records publication of the context itself.
+
+- Recorded the strict workspace scope in the local parent AGENTS.md and shared context.

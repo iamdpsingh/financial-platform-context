@@ -19,3 +19,9 @@ Read README.md, MASTER_SCOPE.md, COMPONENT_REGISTRY.md, DECISIONS.md, and PROGRE
 ## Record keeping
 
 Update the registry when repository mappings or dependencies are verified. Record decisions and actual progress without inventing results or inferring a technology stack from inspiration platforms.
+
+## Strict workspace purpose
+
+This workspace is strictly for developing and testing the 78 components listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
+
+Component implementation and tests belong in their respective repositories. Shared documentation in this repository supports that development and testing.
