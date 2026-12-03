@@ -1,6 +1,6 @@
 # Progress
 
-As of 2026-12-03 (Asia/Kolkata): **10/78 components completed for documented local v0.1 release scope; 68 not started.** The actual ten-component workflow passed locally and in pinned CI. Full platform integration and production deployment remain separate milestones.
+As of 2026-12-03 (Asia/Kolkata): **20/78 components completed for documented local v0.1 scope; 58 not started.** Actual twenty-component verification passed locally and in pinned CI. Broader feature coverage/platform integration and production deployment remain separate milestones.
 
 ## Completed components
 
@@ -16,8 +16,18 @@ As of 2026-12-03 (Asia/Kolkata): **10/78 components completed for documented loc
 | 69 | [Real-Time Event Processing](https://github.com/iamdpsingh/real-time-event-processing) | 16 | 93.91% |
 | 73 | [AI Model Serving](https://github.com/iamdpsingh/ai-model-serving) | 23 | 95.07% |
 | 74 | [Multi-Agent Orchestration](https://github.com/iamdpsingh/multi-agent-orchestration) | 23 | 93.42% |
+| 17 | [Financial Filing Intelligence](https://github.com/iamdpsingh/financial-filing-intelligence) | 17 | 100.00% |
+| 16 | [Corporate Fundamental Analysis](https://github.com/iamdpsingh/corporate-fundamental-analysis) | 12 | 100.00% |
+| 18 | [Insider Cluster-Buy Radar](https://github.com/iamdpsingh/insider-cluster-buy-radar) | 8 | 100.00% |
+| 19 | [Institutional Holding Intelligence](https://github.com/iamdpsingh/institutional-holding-intelligence) | 12 | 99.63% |
+| 20 | [Earnings Call Intelligence](https://github.com/iamdpsingh/earnings-call-intelligence) | 11 | 100.00% |
+| 21 | [Earnings Call Stress Detector](https://github.com/iamdpsingh/earnings-call-stress-detector) | 9 | 98.72% |
+| 22 | [Financial Valuation Engine](https://github.com/iamdpsingh/financial-valuation-engine) | 12 | 100.00% |
+| 25 | [Equity Market Intelligence](https://github.com/iamdpsingh/equity-market-intelligence) | 15 | 99.43% |
+| 26 | [Commodity Intelligence](https://github.com/iamdpsingh/commodity-intelligence) | 16 | 99.37% |
+| 27 | [Fixed Income Intelligence](https://github.com/iamdpsingh/fixed-income-intelligence) | 14 | 98.95% |
 
-**337 tests recorded across ten suites: 275 from the previous batch plus 62 newly rerun tests.** Exact revisions, repository links, scope and evidence are in COMPONENT_REGISTRY.md, the [previous batch](docs/verification/seven-component-batch/REPORT.md) and the [new batch report](docs/verification/next-three-components/REPORT.md).
+**463 tests recorded across twenty suites: the prior 337 plus 126 new passing tests.** Only the new ten full suites were rerun in this batch; actual integration also re-exercised the prior ten-component workflow. The [new report](docs/verification/research-ten-components/REPORT.md) and COMPONENT_REGISTRY.md preserve exact revisions, commands, results, scope and limitations.
 
 ## Verified behavior
 
@@ -34,10 +44,18 @@ As of 2026-12-03 (Asia/Kolkata): **10/78 components completed for documented loc
 - Component 74: capability denial and malicious input, bounded plans/calls/costs, process termination, worker fencing/restart, stable operation keys, partial retry receipts and workflow deduplication.
 - The new actual ten-component local and pinned-CI workflow passes, including deliberate event redelivery without duplicate workflow, successful inference or publication.
 
+## New research/market release behavior
+
+- 17/16/22: immutable cited XBRL, knowledge-gated amendments, statement ratios, fiscal/currency comparison guards, explicit FCFF DCF/peer selection/sensitivity. The actual adapter preserves source citations and independent expected values.
+- 18/19: purchase-only insider windows, independent-owner thresholds and explicit USD convention; 13F value units, amendment modes, issuer mapping, completeness-aware missing positions and share splits.
+- 20/21: explicit speaker/section segmentation, cited lexical/negation signals, manually aligned PCM measurements and descriptive same-speaker baselines. Automatic forced alignment, general sentiment accuracy and human stress/deception validation are not included.
+- 25/26/27: raw equity actions/sessions/gross returns, negative commodity prices/compatible units/explicit rolls, regular fixed-rate bond cash flows/price-yield/risk/curve conventions.
+- All ten new repositories passed local tests, actual CLI smoke, declared benchmarks, audits/builds and Python 3.12/3.13 CI. Actual twenty-component verification passed locally and in pinned CI. The bounded SEC subset excludes NSE/BSE/general document formats; supplied observations are not a live vendor feed.
+
 ## Publication and scope
 
-All ten component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
+All twenty completed component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
 
 ## Next
 
-Component 17 — Financial Filing Intelligence. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.
+Component 28 — Derivatives Analytics. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.

@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-03",
+  "new_tests": 126,
+  "recorded_suite_total": 463,
+  "context_visibility": "PRIVATE",
+  "components": [
+    {
+      "id": 17,
+      "name": "Financial Filing Intelligence",
+      "slug": "financial-filing-intelligence",
+      "domain": "Corporate and Investment Intelligence",
+      "tests": 17,
+      "coverage": "100.00",
+      "commit": "5fb5926d3488312d7b9716e53460574d616e0376",
+      "tested_source": "e21b9d27ebc42850115c02dacac65c8581e8124b",
+      "repository": "https://github.com/iamdpsingh/financial-filing-intelligence",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136401836,
+        "headSha": "5fb5926d3488312d7b9716e53460574d616e0376",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/financial-filing-intelligence/actions/runs/47136401836"
+      },
+      "dependencies": "Standalone SEC-oriented numeric XML ledger; cited adapter into 16 verified",
+      "benchmark": {
+        "component_id": 17,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 46.957,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "Corporate Fundamental Analysis",
+      "slug": "corporate-fundamental-analysis",
+      "domain": "Corporate and Investment Intelligence",
+      "tests": 12,
+      "coverage": "100.00",
+      "commit": "5b05ec54a9279d3e614c6e9b42b210b1dc208d1d",
+      "tested_source": "e5900951e9c6d5024003b467b027de6f1d0650d5",
+      "repository": "https://github.com/iamdpsingh/corporate-fundamental-analysis",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136426321,
+        "headSha": "5b05ec54a9279d3e614c6e9b42b210b1dc208d1d",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/corporate-fundamental-analysis/actions/runs/47136426321"
+      },
+      "dependencies": "Standalone normalized statements; optional cited 17 input and historical FCFF handoff to 22 verified",
+      "benchmark": {
+        "component_id": 16,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 7.832,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Insider Cluster-Buy Radar",
+      "slug": "insider-cluster-buy-radar",
+      "domain": "Corporate and Investment Intelligence",
+      "tests": 8,
+      "coverage": "100.00",
+      "commit": "c7007f5d64adee10bd748c87f7a7e1eb8b2d72a3",
+      "tested_source": "e1c39445a8977bd7ab2e2d644d34730b91ab08a5",
+      "repository": "https://github.com/iamdpsingh/insider-cluster-buy-radar",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136677137,
+        "headSha": "c7007f5d64adee10bd748c87f7a7e1eb8b2d72a3",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/insider-cluster-buy-radar/actions/runs/47136677137"
+      },
+      "dependencies": "Standalone Form 4 XML ledger and deterministic cluster rules",
+      "benchmark": {
+        "component_id": 18,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 49.131,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "Institutional Holding Intelligence",
+      "slug": "institutional-holding-intelligence",
+      "domain": "Corporate and Investment Intelligence",
+      "tests": 12,
+      "coverage": "99.63",
+      "commit": "32458dcbe618c20f80c49c5a003249b02bb25bef",
+      "tested_source": "f895d357731a7891b68dfe3179911d54ac119393",
+      "repository": "https://github.com/iamdpsingh/institutional-holding-intelligence",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136480036,
+        "headSha": "32458dcbe618c20f80c49c5a003249b02bb25bef",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/institutional-holding-intelligence/actions/runs/47136480036"
+      },
+      "dependencies": "Standalone 13F XML ledger; explicit issuer map/split assumptions required",
+      "benchmark": {
+        "component_id": 19,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 46.965,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Earnings Call Intelligence",
+      "slug": "earnings-call-intelligence",
+      "domain": "Corporate and Investment Intelligence",
+      "tests": 11,
+      "coverage": "100.00",
+      "commit": "b5b3aa36983fd098cf1b54f23a7734067138263e",
+      "tested_source": "2adcd5e3458bd85cd6db5a1ea269ac97570bf5d3",
+      "repository": "https://github.com/iamdpsingh/earnings-call-intelligence",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136513379,
+        "headSha": "b5b3aa36983fd098cf1b54f23a7734067138263e",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/earnings-call-intelligence/actions/runs/47136513379"
+      },
+      "dependencies": "Standalone English transcript interchange; cited text handoff to 21 verified",
+      "benchmark": {
+        "component_id": 20,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 3.226,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "Earnings Call Stress Detector",
+      "slug": "earnings-call-stress-detector",
+      "domain": "Corporate and Investment Intelligence",
+      "tests": 9,
+      "coverage": "98.72",
+      "commit": "f9926e60b393e72ef8d602b4554eb9c1c4996498",
+      "tested_source": "7a63c202418c6ca2640e1b30b99f3e74dffd66fe",
+      "repository": "https://github.com/iamdpsingh/earnings-call-stress-detector",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136544123,
+        "headSha": "f9926e60b393e72ef8d602b4554eb9c1c4996498",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/earnings-call-stress-detector/actions/runs/47136544123"
+      },
+      "dependencies": "Standalone authorized PCM files and operator alignment; optional 20 text/speaker handoff verified",
+      "benchmark": {
+        "component_id": 21,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 161.215,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "Financial Valuation Engine",
+      "slug": "financial-valuation-engine",
+      "domain": "Corporate and Investment Intelligence",
+      "tests": 12,
+      "coverage": "100.00",
+      "commit": "6410c8e5d47783875fb83c17229dcbeb7d915fc4",
+      "tested_source": "3c1c1bd1bc3632cf6ea613b14fc1eece8cea4bd5",
+      "repository": "https://github.com/iamdpsingh/financial-valuation-engine",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136576479,
+        "headSha": "6410c8e5d47783875fb83c17229dcbeb7d915fc4",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/financial-valuation-engine/actions/runs/47136576479"
+      },
+      "dependencies": "Standalone explicit assumptions; 17\u219216\u219222 cited calculation path verified",
+      "benchmark": {
+        "component_id": 22,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 0.893,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "name": "Equity Market Intelligence",
+      "slug": "equity-market-intelligence",
+      "domain": "Market Intelligence",
+      "tests": 15,
+      "coverage": "99.43",
+      "commit": "ebe9d3e9fba68fe916a94ffa2207fe1942836e2c",
+      "tested_source": "fdf5681a177dbca977d2636f95522e145ec03854",
+      "repository": "https://github.com/iamdpsingh/equity-market-intelligence",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136603885,
+        "headSha": "ebe9d3e9fba68fe916a94ffa2207fe1942836e2c",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/equity-market-intelligence/actions/runs/47136603885"
+      },
+      "dependencies": "Standalone raw bars, explicit actions/calendar; no live feed",
+      "benchmark": {
+        "component_id": 25,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 4.443,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 26,
+      "name": "Commodity Intelligence",
+      "slug": "commodity-intelligence",
+      "domain": "Market Intelligence",
+      "tests": 16,
+      "coverage": "99.37",
+      "commit": "853d249cd0b83c53835c13d3912655396c57fd69",
+      "tested_source": "e74d97b4b82fa36c95e98ed3dea8294c9037a9d8",
+      "repository": "https://github.com/iamdpsingh/commodity-intelligence",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136627193,
+        "headSha": "853d249cd0b83c53835c13d3912655396c57fd69",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/commodity-intelligence/actions/runs/47136627193"
+      },
+      "dependencies": "Standalone contract observations and explicit roll/unit policies; no live feed",
+      "benchmark": {
+        "component_id": 26,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 4.314,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "name": "Fixed Income Intelligence",
+      "slug": "fixed-income-intelligence",
+      "domain": "Market Intelligence",
+      "tests": 14,
+      "coverage": "98.95",
+      "commit": "0c9cba43f1fb8fb74a6b4b1e72f1ef92a59257a4",
+      "tested_source": "c2a7876fc8e0d8adbfc153f7622c89e65e192411",
+      "repository": "https://github.com/iamdpsingh/fixed-income-intelligence",
+      "visibility": "PUBLIC",
+      "license": "mit",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47136823504,
+        "headSha": "0c9cba43f1fb8fb74a6b4b1e72f1ef92a59257a4",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/fixed-income-intelligence/actions/runs/47136823504"
+      },
+      "dependencies": "Standalone regular fixed-rate cash flows and explicit curve; twenty-component verification host",
+      "benchmark": {
+        "component_id": 27,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+        "elapsed_ms": 1.851,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    }
+  ]
+}

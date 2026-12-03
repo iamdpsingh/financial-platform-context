@@ -32,7 +32,7 @@ Component implementation and tests belong in their respective repositories. Shar
 
 ## Current implementation status
 
-**10/78 local v0.1 releases completed:** 75, 76, 77, 68, 71, 70, 72, 69, 73 and 74. The other 68 components are not started. [Registry](COMPONENT_REGISTRY.md) records repository URLs, tested commits and evidence. [Latest batch verification](docs/verification/next-three-components/REPORT.md) records 62 new passing tests and the real ten-component local/pinned-CI workflow. The ten recorded suites total 337 tests. Next is 17 — Financial Filing Intelligence.
+**20/78 local v0.1 releases completed:** ten foundation and ten research/market components. The other 58 components are not started. [Registry](COMPONENT_REGISTRY.md) records every public URL, tested source and evidence. [Latest batch](docs/verification/research-ten-components/REPORT.md) records 126 new passing tests and actual twenty-component local/pinned-CI verification, with scoped format/model limitations. Recorded suites total 463 tests. Next is 28 — Derivatives Analytics.
 
 ## Owner and license
 
