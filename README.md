@@ -32,7 +32,7 @@ Component implementation and tests belong in their respective repositories. Shar
 
 ## Current implementation status
 
-**60/78 local v0.1 releases completed:** the prior forty plus twenty execution, portfolio and risk components. The other 18 are not started. [Registry](COMPONENT_REGISTRY.md) records public URLs, tested sources and evidence. [Latest batch](docs/verification/execution-twenty-components/REPORT.md) records 170 new tests and actual sixty-component local/pinned-CI scenarios. Recorded suites total 827 tests; full master functionality, empirical validity and production deployment remain separate. Next: 62 — Economic Scenario Simulator.
+**63/78 local v0.1 releases completed:** the prior sixty plus Economic Scenario Simulator (62), Stress Testing Engine (63) and Systemic Risk Intelligence (55). The other 15 are not started. [Registry](COMPONENT_REGISTRY.md) records public URLs, tested sources and evidence. [Latest batch](docs/verification/stress-three-components/REPORT.md) records 64 new tests and actual sixty-three-component local/pinned-CI scenarios. Recorded suites total 891 tests; full master functionality, empirical validity and production deployment remain separate. Next: 67 — Model and Strategy Experimentation Lab.
 
 ## Owner and license
 

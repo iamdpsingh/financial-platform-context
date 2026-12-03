@@ -1,6 +1,6 @@
 # Progress
 
-As of 2026-12-03 (Asia/Kolkata): **60/78 documented local v0.1 scopes completed; 18 not started.** Actual sixty-component verification passed locally and in pinned CI. Broader functionality, empirical validity and production deployment remain separate milestones.
+As of 2026-12-03 (Asia/Kolkata): **63/78 documented local v0.1 scopes completed; 15 not started.** Actual sixty-three-component verification passed locally and in pinned CI. Broader functionality, empirical validity and production deployment remain separate milestones.
 
 ## Completed components
 
@@ -66,8 +66,11 @@ As of 2026-12-03 (Asia/Kolkata): **60/78 documented local v0.1 scopes completed;
 | 57 | [Performance Attribution](https://github.com/iamdpsingh/performance-attribution) | 8 | 100.00% |
 | 59 | [Automated Risk Enforcement](https://github.com/iamdpsingh/automated-risk-enforcement) | 9 | 98.66% |
 | 58 | [Prop Firm Intelligence](https://github.com/iamdpsingh/prop-firm-intelligence) | 10 | 100.00% |
+| 62 | [Economic Scenario Simulator](https://github.com/iamdpsingh/economic-scenario-simulator) | 23 | 100.00% |
+| 63 | [Stress Testing Engine](https://github.com/iamdpsingh/stress-testing-engine) | 20 | 99.02% |
+| 55 | [Systemic Risk Intelligence](https://github.com/iamdpsingh/systemic-risk-intelligence) | 21 | 100.00% |
 
-**827 tests recorded across sixty suites: the prior 657 plus 170 new passing tests.** Only the new twenty full suites were rerun this batch; actual integration re-exercises the earlier forty scenarios. [Latest evidence](docs/verification/execution-twenty-components/REPORT.md) records exact source/evidence/CI commits and scope limits.
+**891 tests recorded across 63 suites: the prior 827 plus 64 new passing tests.** Only the new three full suites were rerun this batch; actual integration re-exercises the earlier sixty scenarios. [Latest evidence](docs/verification/stress-three-components/REPORT.md) records source/evidence/CI commits and scope limits.
 
 ## Verified behavior
 
@@ -108,10 +111,17 @@ As of 2026-12-03 (Asia/Kolkata): **60/78 documented local v0.1 scopes completed;
 - 59/58: simulation reservations with atomic partial/full exposure settlement and latched kill rules; hypothetical prop-firm rules with explicit sampled daily-reset conventions.
 - All twenty matrices passed on Python 3.12/3.13. Component 58 pins 59 siblings and runs the actual sixty-component workflow, including inventory/cash/fee conservation and failure guards. See the latest report for supported/deferred contracts.
 
+## Scenario, stress and systemic-risk release behavior
+
+- 62: supplied economic/geopolitical drivers, explicit additive/relative factor mappings, lags, severity scales, source availability gates and rejection of out-of-bounds paths.
+- 63: supplied full-factor portfolio sensitivities, Taylor curvature, simultaneous issuer losses, partial liquidation assumptions, signed accounting, strategy attribution and NAV shortfalls. Strategy execution and calibrated loss probabilities are separate work.
+- 55: supplied creditor claims and fixed LGDs, finite synchronous default cascades, unobserved-link warnings and single-node baseline reruns. No payment-clearing/funding/fire-sale model or real-world systemic classification is claimed.
+- All three exact-HEAD Python 3.12/3.13 matrices and component 55's 62-sibling pinned integration passed. Actual 62→63→55 transfer preserves explicit units and the supplied book-loss-to-capital-buffer assumption. The previous sixty-component verification also runs.
+
 ## Publication and scope
 
-All sixty completed component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
+All 63 completed component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
 
 ## Next
 
-Component 62 — Economic Scenario Simulator. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.
+Component 67 — Model and Strategy Experimentation Lab. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.
