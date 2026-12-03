@@ -28,4 +28,8 @@ The authoritative scope preserves all 78 original IDs/names, nine domains, five 
 
 ## Publication and license policy
 
-All 78 component repositories and the central context repository are to be public, with the MIT License and verified owner/profile attribution. Applied to the existing component 75 and central context repositories; the remaining repositories inherit this rule when created.
+All 78 component repositories are to be public and the central context repository private, with the MIT License and verified owner/profile attribution. Applied to the existing component 75 and central context repositories; the remaining repositories inherit this rule when created.
+
+## Requested regression retest — component 75
+
+Retested source `696093d265ac740f3038e6057f618bdad3142aed`: 79 tests passed, no warnings, 98.14% coverage; lint, formatting, real loopback smoke, local performance budgets, package build, and third-party advisory scan passed. Fresh evidence: https://github.com/iamdpsingh/security-and-access-management/blob/main/docs/retests/2026-12-03/REPORT.md. No source changes were needed. The retest gate is satisfied before beginning component 76.

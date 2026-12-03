@@ -32,4 +32,4 @@ When a component is built, tested, and completed, save its verified repository U
 
 ## Public repositories and licensing
 
-Follow PUBLICATION_POLICY.md. All 78 component repositories and this central context repository must be public. Every repository needs the MIT LICENSE with Dhruv Pratap Singh’s owner/profile attribution and a README owner/license section. Verify the repository URL, visibility, and detected license when publishing.
+Follow PUBLICATION_POLICY.md. All 78 component repositories must be public; this central context repository must remain private. Every repository needs the MIT LICENSE with Dhruv Pratap Singh’s owner/profile attribution and a README owner/license section. Verify the repository URL, visibility, and detected license when publishing.

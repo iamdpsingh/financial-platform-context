@@ -16,7 +16,9 @@
 
 - D009: Begin sequential component implementation with 75 (Security and Access Management). Its first release uses a standalone local Python/FastAPI/SQLite service with Argon2id passwords, opaque revocable sessions, scoped role grants, and Fernet-encrypted secrets. These are component-specific implementation choices, not a platform-wide stack decision.
 
-- D010: Publish all 78 component repositories and the central context repository publicly. Apply the MIT License and Dhruv Pratap Singh owner attribution with verified GitHub, LinkedIn, and portfolio links. See PUBLICATION_POLICY.md.
+- D010 (visibility superseded by D011): Previously publish all 78 component repositories and the central context repository publicly. Apply the MIT License and Dhruv Pratap Singh owner attribution with verified GitHub, LinkedIn, and portfolio links. See PUBLICATION_POLICY.md.
+
+- D011: Keep `financial-platform-context` private and all 78 component repositories public. This supersedes D010’s visibility choice for the central repository; MIT licensing and owner attribution remain in effect. Retest component 75 before proceeding to component 76.
 
 ## Pending proposals
 

@@ -43,3 +43,7 @@ Owned and maintained by **Dhruv Pratap Singh**.
 - [Portfolio](https://iamdpsingh.vercel.app/)
 
 Licensed under the [MIT License](LICENSE). Owner and profile details are informational attribution, not extra license conditions. Third-party dependencies retain their own licenses.
+
+## Repository visibility
+
+This central context repository is **private**. The 78 component repositories are **public**. See PUBLICATION_POLICY.md for the standing rule.
