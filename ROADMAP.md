@@ -2,7 +2,7 @@
 
 Created 2026-12-03. Scope: develop all 78 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-Status: planning checklist only; 0/78 components implemented or tested in this workspace. This task creates the list; it does not create 78 repositories or claim application tests have run.
+Status: 1/78 components completed for its documented local release scope: component 75, version 0.1. The remaining 77 components are not started. Completion evidence and repository links are in COMPONENT_REGISTRY.md; production deployment and platform integration are separate milestones.
 
 ## How to use this list
 
@@ -36,7 +36,7 @@ A component is ready for integration only when its agreed build scope is runnabl
 
 ## Component build and test list
 
-Both checkboxes start unchecked: **Build** means agreed implementation scope is complete; **Test** means the relevant acceptance evidence has passed and been recorded. The tests below are component-specific starting points in addition to the common testing checklist.
+Checkboxes are updated only from recorded evidence: **Build** means agreed implementation scope is complete; **Test** means the relevant acceptance evidence has passed and been recorded. The tests below are component-specific starting points in addition to the common testing checklist.
 
 ### Phase 1: Shared foundations (10 components)
 
@@ -44,8 +44,8 @@ Establish independently testable access, audit, observability, data, model, and 
 
 #### 01. Component 75 — Security and Access Management
 
-- [ ] **Build:** Implement identity, roles, resource permissions, and secret access boundaries.
-- [ ] **Test:** Verify denied access, expired credentials, cross-user isolation, and secret redaction.
+- [x] **Build:** Implement identity, roles, resource permissions, and secret access boundaries. Completed for version 0.1 local scope; see registry and security limits.
+- [x] **Test:** Verify denied access, expired credentials, cross-user isolation, and secret redaction. 79 tests passed; 98.14% local statement coverage; Linux CI passed on Python 3.12 and 3.13.
 
 #### 02. Component 76 — Audit and Governance
 

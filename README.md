@@ -28,3 +28,7 @@ Only the component list and inspiration were retained from the pasted master doc
 This workspace is strictly for developing and testing the 78 components listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
 
 Component implementation and tests belong in their respective repositories. Shared documentation in this repository supports that development and testing.
+
+## Current implementation status
+
+1/78 local component releases completed: [75 — Security and Access Management](https://github.com/iamdpsingh/security-and-access-management), version 0.1. [Registry](COMPONENT_REGISTRY.md) records its tested revision and evidence. The other 77 components are not started. Platform integration and production readiness are tracked separately.

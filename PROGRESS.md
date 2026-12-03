@@ -1,20 +1,27 @@
 # Progress
 
-As of 2026-12-03:
+As of 2026-12-03 (Asia/Kolkata): **1 of 78 components completed for its documented local release scope; 77 not started.** No platform integration or production deployment is complete.
 
-- Read the shared conversation and user-provided master list.
-- Preserved all 78 component IDs, names, functionality, and nine domains.
-- Recorded the five professional inspiration platforms and the `ath-quant-desk` concept.
-- Created the shared context documentation and initial registry.
-- No component implementation has started in this workspace.
-- Component repository names and locations remain unassigned; dependencies remain unvalidated. ROADMAP.md now proposes a build sequence for all 78 components.
+## Completed — component 75, Security and Access Management, v0.1
 
-The registry's “Not started” status describes this workspace setup; it does not assert that no related work exists elsewhere.
+- Repository: https://github.com/iamdpsingh/security-and-access-management (private).
+- Tested published revision: `50fab1c7c4300d0392e032dacec201a7227cac60`.
+- Functionality: one-time local bootstrap, users and account state, Argon2id passwords, revocable opaque sessions with idle/absolute expiry, scoped role grants, encrypted secret lifecycle, login throttling, local security events, strict redacted inputs, and bounded request bodies.
+- Local tests: 79 passed, no warnings, 98.14% statement coverage; declared 95% minimum met.
+- Verification: lint, formatting, real CLI/server loopback smoke test, concurrent writes, restart persistence, package build, and dependency advisory check passed. No known vulnerabilities reported for scanned third-party dependencies; local application logic is not certified by that scan.
+- CI: Python 3.12 and 3.13 on Linux passed at the published revision: https://github.com/iamdpsingh/security-and-access-management/actions/runs/47071845754.
+- Evidence, commands, environment, benchmark measurements, and limitations: https://github.com/iamdpsingh/security-and-access-management/blob/50fab1c7c4300d0392e032dacec201a7227cac60/docs/TEST_REPORT.md.
+- Local benchmark p95: login 14.039 ms; sequential authorized secret reads 1.359 ms; four-worker reads 10.931 ms. These are small in-process baseline measurements, not production capacity claims.
+- No external component runtime dependency for this version. Audit export to 76 and telemetry integration with 77 are pending.
 
-Update this file with verified work and limitations. Git history records publication of the context itself.
+## Scope limits
 
-- Recorded the strict workspace scope in the local parent AGENTS.md and shared context.
+This is a single-host local implementation. MFA/SSO, service identities, managed keys/rotation, recovery, distributed controls, and production deployment are outside its version 0.1 acceptance scope. See its SECURITY.md and specification. The registry records this scoped release completion explicitly.
 
-- Created a 78-component build-and-test checklist in seven proposed phases. Each component has distinct implementation and verification tasks; no application tests have run.
+## Next in sequence
 
-- Added the completion-record workflow and registry fields for component repository links, tested revisions, completion dates, and test evidence. All 78 components remain Not started.
+Component 76 — Audit and Governance. Begin with research, requirements, boundaries, and acceptance criteria; then implement and test in its own repository. Do not mark it started or completed from this planning entry.
+
+## Shared context already established
+
+The authoritative scope preserves all 78 original IDs/names, nine domains, five professional platform inspirations, and the `ath-quant-desk` concept. ROADMAP.md contains individual build-and-test checklists. The parent workspace is strictly for these components and their testing. Every completed component must have its verified repository link, tested revision, completion date, and evidence saved in COMPONENT_REGISTRY.md.

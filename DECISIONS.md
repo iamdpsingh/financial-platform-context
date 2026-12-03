@@ -14,10 +14,12 @@
 
 - D008: Save each completed component’s verified repository link in the central component registry, together with its tested revision, completion date, and test evidence.
 
+- D009: Begin sequential component implementation with 75 (Security and Access Management). Its first release uses a standalone local Python/FastAPI/SQLite service with Argon2id passwords, opaque revocable sessions, scoped role grants, and Fernet-encrypted secrets. These are component-specific implementation choices, not a platform-wide stack decision.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.
 - P002: Choose a shared-context distribution mechanism for component repositories.
-- P003: ROADMAP.md proposes seven build phases, starting with component 75. Validate component dependencies and select its repository name and detailed development plan before implementation.
+- P003: ROADMAP.md proposes seven build phases. Component 75 is the first implementation; component 76 is next in sequence. Validate each next component’s boundaries, dependencies, repository name, and plan before implementing it.
 
 For future decisions, record status, date, rationale, evidence, alternatives, and affected component IDs. Do not promote a proposal to a confirmed decision without supporting user direction or an authorized implementation decision.

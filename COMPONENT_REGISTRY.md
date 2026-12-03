@@ -1,6 +1,6 @@
 # Component Registry
 
-IDs, names, and domains come from MASTER_SCOPE.md. Repository names and dependencies have not been assigned or validated. “TBD” indicates unknown, not no dependencies. Status applies to this workspace.
+IDs, names, and domains come from MASTER_SCOPE.md. Repository mappings and dependencies are recorded as components are implemented; unassigned entries remain TBD. “TBD” indicates unknown, not no dependencies. Status applies to this workspace.
 
 | ID | Component | Domain | Repository URL | Dependencies | Status | Tested commit/release | Completed on | Test evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ IDs, names, and domains come from MASTER_SCOPE.md. Repository names and dependen
 | 72 | Point-in-Time Data Management | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
 | 73 | AI Model Serving | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
 | 74 | Multi-Agent Orchestration | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
-| 75 | Security and Access Management | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 75 | Security and Access Management | Shared Engineering Infrastructure | [Repository](https://github.com/iamdpsingh/security-and-access-management) | None for v0.1 standalone; 76/77 integration pending | Completed (v0.1 local scope) | [50fab1c](https://github.com/iamdpsingh/security-and-access-management/commit/50fab1c7c4300d0392e032dacec201a7227cac60) | 2026-12-03 | [Report](https://github.com/iamdpsingh/security-and-access-management/blob/50fab1c7c4300d0392e032dacec201a7227cac60/docs/TEST_REPORT.md), [CI](https://github.com/iamdpsingh/security-and-access-management/actions/runs/47071845754) |
 | 76 | Audit and Governance | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
 | 77 | System Observability | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
 | 78 | Intelligence Command Centre | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
@@ -88,3 +88,7 @@ IDs, names, and domains come from MASTER_SCOPE.md. Repository names and dependen
 When a component is built, tested, and completed, save its verified repository URL in COMPONENT_REGISTRY.md in this central context repository. Record the tested commit or release, completion date, and a link to test evidence before marking it Completed. Update PROGRESS.md and its ROADMAP.md checkboxes to match, and commit and push the context changes.
 
 Repository URLs may be recorded earlier when verified. A URL alone does not establish completion. Keep unknown values as TBD; never invent links, commit IDs, dates, or test results. Test evidence must identify the tested revision and actual results. Completion dates use YYYY-MM-DD.
+
+## Release completion versus platform integration
+
+Component 75 is complete for its documented version 0.1 local scope, with 79 passing tests and 98.14% local statement coverage plus successful Linux CI on Python 3.12 and 3.13. This does not mean production identity-provider readiness or completed integration with the other components. See the linked specification and security limits.
