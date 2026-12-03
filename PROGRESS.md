@@ -4,7 +4,7 @@ As of 2026-12-03 (Asia/Kolkata): **1 of 78 components completed for its document
 
 ## Completed — component 75, Security and Access Management, v0.1
 
-- Repository: https://github.com/iamdpsingh/security-and-access-management (private).
+- Repository: https://github.com/iamdpsingh/security-and-access-management (public).
 - Tested published revision: `50fab1c7c4300d0392e032dacec201a7227cac60`.
 - Functionality: one-time local bootstrap, users and account state, Argon2id passwords, revocable opaque sessions with idle/absolute expiry, scoped role grants, encrypted secret lifecycle, login throttling, local security events, strict redacted inputs, and bounded request bodies.
 - Local tests: 79 passed, no warnings, 98.14% statement coverage; declared 95% minimum met.
@@ -25,3 +25,7 @@ Component 76 — Audit and Governance. Begin with research, requirements, bounda
 ## Shared context already established
 
 The authoritative scope preserves all 78 original IDs/names, nine domains, five professional platform inspirations, and the `ath-quant-desk` concept. ROADMAP.md contains individual build-and-test checklists. The parent workspace is strictly for these components and their testing. Every completed component must have its verified repository link, tested revision, completion date, and evidence saved in COMPONENT_REGISTRY.md.
+
+## Publication and license policy
+
+All 78 component repositories and the central context repository are to be public, with the MIT License and verified owner/profile attribution. Applied to the existing component 75 and central context repositories; the remaining repositories inherit this rule when created.

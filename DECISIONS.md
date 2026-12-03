@@ -16,6 +16,8 @@
 
 - D009: Begin sequential component implementation with 75 (Security and Access Management). Its first release uses a standalone local Python/FastAPI/SQLite service with Argon2id passwords, opaque revocable sessions, scoped role grants, and Fernet-encrypted secrets. These are component-specific implementation choices, not a platform-wide stack decision.
 
+- D010: Publish all 78 component repositories and the central context repository publicly. Apply the MIT License and Dhruv Pratap Singh owner attribution with verified GitHub, LinkedIn, and portfolio links. See PUBLICATION_POLICY.md.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.

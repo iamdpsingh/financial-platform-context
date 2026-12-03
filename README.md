@@ -20,6 +20,7 @@ Canonical remote: https://github.com/iamdpsingh/financial-platform-context.git
 - [Decisions](DECISIONS.md): confirmed decisions and pending proposals.
 - [Progress](PROGRESS.md): evidence-based development status.
 - [Agent instructions](AGENTS.md): guidance for work in this repository.
+- [Publication policy](PUBLICATION_POLICY.md): public repository visibility, MIT licensing, and owner attribution for all components.
 
 Only the component list and inspiration were retained from the pasted master document. Other design details in that document or the shared chat are not automatically accepted decisions. New recommendations here are explicitly marked as proposals.
 
@@ -32,3 +33,13 @@ Component implementation and tests belong in their respective repositories. Shar
 ## Current implementation status
 
 1/78 local component releases completed: [75 — Security and Access Management](https://github.com/iamdpsingh/security-and-access-management), version 0.1. [Registry](COMPONENT_REGISTRY.md) records its tested revision and evidence. The other 77 components are not started. Platform integration and production readiness are tracked separately.
+
+## Owner and license
+
+Owned and maintained by **Dhruv Pratap Singh**.
+
+- [GitHub](https://github.com/iamdpsingh)
+- [LinkedIn](https://in.linkedin.com/in/dhruvpratapsingh30)
+- [Portfolio](https://iamdpsingh.vercel.app/)
+
+Licensed under the [MIT License](LICENSE). Owner and profile details are informational attribution, not extra license conditions. Third-party dependencies retain their own licenses.

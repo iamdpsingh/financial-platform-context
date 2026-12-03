@@ -29,3 +29,7 @@ Component implementation and tests belong in their respective repositories. Shar
 ## Component completion records
 
 When a component is built, tested, and completed, save its verified repository URL in COMPONENT_REGISTRY.md in this central context repository. Record the tested commit or release, completion date, and a link to test evidence before marking it Completed. Update PROGRESS.md and its ROADMAP.md checkboxes to match, and commit and push the context changes.
+
+## Public repositories and licensing
+
+Follow PUBLICATION_POLICY.md. All 78 component repositories and this central context repository must be public. Every repository needs the MIT LICENSE with Dhruv Pratap Singh’s owner/profile attribution and a README owner/license section. Verify the repository URL, visibility, and detected license when publishing.
