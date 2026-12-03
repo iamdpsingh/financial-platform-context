@@ -16,7 +16,7 @@ Canonical remote: https://github.com/iamdpsingh/financial-platform-context.git
 - [Architecture](ARCHITECTURE.md): confirmed boundaries and open design questions.
 - [Engineering standards](ENGINEERING_STANDARDS.md) and [security standards](SECURITY_STANDARDS.md): proposed baselines.
 - [Integration standards](INTEGRATION_STANDARDS.md): proposed contract practices and context distribution options.
-- [Roadmap](ROADMAP.md): current next steps; no component build order selected.
+- [Roadmap](ROADMAP.md): all 78 components with a proposed build order and individual build-and-test checklists.
 - [Decisions](DECISIONS.md): confirmed decisions and pending proposals.
 - [Progress](PROGRESS.md): evidence-based development status.
 - [Agent instructions](AGENTS.md): guidance for work in this repository.

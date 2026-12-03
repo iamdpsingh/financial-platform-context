@@ -10,10 +10,12 @@
 
 - D006: The `Fintech - Components/` workspace is strictly for developing and testing the 78 listed components. Unrelated work must stay outside this folder.
 
+- D007: Maintain a from-scratch build-and-test list covering all 78 components, as requested by the user.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.
 - P002: Choose a shared-context distribution mechanism for component repositories.
-- P003: Select the first component, its repository name, and its development plan.
+- P003: ROADMAP.md proposes seven build phases, starting with component 75. Validate component dependencies and select its repository name and detailed development plan before implementation.
 
 For future decisions, record status, date, rationale, evidence, alternatives, and affected component IDs. Do not promote a proposal to a confirmed decision without supporting user direction or an authorized implementation decision.

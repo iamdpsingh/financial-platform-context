@@ -1,12 +1,469 @@
-# Roadmap
+# Roadmap — Build and Test All 78 Components
 
-Status: initial context established; development sequence undecided.
+Created 2026-12-03. Scope: develop all 78 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-1. Maintain the authoritative 78-component scope and inspiration.
-2. Select the first component with the user.
-3. Research its problem, requirements, sources, constraints, and interfaces.
-4. Record its repository mapping and evidence-backed dependencies.
-5. Implement and validate that component in its separate repository when assigned.
-6. Update shared decisions and progress as work produces evidence.
+Status: planning checklist only; 0/78 components implemented or tested in this workspace. This task creates the list; it does not create 78 repositories or claim application tests have run.
 
-This sequence is a proposed workflow, not a dependency ordering of the 78 components. No component repositories, implementation milestones, deadlines, or releases are claimed by this roadmap.
+## How to use this list
+
+The build sequence below is a proposed engineering order, not a researched or approved dependency graph. Keep the original component IDs unchanged. Sequence numbers indicate when to start; component IDs identify what to build. Validate dependencies during each component's research and record confirmed relationships in COMPONENT_REGISTRY.md.
+
+Each component remains a separate repository and independently runnable system. Use contract fixtures or test doubles for unavailable dependencies; replace them with real integration tests when both sides exist. An entire earlier phase need not be deployed to start an independent component. Technology stacks, repository names, data vendors, numerical tolerances, performance budgets, and evaluation thresholds must be selected for each component before implementing it.
+
+“From scratch” means a new component codebase with its own requirements, implementation, and tests. Established libraries may be used with documented purpose and licensing; rewriting databases, cryptography, or standard numerical algorithms is not a requirement.
+
+## Build checklist — apply to every component
+
+1. Identify the real problem, users, inputs, outputs, scope boundaries, and non-goals.
+2. Research primary sources and comparable systems; establish data availability, rights, cost, and limitations.
+3. Write requirements, measurable acceptance criteria, interfaces, and failure behavior.
+4. Create its separate repository with README.md, AGENTS.md, source, tests, configuration examples, and decision records.
+5. Implement a runnable end-to-end capability from input through output, followed by the remaining agreed scope.
+6. Document operation, configuration, dependencies, integration contracts, limitations, and reproducible demonstration steps.
+
+## Testing checklist — apply to every component
+
+1. Test core logic with independent expected results, annotated data, reference calculations, or invariants.
+2. Test invalid, missing, duplicate, stale, and boundary inputs relevant to that component.
+3. Run standalone end-to-end and persistence/restart checks where applicable.
+4. Test access controls, sensitive-data handling, and externally supplied content according to the component's trust boundaries.
+5. Test producer/consumer contracts and real integrations when available; disclose test doubles.
+6. Measure relevant performance under a documented workload and environment; define pass criteria first.
+7. For models and strategies, use time-appropriate held-out evaluation, baselines, and uncertainty; model quality is separate from software correctness.
+8. Save exact commands, pinned inputs/configuration, environment, commit, results, and limitations. Configure suitable repeatable CI checks. Do not mark a box from planned tests alone.
+
+A component is ready for integration only when its agreed build scope is runnable, applicable acceptance tests pass, failures and recovery have been assessed, results are recorded, and documentation supports independent reproduction. A passing build does not establish trading profitability or model validity.
+
+## Component build and test list
+
+Both checkboxes start unchecked: **Build** means agreed implementation scope is complete; **Test** means the relevant acceptance evidence has passed and been recorded. The tests below are component-specific starting points in addition to the common testing checklist.
+
+### Phase 1: Shared foundations (10 components)
+
+Establish independently testable access, audit, observability, data, model, and orchestration capabilities. Use small fixtures and dummy models/tasks for independent validation.
+
+#### 01. Component 75 — Security and Access Management
+
+- [ ] **Build:** Implement identity, roles, resource permissions, and secret access boundaries.
+- [ ] **Test:** Verify denied access, expired credentials, cross-user isolation, and secret redaction.
+
+#### 02. Component 76 — Audit and Governance
+
+- [ ] **Build:** Implement audit events, provenance records, and decision history.
+- [ ] **Test:** Verify missing-event detection, attribution, tamper detection, and lineage reconstruction.
+
+#### 03. Component 77 — System Observability
+
+- [ ] **Build:** Implement metrics, structured logs, traces, alerts, and health checks.
+- [ ] **Test:** Inject failures and verify alert delivery, trace continuity, redaction, and bounded telemetry overhead.
+
+#### 04. Component 68 — Financial Data Ingestion
+
+- [ ] **Build:** Implement source adapters, normalization, checkpoints, retries, and raw capture.
+- [ ] **Test:** Verify malformed input, rate limits, duplicates, source outages, and restart from checkpoints.
+
+#### 05. Component 71 — Data Quality and Reconciliation
+
+- [ ] **Build:** Implement schema, completeness, freshness, uniqueness, and reconciliation checks.
+- [ ] **Test:** Use known bad datasets to verify detection, quarantine, false positives, and reconciliation totals.
+
+#### 06. Component 70 — Financial Data Lakehouse
+
+- [ ] **Build:** Implement raw and curated storage, metadata, partitioning, and versioned datasets.
+- [ ] **Test:** Verify round-trip accuracy, schema changes, interrupted writes, access control, and restore.
+
+#### 07. Component 72 — Point-in-Time Data Management
+
+- [ ] **Build:** Implement event, publication, ingestion, and revision times with as-of queries.
+- [ ] **Test:** Verify that later corrections and late arrivals never appear in earlier as-of results.
+
+#### 08. Component 69 — Real-Time Event Processing
+
+- [ ] **Build:** Implement event contracts, processing state, replay, and error handling.
+- [ ] **Test:** Verify duplicate and out-of-order events, backpressure, replay, crash recovery, and declared delivery semantics.
+
+#### 09. Component 73 — AI Model Serving
+
+- [ ] **Build:** Implement versioned model loading, inference interfaces, rollout, and rollback.
+- [ ] **Test:** Verify known-input outputs, incompatible artifacts, timeouts, rollback, and reproducibility.
+
+#### 10. Component 74 — Multi-Agent Orchestration
+
+- [ ] **Build:** Implement agent task state, tool permissions, budgets, and retry controls.
+- [ ] **Test:** Verify prohibited tool calls, malicious source instructions, loops, timeouts, and resumable execution.
+
+### Phase 2: Core financial data and analysis (16 components)
+
+Build source-backed financial and economic components with independently checked calculations and annotated datasets.
+
+#### 11. Component 17 — Financial Filing Intelligence
+
+- [ ] **Build:** Implement disclosure acquisition, document versioning, extraction, and cited facts.
+- [ ] **Test:** Compare extracts with annotated filings; verify amendments, units, dates, tables, and duplicate disclosures.
+
+#### 12. Component 16 — Corporate Fundamental Analysis
+
+- [ ] **Build:** Implement statement normalization, financial ratios, and company-period comparisons.
+- [ ] **Test:** Compare calculations with hand-worked statements; verify missing fields, restatements, currencies, and fiscal calendars.
+
+#### 13. Component 18 — Insider Cluster-Buy Radar
+
+- [ ] **Build:** Implement insider transaction normalization and configurable cluster rules.
+- [ ] **Test:** Verify purchases versus grants or sales, amendments, duplicate reports, reporting delays, and time-window boundaries.
+
+#### 14. Component 19 — Institutional Holding Intelligence
+
+- [ ] **Build:** Implement institution and issuer mapping plus holding-change calculations.
+- [ ] **Test:** Verify amended reports, split adjustments, delayed disclosure, missing positions, and issuer identity changes.
+
+#### 15. Component 20 — Earnings Call Intelligence
+
+- [ ] **Build:** Implement transcript ingestion, speaker segmentation, topic extraction, and cited sentiment.
+- [ ] **Test:** Evaluate annotated transcripts, speaker errors, unsupported claims, negation, and missing sections.
+
+#### 16. Component 21 — Earnings Call Stress Detector
+
+- [ ] **Build:** Implement audio alignment and exploratory vocal and linguistic feature extraction.
+- [ ] **Test:** Evaluate noisy audio, speaker confounds, repeatability, and held-out validity; do not equate stress with deception or predictive returns.
+
+#### 17. Component 22 — Financial Valuation Engine
+
+- [ ] **Build:** Implement explicit valuation assumptions, cash-flow models, comparable selection, and sensitivity analysis.
+- [ ] **Test:** Verify hand-worked valuations, discount periods, terminal assumptions, currency consistency, and invalid inputs.
+
+#### 18. Component 25 — Equity Market Intelligence
+
+- [ ] **Build:** Implement equity prices, volumes, corporate actions, sectors, and performance calculations.
+- [ ] **Test:** Verify splits, dividends, delistings, session boundaries, missing bars, and adjusted versus raw series.
+
+#### 19. Component 26 — Commodity Intelligence
+
+- [ ] **Build:** Implement commodity prices, units, contracts, and continuous-series policies.
+- [ ] **Test:** Verify contract rolls, unit conversions, negative prices, expiry, and missing observations.
+
+#### 20. Component 27 — Fixed Income Intelligence
+
+- [ ] **Build:** Implement bond cash flows, yields, curve representation, and rate sensitivities.
+- [ ] **Test:** Compare with known cash-flow examples; verify day counts, accrued interest, settlement, and negative yields.
+
+#### 21. Component 28 — Derivatives Analytics
+
+- [ ] **Build:** Implement explicitly scoped options and futures pricing, sensitivities, and implied volatility.
+- [ ] **Test:** Verify pricing identities where applicable, limiting cases, numerical convergence, and invalid market inputs.
+
+#### 22. Component 12 — Currency Intelligence
+
+- [ ] **Build:** Implement currency pairs, conversion, reference timestamps, and FX exposure calculations.
+- [ ] **Test:** Verify quote inversion, cross rates, rounding, stale quotes, and multi-currency totals.
+
+#### 23. Component 10 — Macroeconomic Intelligence
+
+- [ ] **Build:** Implement macro series ingestion, units, vintages, and release calendars.
+- [ ] **Test:** Verify revisions, seasonal adjustments, frequency conversion, missing releases, and historical availability.
+
+#### 24. Component 11 — Monetary Policy Intelligence
+
+- [ ] **Build:** Implement central-bank decisions, rate histories, statements, and policy-event records.
+- [ ] **Test:** Verify announcement versus effective dates, time zones, revisions, and cited statement extraction.
+
+#### 25. Component 13 — Personal Inflation Tracker
+
+- [ ] **Build:** Implement receipt extraction, item matching, basket calculations, and CPI comparison.
+- [ ] **Test:** Compare annotated receipts and hand-worked baskets; verify quantity changes, substitutions, missing items, and image privacy.
+
+#### 26. Component 15 — Global Economic Observatory
+
+- [ ] **Build:** Implement comparable country indicators and a country-comparison interface.
+- [ ] **Test:** Verify incompatible definitions, currencies, base years, missing countries, and timestamp alignment.
+
+### Phase 3: Global and derived intelligence (16 components)
+
+Build derived analysis on available data while keeping evidence, time availability, uncertainty, and forecast accountability explicit.
+
+#### 27. Component 01 — Global News Intelligence
+
+- [ ] **Build:** Implement news acquisition, deduplication, entity tagging, and event classification.
+- [ ] **Test:** Evaluate labeled stories, syndicated duplicates, corrections, timestamps, source outages, and language coverage.
+
+#### 28. Component 02 — Geopolitical Intelligence
+
+- [ ] **Build:** Implement geopolitical event records with entities, locations, timelines, and evidence.
+- [ ] **Test:** Verify entity ambiguity, contested reports, chronology, source citations, and uncertain classifications.
+
+#### 29. Component 06 — Regulatory Intelligence
+
+- [ ] **Build:** Implement regulatory source tracking, document differences, and jurisdiction tagging.
+- [ ] **Test:** Verify amendments, withdrawn notices, effective versus publication dates, duplicate alerts, and source traceability.
+
+#### 30. Component 07 — Alternative Data Intelligence
+
+- [ ] **Build:** Implement selected alternative-data adapters, provenance, normalization, and coverage tracking.
+- [ ] **Test:** Verify licensing assumptions, missingness, geographic bias, timestamp leakage, and source changes.
+
+#### 31. Component 08 — Financial News Verification
+
+- [ ] **Build:** Implement claim extraction, source comparison, contradiction tracking, and uncertainty labels.
+- [ ] **Test:** Evaluate corroborated, false, contradictory, and unresolved examples; verify citation fidelity and safe abstention.
+
+#### 32. Component 09 — Financial Knowledge Graph
+
+- [ ] **Build:** Implement entity resolution, typed relationships, provenance, and temporal graph queries.
+- [ ] **Test:** Verify identity collisions, duplicate edges, historical queries, conflicting evidence, and reproducible graph updates.
+
+#### 33. Component 05 — Supply Chain Intelligence
+
+- [ ] **Build:** Implement supplier-customer links, exposure paths, evidence, and coverage limitations.
+- [ ] **Test:** Verify known graph fixtures, cycles, time-valid links, unknown suppliers, and unsupported relationship rejection.
+
+#### 34. Component 03 — Global Event Impact Engine
+
+- [ ] **Build:** Implement evidence-linked event-to-asset impact hypotheses and scenario paths.
+- [ ] **Test:** Verify temporal ordering, traceable assumptions, contradictory evidence, and separation of association from causal claims.
+
+#### 35. Component 04 — Global Economic Contagion Engine
+
+- [ ] **Build:** Implement explicitly parameterized cross-country shock propagation.
+- [ ] **Test:** Verify zero-shock behavior, conservation constraints where defined, cycles, sensitivity, and documented model limits.
+
+#### 36. Component 14 — Economic Forecasting
+
+- [ ] **Build:** Implement versioned economic forecasts, baseline models, and uncertainty intervals.
+- [ ] **Test:** Use vintage-aware rolling evaluation; verify leakage prevention, baseline comparison, and interval coverage.
+
+#### 37. Component 29 — Cross-Asset Intelligence
+
+- [ ] **Build:** Implement aligned cross-asset returns, dependence measures, and exposure relationships.
+- [ ] **Test:** Verify trading-calendar alignment, currency normalization, lag choices, missing data, and unstable correlations.
+
+#### 38. Component 30 — Market Regime Detection
+
+- [ ] **Build:** Implement defined market-state features, detection, and state history.
+- [ ] **Test:** Verify online versus retrospectively revised labels, stability, transition lag, and time-separated evaluation.
+
+#### 39. Component 31 — Market Sentiment Intelligence
+
+- [ ] **Build:** Implement entity-aware sentiment aggregation with source and time attribution.
+- [ ] **Test:** Evaluate labeled finance text, negation, duplicate stories, source bias, drift, and future-information leakage.
+
+#### 40. Component 66 — Prediction Accountability System
+
+- [ ] **Build:** Implement timestamped forecast registration, immutable versions, outcomes, and scoring.
+- [ ] **Test:** Verify preregistration, no silent edits, horizon maturity, outcome revisions, scoring, and missing outcomes.
+
+#### 41. Component 23 — Bull vs. Bear AI Debate
+
+- [ ] **Build:** Implement evidence-grounded opposing arguments and a separate evaluation procedure.
+- [ ] **Test:** Verify citations, unsupported assertions, balanced evidence access, judge consistency, and prompt-injection resistance.
+
+#### 42. Component 24 — Financial Research Report Generator
+
+- [ ] **Build:** Implement report templates, source citations, calculations, and reproducible generation.
+- [ ] **Test:** Verify numeric claims against source records, broken citations, stale facts, conflicting evidence, and regeneration.
+
+### Phase 4: Exchange, replay, accounting, and backtesting (10 components)
+
+Establish deterministic order and accounting behavior before connecting strategy execution. Keep matching policy in 41 and book state management in 42.
+
+#### 43. Component 42 — Limit Order Book
+
+- [ ] **Build:** Implement a standalone order-book state model, order changes, and snapshots.
+- [ ] **Test:** Verify sorted levels, cancellations, partial quantity updates, duplicate IDs, and quantity conservation.
+
+#### 44. Component 41 — Stock Exchange Matching Engine
+
+- [ ] **Build:** Implement deterministic price-time matching against a defined order-book contract.
+- [ ] **Test:** Verify priority, partial fills, market and limit orders, cancellations, replay determinism, and value/quantity invariants.
+
+#### 45. Component 43 — Market Data Distribution
+
+- [ ] **Build:** Implement snapshots, sequenced market updates, subscriptions, and resynchronization.
+- [ ] **Test:** Verify sequence gaps, dropped or duplicated messages, slow consumers, reconnects, and snapshot consistency.
+
+#### 46. Component 32 — Market Microstructure Analytics
+
+- [ ] **Build:** Implement spreads, depth, liquidity, order-flow measures, and execution-quality analysis.
+- [ ] **Test:** Compare hand-worked books; verify locked or crossed states, missing updates, and timestamp alignment.
+
+#### 47. Component 44 — Order Management System
+
+- [ ] **Build:** Implement order lifecycle states, validation, submission, cancellation, and durable state.
+- [ ] **Test:** Verify illegal transitions, retries, duplicate acknowledgements, cancel/fill races, and restart recovery.
+
+#### 48. Component 49 — Transaction Cost Simulator
+
+- [ ] **Build:** Implement configurable fees, spreads, slippage, and market-impact assumptions.
+- [ ] **Test:** Verify zero-cost cases, fee schedules, buys versus sells, sensitivity, and no double counting.
+
+#### 49. Component 61 — Historical Market Replay
+
+- [ ] **Build:** Implement historical event ordering, replay clock, speed control, and checkpoints.
+- [ ] **Test:** Verify ordering, clock boundaries, deterministic reruns, missing events, and resume equivalence.
+
+#### 50. Component 47 — Backtesting Engine
+
+- [ ] **Build:** Implement historical strategy execution, accounting, costs, and event scheduling.
+- [ ] **Test:** Compare small hand-worked strategies; verify look-ahead, survivorship bias, corporate actions, costs, and repeatability.
+
+#### 51. Component 51 — Portfolio Management System
+
+- [ ] **Build:** Implement holdings, cash, positions, valuations, and a transaction ledger.
+- [ ] **Test:** Verify cash and position conservation, FX, corporate actions, valuation dates, and restart reconciliation.
+
+#### 52. Component 50 — Trade Reconciliation System
+
+- [ ] **Build:** Implement matching between orders, fills, positions, cash, and external statements.
+- [ ] **Test:** Seed missing, duplicate, late, and mismatched records; verify break detection and idempotent resolution.
+
+### Phase 5: Portfolio risk and simulation (11 components)
+
+Build and verify risk calculations, portfolio constraints, scenario behavior, and deterministic enforcement before executing automated strategies.
+
+#### 53. Component 64 — Monte Carlo Simulation
+
+- [ ] **Build:** Implement seeded stochastic simulation, scenario outputs, and uncertainty summaries.
+- [ ] **Test:** Verify known distributions, convergence, seed reproducibility, numerical stability, and tail sampling limits.
+
+#### 54. Component 53 — Portfolio Exposure Intelligence
+
+- [ ] **Build:** Implement country, sector, currency, asset, and look-through exposures.
+- [ ] **Test:** Verify aggregate totals, shorts, derivatives mapping, missing classifications, and double-count prevention.
+
+#### 55. Component 54 — Financial Risk Management
+
+- [ ] **Build:** Implement scoped market, liquidity, concentration, and counterparty risk measures.
+- [ ] **Test:** Compare reference portfolios; verify sensitivities, missing risk factors, stress behavior, and model limitations.
+
+#### 56. Component 52 — Portfolio Optimization Engine
+
+- [ ] **Build:** Implement objectives, constraints, portfolio construction, and infeasibility reporting.
+- [ ] **Test:** Verify constraints, degenerate covariance inputs, infeasible problems, turnover, and simple analytical cases.
+
+#### 57. Component 56 — Capital and Margin Management
+
+- [ ] **Build:** Implement versioned capital, leverage, and margin rules for a selected simulation venue.
+- [ ] **Test:** Verify threshold boundaries, currency conversion, rule changes, collateral changes, and deficit handling.
+
+#### 58. Component 57 — Performance Attribution
+
+- [ ] **Build:** Implement benchmark-relative return decomposition and attribution reconciliation.
+- [ ] **Test:** Verify contributions sum within defined tolerance; cover fees, FX, cash flows, and multi-period linking.
+
+#### 59. Component 59 — Automated Risk Enforcement
+
+- [ ] **Build:** Implement deterministic pre-trade limits, circuit breakers, and kill-switch state.
+- [ ] **Test:** Verify stale data, breaches, concurrent orders, disconnections, fail-closed behavior, and controlled reset.
+
+#### 60. Component 58 — Prop Firm Intelligence
+
+- [ ] **Build:** Implement versioned prop-challenge rule models and simulated outcome evaluation.
+- [ ] **Test:** Verify daily versus total drawdown, reset time zones, equity/balance rules, fees, and changed rule versions.
+
+#### 61. Component 62 — Economic Scenario Simulator
+
+- [ ] **Build:** Implement configurable economic and geopolitical shocks with explicit assumptions.
+- [ ] **Test:** Verify baseline identity, shock mapping, sensitivity, invalid combinations, and reproducible scenarios.
+
+#### 62. Component 63 — Stress Testing Engine
+
+- [ ] **Build:** Implement historical and hypothetical stress application to portfolios and strategies.
+- [ ] **Test:** Verify reference shocks, correlated failures, liquidity assumptions, stressed accounting, and missing exposures.
+
+#### 63. Component 55 — Systemic Risk Intelligence
+
+- [ ] **Build:** Implement institution or market networks and explicitly modeled contagion channels.
+- [ ] **Test:** Verify disconnected graphs, cycle behavior, shock sensitivity, missing links, and no unsupported systemic-risk claims.
+
+### Phase 6: Quantitative research and simulated execution (13 components)
+
+Build reproducible strategy research and independent validation, then connect execution only to simulation and paper environments.
+
+#### 64. Component 67 — Model and Strategy Experimentation Lab
+
+- [ ] **Build:** Implement experiment configuration, dataset snapshots, artifact tracking, and reproducible runs.
+- [ ] **Test:** Verify reruns from pinned inputs, isolated experiments, failed-run capture, and artifact integrity.
+
+#### 65. Component 39 — Strategy Registry
+
+- [ ] **Build:** Implement versioned strategy specifications, artifacts, evidence, and lifecycle states.
+- [ ] **Test:** Verify immutable versions, provenance, invalid promotion rejection, rollback, and access control.
+
+#### 66. Component 33 — Strategy Scout
+
+- [ ] **Build:** Implement hypothesis discovery from available evidence with documented assumptions.
+- [ ] **Test:** Verify deduplication, evidence traceability, novelty criteria, and no future-data access.
+
+#### 67. Component 34 — Strategy Designer
+
+- [ ] **Build:** Implement a formal strategy specification with signals, universe, timing, costs, and risk rules.
+- [ ] **Test:** Verify ambiguity detection, executable specification checks, unsupported features, and required fields.
+
+#### 68. Component 35 — Strategy Analyst
+
+- [ ] **Build:** Implement strategy-logic review, assumption checks, and evidence assessment.
+- [ ] **Test:** Use seeded flawed hypotheses to verify leakage, data-snooping, cost, and reasoning problem detection.
+
+#### 69. Component 36 — Strategy Builder
+
+- [ ] **Build:** Implement strategy generation or construction from the formal specification.
+- [ ] **Test:** Verify signal timing, order quantities, reproducible builds, specification conformance, and safe execution isolation.
+
+#### 70. Component 37 — Strategy Verifier
+
+- [ ] **Build:** Implement independent audits of strategy code, order traces, and accounting.
+- [ ] **Test:** Verify detection of seeded implementation faults, unauthorized actions, trace gaps, and mismatched execution.
+
+#### 71. Component 38 — Quantitative Validator
+
+- [ ] **Build:** Implement independent out-of-sample evaluation, baseline comparisons, and statistical diagnostics.
+- [ ] **Test:** Verify untouched holdouts, multiple-testing controls, uncertainty, leakage detection, and reproducible results.
+
+#### 72. Component 45 — Execution Management System
+
+- [ ] **Build:** Implement execution scheduling, venue adapters, and execution-quality tracking in simulation.
+- [ ] **Test:** Verify adapter failures, partial fills, retries, stale quotes, risk rejection, and cost measurement.
+
+#### 73. Component 48 — Paper Trading Engine
+
+- [ ] **Build:** Implement simulated broker fills, balances, positions, and delayed market responses.
+- [ ] **Test:** Verify latency, fees, partial fills, disconnects, reconciliation, and reproducible simulation assumptions.
+
+#### 74. Component 46 — Algorithmic Trading Engine
+
+- [ ] **Build:** Implement validated strategy scheduling, order generation, and runtime control.
+- [ ] **Test:** Verify replayed signals, pre-trade risk enforcement, restart state, kill switches, and simulation-only routing.
+
+#### 75. Component 65 — Strategy Incubation System
+
+- [ ] **Build:** Implement research-to-paper evaluation stages and evidence-based promotion gates.
+- [ ] **Test:** Verify failed validation blocks promotion, stale evidence expires, rollback works, and no accidental live deployment.
+
+#### 76. Component 40 — Head of Desk
+
+- [ ] **Build:** Implement research coordination, task allocation, budgets, and consolidated reporting.
+- [ ] **Test:** Verify handoffs, permissions, stalled agents, conflicting results, retries, and decisions linked to evidence.
+
+### Phase 7: Integrated simulation and command centre (2 components)
+
+Validate broader simulation and unified workflows against the independently tested component contracts. No live trading or public deployment is implied.
+
+#### 77. Component 60 — Financial Digital Twin
+
+- [ ] **Build:** Implement interacting simulated participants, market mechanics, and configurable scenarios.
+- [ ] **Test:** Verify deterministic seeds, accounting invariants, calibrated stylized facts, sensitivity, and explicit realism limits.
+
+#### 78. Component 78 — Intelligence Command Centre
+
+- [ ] **Build:** Implement a unified interface consuming the selected component contracts and health states.
+- [ ] **Test:** Verify permission isolation, stale data indicators, degraded services, end-to-end workflows, and usability/accessibility.
+
+## Integration verification after component tests
+
+Use a separate verification record for each integrated workflow, identifying every component version and dataset used. These are integration milestones, not additional components or repositories.
+
+- Data workflow: source ingestion → quality checks → storage → point-in-time retrieval → downstream intelligence; verify revisions, provenance, replay, and outage recovery.
+- Research workflow: evidence → hypothesis → specification → implementation → audit → independent validation → registry; verify reproducibility and rejection of invalid strategies.
+- Simulated trading workflow: validated strategy → risk enforcement → order management/execution → paper broker or simulated exchange → portfolio ledger → reconciliation; verify costs, fills, rejection, kill switches, and restart recovery.
+- Scenario workflow: economic shock → market/portfolio exposure → stress results → attributed report; verify consistent assumptions and traceable calculations.
+- Command centre workflow: authenticated user → authorized component data and actions → audit trail; verify permissions, stale-data handling, partial outages, and recovery.
+
+Keep component release status separate from workflow integration status. Live trading, financial transactions, production deployment, and public exposure require their own task authorization.
