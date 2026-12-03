@@ -32,7 +32,7 @@ Component implementation and tests belong in their respective repositories. Shar
 
 ## Current implementation status
 
-**40/78 local v0.1 releases completed:** the prior twenty foundation/research components plus twenty intelligence/economic/market components. The other 38 are not started. [Registry](COMPONENT_REGISTRY.md) records public URLs, tested source and evidence. [Latest batch](docs/verification/intelligence-twenty-components/REPORT.md) records 194 new tests and actual forty-component local/pinned-CI scenarios. Recorded suites total 657 tests; empirical/production validity and full feature coverage remain separate. Next: 23 — Bull vs. Bear AI Debate.
+**60/78 local v0.1 releases completed:** the prior forty plus twenty execution, portfolio and risk components. The other 18 are not started. [Registry](COMPONENT_REGISTRY.md) records public URLs, tested sources and evidence. [Latest batch](docs/verification/execution-twenty-components/REPORT.md) records 170 new tests and actual sixty-component local/pinned-CI scenarios. Recorded suites total 827 tests; full master functionality, empirical validity and production deployment remain separate. Next: 62 — Economic Scenario Simulator.
 
 ## Owner and license
 

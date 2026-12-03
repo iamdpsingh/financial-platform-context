@@ -1,6 +1,6 @@
 # Progress
 
-As of 2026-12-03 (Asia/Kolkata): **40/78 documented local v0.1 scopes completed; 38 not started.** Actual forty-component verification passed locally and in pinned CI. Broader feature/platform coverage, empirical model validity and production deployment remain separate milestones.
+As of 2026-12-03 (Asia/Kolkata): **60/78 documented local v0.1 scopes completed; 18 not started.** Actual sixty-component verification passed locally and in pinned CI. Broader functionality, empirical validity and production deployment remain separate milestones.
 
 ## Completed components
 
@@ -46,8 +46,28 @@ As of 2026-12-03 (Asia/Kolkata): **40/78 documented local v0.1 scopes completed;
 | 30 | [Market Regime Detection](https://github.com/iamdpsingh/market-regime-detection) | 7 | 100.00% |
 | 31 | [Market Sentiment Intelligence](https://github.com/iamdpsingh/market-sentiment-intelligence) | 8 | 100.00% |
 | 66 | [Prediction Accountability System](https://github.com/iamdpsingh/prediction-accountability-system) | 8 | 99.22% |
+| 23 | [Bull vs. Bear AI Debate](https://github.com/iamdpsingh/bull-vs-bear-ai-debate) | 11 | 100.00% |
+| 24 | [Financial Research Report Generator](https://github.com/iamdpsingh/financial-research-report-generator) | 13 | 99.35% |
+| 42 | [Limit Order Book](https://github.com/iamdpsingh/limit-order-book) | 6 | 99.12% |
+| 41 | [Stock Exchange Matching Engine](https://github.com/iamdpsingh/stock-exchange-matching-engine) | 7 | 98.50% |
+| 43 | [Market Data Distribution](https://github.com/iamdpsingh/market-data-distribution) | 6 | 99.53% |
+| 32 | [Market Microstructure Analytics](https://github.com/iamdpsingh/market-microstructure-analytics) | 8 | 100.00% |
+| 44 | [Order Management System](https://github.com/iamdpsingh/order-management-system) | 7 | 99.13% |
+| 49 | [Transaction Cost Simulator](https://github.com/iamdpsingh/transaction-cost-simulator) | 9 | 100.00% |
+| 61 | [Historical Market Replay](https://github.com/iamdpsingh/historical-market-replay) | 10 | 99.55% |
+| 47 | [Backtesting Engine](https://github.com/iamdpsingh/backtesting-engine) | 11 | 98.77% |
+| 51 | [Portfolio Management System](https://github.com/iamdpsingh/portfolio-management-system) | 7 | 99.23% |
+| 50 | [Trade Reconciliation System](https://github.com/iamdpsingh/trade-reconciliation-system) | 4 | 100.00% |
+| 64 | [Monte Carlo Simulation](https://github.com/iamdpsingh/monte-carlo-simulation) | 9 | 99.27% |
+| 53 | [Portfolio Exposure Intelligence](https://github.com/iamdpsingh/portfolio-exposure-intelligence) | 8 | 100.00% |
+| 54 | [Financial Risk Management](https://github.com/iamdpsingh/financial-risk-management) | 8 | 100.00% |
+| 52 | [Portfolio Optimization Engine](https://github.com/iamdpsingh/portfolio-optimization-engine) | 10 | 100.00% |
+| 56 | [Capital and Margin Management](https://github.com/iamdpsingh/capital-and-margin-management) | 9 | 100.00% |
+| 57 | [Performance Attribution](https://github.com/iamdpsingh/performance-attribution) | 8 | 100.00% |
+| 59 | [Automated Risk Enforcement](https://github.com/iamdpsingh/automated-risk-enforcement) | 9 | 98.66% |
+| 58 | [Prop Firm Intelligence](https://github.com/iamdpsingh/prop-firm-intelligence) | 10 | 100.00% |
 
-**657 tests recorded across forty suites: the prior 463 plus 194 new passing tests.** Only the new twenty full suites were rerun in this batch; actual integration re-exercises the prior twenty scenarios. [Latest report](docs/verification/intelligence-twenty-components/REPORT.md) preserves exact source/evidence/CI revisions, limits and observed results.
+**827 tests recorded across sixty suites: the prior 657 plus 170 new passing tests.** Only the new twenty full suites were rerun this batch; actual integration re-exercises the earlier forty scenarios. [Latest evidence](docs/verification/execution-twenty-components/REPORT.md) records exact source/evidence/CI commits and scope limits.
 
 ## Verified behavior
 
@@ -80,10 +100,18 @@ As of 2026-12-03 (Asia/Kolkata): **40/78 documented local v0.1 scopes completed;
 - 14/29/30/31/66: vintage-aware baseline forecasting/nowcasting, base-currency aligned returns, causal rule regimes, supplied-score sentiment aggregation, actual-time immutable forecast registration and matured outcome scoring. No empirical forecasting/trading skill or externally notarized registration is established.
 - All twenty new suites, actual CLI smoke, benchmark/audit/build and Python 3.12/3.13 CI passed. Component 66's pinned thirty-nine-sibling integration repeats actual forty-component scenarios. Detailed supported/deferred contracts are in the latest report.
 
+## Execution, portfolio and risk release behavior
+
+- 23/24: equal cited role access, deterministic proposals/procedural judge and source-token-checked Markdown numerical reports. No LLM or semantic-truth claim.
+- 42/41/43/32/44/49/61/47: durable local book/matching/OMS, retained sequenced depth, microstructure, explicit execution costs, checkpointed replay and strict next-open single-instrument backtests.
+- 51/50/64/53/54/52/56/57: average-cost cash/positions, exact execution reconciliation, seeded Gaussian scenarios, supplied exposures/scenarios/moments/margin rules, real constrained optimization and linked attribution.
+- 59/58: simulation reservations with atomic partial/full exposure settlement and latched kill rules; hypothetical prop-firm rules with explicit sampled daily-reset conventions.
+- All twenty matrices passed on Python 3.12/3.13. Component 58 pins 59 siblings and runs the actual sixty-component workflow, including inventory/cash/fee conservation and failure guards. See the latest report for supported/deferred contracts.
+
 ## Publication and scope
 
-All forty completed component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
+All sixty completed component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
 
 ## Next
 
-Component 23 — Bull vs. Bear AI Debate. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.
+Component 62 — Economic Scenario Simulator. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.

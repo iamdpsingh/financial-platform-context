@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-03",
+  "new_tests": 170,
+  "recorded_suite_total": 827,
+  "context_visibility": "PRIVATE",
+  "components": [
+    {
+      "id": 23,
+      "id_label": "23",
+      "name": "Bull vs. Bear AI Debate",
+      "domain": "Corporate and Investment Intelligence",
+      "slug": "bull-vs-bear-ai-debate",
+      "tests": 11,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/bull-vs-bear-ai-debate",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "035f892fc0efd73fbbf5b95937060a5fe15c8214",
+      "tested_source": "8cb56dac354593765bab670b8bc31a50a963fb60",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156541415,
+        "headSha": "035f892fc0efd73fbbf5b95937060a5fe15c8214",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/bull-vs-bear-ai-debate/actions/runs/47156541415"
+      },
+      "dependencies": "Standalone supplied cited evidence; deterministic symmetric role baselines and procedural judge; 24 report adapter verified",
+      "benchmark": {
+        "component_id": 23,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 2.178,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "id_label": "24",
+      "name": "Financial Research Report Generator",
+      "domain": "Corporate and Investment Intelligence",
+      "slug": "financial-research-report-generator",
+      "tests": 13,
+      "coverage": "99.35",
+      "repository": "https://github.com/iamdpsingh/financial-research-report-generator",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "64ea8a72b1f2686ea60f9a54c8bfa39a896ed958",
+      "tested_source": "eef5e7561f330ed01e784018009618896e241875",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156542286,
+        "headSha": "64ea8a72b1f2686ea60f9a54c8bfa39a896ed958",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/financial-research-report-generator/actions/runs/47156542286"
+      },
+      "dependencies": "Standalone supplied cited numeric facts and allowlisted calculations; actual 51 NAV/23 evidence handoffs verified",
+      "benchmark": {
+        "component_id": 24,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 2.692,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "id_label": "42",
+      "name": "Limit Order Book",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "limit-order-book",
+      "tests": 6,
+      "coverage": "99.12",
+      "repository": "https://github.com/iamdpsingh/limit-order-book",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "c8317e358a1d370b5c474148f10153c49e16ac8c",
+      "tested_source": "89934e2dd6f012f7f492fb1b3ceb20702d36286c",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156539885,
+        "headSha": "c8317e358a1d370b5c474148f10153c49e16ac8c",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/limit-order-book/actions/runs/47156539885"
+      },
+      "dependencies": "Standalone durable GTC resting book; actual 41 seed/mirror adapter verified",
+      "benchmark": {
+        "component_id": 42,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 39.387,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 41,
+      "id_label": "41",
+      "name": "Stock Exchange Matching Engine",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "stock-exchange-matching-engine",
+      "tests": 7,
+      "coverage": "98.50",
+      "repository": "https://github.com/iamdpsingh/stock-exchange-matching-engine",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "0abab04894f964fa567feba0cf466b344cfe55dd",
+      "tested_source": "2c5ffa9be187466dd7bb8899b102bac5c4ecfeb7",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156541288,
+        "headSha": "0abab04894f964fa567feba0cf466b344cfe55dd",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/stock-exchange-matching-engine/actions/runs/47156541288"
+      },
+      "dependencies": "Standalone price-time matching; actual 42 seed, 44 executions and 51 fill adapters verified",
+      "benchmark": {
+        "component_id": 41,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 39.476,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "id_label": "43",
+      "name": "Market Data Distribution",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "market-data-distribution",
+      "tests": 6,
+      "coverage": "99.53",
+      "repository": "https://github.com/iamdpsingh/market-data-distribution",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "5dc8043a5400018263430fb3dd27da921cbc293b",
+      "tested_source": "e24852a7d2bb4e7fce5d68421198344e2f3a2f27",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156541372,
+        "headSha": "5dc8043a5400018263430fb3dd27da921cbc293b",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/market-data-distribution/actions/runs/47156541372"
+      },
+      "dependencies": "Standalone retained local sequence feed; actual 42/41 level updates and 61 replay adapter verified",
+      "benchmark": {
+        "component_id": 43,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 33.667,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 32,
+      "id_label": "32",
+      "name": "Market Microstructure Analytics",
+      "domain": "Market Intelligence",
+      "slug": "market-microstructure-analytics",
+      "tests": 8,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/market-microstructure-analytics",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "398c31e580268063ce437c07150092eb317c4bc7",
+      "tested_source": "5795942bf79945adc88b4833dd0e4258407ead23",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156541762,
+        "headSha": "398c31e580268063ce437c07150092eb317c4bc7",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/market-microstructure-analytics/actions/runs/47156541762"
+      },
+      "dependencies": "Standalone supplied books/fills; actual 43 depth/spread handoff verified",
+      "benchmark": {
+        "component_id": 32,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 2.003,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 44,
+      "id_label": "44",
+      "name": "Order Management System",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "order-management-system",
+      "tests": 7,
+      "coverage": "99.13",
+      "repository": "https://github.com/iamdpsingh/order-management-system",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "a87300d6ba488e7ebbc93307c16b8fda5e726d89",
+      "tested_source": "5b9256a359daa1bc21080e17a899a0b77e90a662",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156548676,
+        "headSha": "a87300d6ba488e7ebbc93307c16b8fda5e726d89",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/order-management-system/actions/runs/47156548676"
+      },
+      "dependencies": "Standalone simulation OMS lifecycle; actual 41 fill/late-cancel contracts verified",
+      "benchmark": {
+        "component_id": 44,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 38.838,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 49,
+      "id_label": "49",
+      "name": "Transaction Cost Simulator",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "transaction-cost-simulator",
+      "tests": 9,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/transaction-cost-simulator",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "72b96b20a5d9825418d7ec75f4ed02c472f4f731",
+      "tested_source": "17754ad588bb44c1f5aee02712c61a581106fc45",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156550924,
+        "headSha": "72b96b20a5d9825418d7ec75f4ed02c472f4f731",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/transaction-cost-simulator/actions/runs/47156550924"
+      },
+      "dependencies": "Standalone explicit spread/slippage/impact/commission assumptions; exact tick/USD-cent adapter to 51 verified",
+      "benchmark": {
+        "component_id": 49,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 1.145,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 61,
+      "id_label": "61",
+      "name": "Historical Market Replay",
+      "domain": "Financial Research and Simulation Laboratory",
+      "slug": "historical-market-replay",
+      "tests": 10,
+      "coverage": "99.55",
+      "repository": "https://github.com/iamdpsingh/historical-market-replay",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "626383d276b9de5b62db709e2c83d8dfe2e05071",
+      "tested_source": "9e4c99b85791efdf5ebf59e3927501c5a6aeefbf",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156548726,
+        "headSha": "626383d276b9de5b62db709e2c83d8dfe2e05071",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/historical-market-replay/actions/runs/47156548726"
+      },
+      "dependencies": "Standalone supplied immutable event tape; actual 41/43 replay handoff verified",
+      "benchmark": {
+        "component_id": 61,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 38.591,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 47,
+      "id_label": "47",
+      "name": "Backtesting Engine",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "backtesting-engine",
+      "tests": 11,
+      "coverage": "98.77",
+      "repository": "https://github.com/iamdpsingh/backtesting-engine",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "34b39a42df3f2250b1feedd14ea5e9c428d8d997",
+      "tested_source": "d9753615ad89ff2ec453012cece744f460e8d7b4",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156551829,
+        "headSha": "34b39a42df3f2250b1feedd14ea5e9c428d8d997",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/backtesting-engine/actions/runs/47156551829"
+      },
+      "dependencies": "Standalone supplied single-instrument bars/signals; strict next-open long-only synthetic backtest",
+      "benchmark": {
+        "component_id": 47,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 4.038,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 51,
+      "id_label": "51",
+      "name": "Portfolio Management System",
+      "domain": "Portfolio Management and Risk",
+      "slug": "portfolio-management-system",
+      "tests": 7,
+      "coverage": "99.23",
+      "repository": "https://github.com/iamdpsingh/portfolio-management-system",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "2bb927947976fe88e31eae28dd8de72fa12326c1",
+      "tested_source": "e383a3aec7cec5098c26bb141f12882ba998f336",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156548564,
+        "headSha": "2bb927947976fe88e31eae28dd8de72fa12326c1",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/portfolio-management-system/actions/runs/47156548564"
+      },
+      "dependencies": "Standalone durable cash/average-cost ledger; actual 41/49 fills, 50 reconciliation, 53/59 risk and 24 reporting adapters verified",
+      "benchmark": {
+        "component_id": 51,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 39.486,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 50,
+      "id_label": "50",
+      "name": "Trade Reconciliation System",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "trade-reconciliation-system",
+      "tests": 4,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/trade-reconciliation-system",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "73e97043d1a50792ab427855bbc4e96bc41692f5",
+      "tested_source": "2685cea037454508dd7acddec796a38025b14bfb",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156548293,
+        "headSha": "73e97043d1a50792ab427855bbc4e96bc41692f5",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/trade-reconciliation-system/actions/runs/47156548293"
+      },
+      "dependencies": "Standalone exact normalized execution reconciliation; actual 41/51 fills and deliberate price break verified",
+      "benchmark": {
+        "component_id": 50,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 2.672,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 64,
+      "id_label": "64",
+      "name": "Monte Carlo Simulation",
+      "domain": "Financial Research and Simulation Laboratory",
+      "slug": "monte-carlo-simulation",
+      "tests": 9,
+      "coverage": "99.27",
+      "repository": "https://github.com/iamdpsingh/monte-carlo-simulation",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "9cb218ff476b8dbf123152c31fc2250dd4c0edb8",
+      "tested_source": "5a88fa69a655aeda46db50c660782c0df9cb3e0a",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156555506,
+        "headSha": "9cb218ff476b8dbf123152c31fc2250dd4c0edb8",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/monte-carlo-simulation/actions/runs/47156555506"
+      },
+      "dependencies": "Standalone seeded Gaussian scenarios with supplied means/PSD covariance",
+      "benchmark": {
+        "component_id": 64,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 185.292,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 53,
+      "id_label": "53",
+      "name": "Portfolio Exposure Intelligence",
+      "domain": "Portfolio Management and Risk",
+      "slug": "portfolio-exposure-intelligence",
+      "tests": 8,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/portfolio-exposure-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "d513c3c566ddf92fadbff0897ab8c6b02c03e777",
+      "tested_source": "4f20bdc099a12d895592ac1916ec699d5db6966b",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156556188,
+        "headSha": "d513c3c566ddf92fadbff0897ab8c6b02c03e777",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/portfolio-exposure-intelligence/actions/runs/47156556188"
+      },
+      "dependencies": "Standalone supplied base values/deltas/fund weights; actual 51 marks adapter verified",
+      "benchmark": {
+        "component_id": 53,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 2.406,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "id_label": "54",
+      "name": "Financial Risk Management",
+      "domain": "Portfolio Management and Risk",
+      "slug": "financial-risk-management",
+      "tests": 8,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/financial-risk-management",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "ee70cee7d228806ca969bd1ccaf7df118cff7f8c",
+      "tested_source": "bd091868ad12e9ac96ae0901b9e6c4540a8236a4",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156556194,
+        "headSha": "ee70cee7d228806ca969bd1ccaf7df118cff7f8c",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/financial-risk-management/actions/runs/47156556194"
+      },
+      "dependencies": "Standalone supplied aligned return scenarios; exact fractional-tail historical ES",
+      "benchmark": {
+        "component_id": 54,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 2.119,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 52,
+      "id_label": "52",
+      "name": "Portfolio Optimization Engine",
+      "domain": "Portfolio Management and Risk",
+      "slug": "portfolio-optimization-engine",
+      "tests": 10,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/portfolio-optimization-engine",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "c122e8594d2b2b6bea3c0bbb1febdb4339659342",
+      "tested_source": "d6f8d31e058143306fb3c89eeec7f27ef9dff335",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156558342,
+        "headSha": "c122e8594d2b2b6bea3c0bbb1febdb4339659342",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/portfolio-optimization-engine/actions/runs/47156558342"
+      },
+      "dependencies": "Standalone supplied moments/bounds; actual SciPy constrained convex solver and postchecks",
+      "benchmark": {
+        "component_id": 52,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 75.195,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 56,
+      "id_label": "56",
+      "name": "Capital and Margin Management",
+      "domain": "Portfolio Management and Risk",
+      "slug": "capital-and-margin-management",
+      "tests": 9,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/capital-and-margin-management",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "fbfd283c7205b1858dfec291fcd22ffd9dedf0f0",
+      "tested_source": "deac086d2f10cc497dc7c048bb3c5c37e1e916c7",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156560137,
+        "headSha": "fbfd283c7205b1858dfec291fcd22ffd9dedf0f0",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/capital-and-margin-management/actions/runs/47156560137"
+      },
+      "dependencies": "Standalone supplied effective margin/haircut rules; actual 59 pretrade admission scenario verified",
+      "benchmark": {
+        "component_id": 56,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 1.952,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "id_label": "57",
+      "name": "Performance Attribution",
+      "domain": "Portfolio Management and Risk",
+      "slug": "performance-attribution",
+      "tests": 8,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/performance-attribution",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "d0b06abf9ab51c49fd0dec331df501c38c1b5e16",
+      "tested_source": "d1e8d55d34a186c118434a6b1f1212f6473182d9",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156555037,
+        "headSha": "d0b06abf9ab51c49fd0dec331df501c38c1b5e16",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/performance-attribution/actions/runs/47156555037"
+      },
+      "dependencies": "Standalone supplied fully invested returns/weights; Brinson\u2013Fachler and exact telescoping linking",
+      "benchmark": {
+        "component_id": 57,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 5.103,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 59,
+      "id_label": "59",
+      "name": "Automated Risk Enforcement",
+      "domain": "Portfolio Management and Risk",
+      "slug": "automated-risk-enforcement",
+      "tests": 9,
+      "coverage": "98.66",
+      "repository": "https://github.com/iamdpsingh/automated-risk-enforcement",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "fa31c782894ae8b713bd7d0ace55c0c43a7812cd",
+      "tested_source": "7c911cf4826f27f19626005d05a4edfc021a253f",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156562426,
+        "headSha": "fa31c782894ae8b713bd7d0ace55c0c43a7812cd",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/automated-risk-enforcement/actions/runs/47156562426"
+      },
+      "dependencies": "Standalone simulation risk reservations; actual 41/51 partial/full atomic-settlement adapters verified, no live broker",
+      "benchmark": {
+        "component_id": 59,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 39.579,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 58,
+      "id_label": "58",
+      "name": "Prop Firm Intelligence",
+      "domain": "Portfolio Management and Risk",
+      "slug": "prop-firm-intelligence",
+      "tests": 10,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/prop-firm-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "ebd0dbccbf98945fd42ca3c756dd179b40850493",
+      "tested_source": "7657bd5496d26fa87b709a13371089489fdb64eb",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47156574956,
+        "headSha": "ebd0dbccbf98945fd42ca3c756dd179b40850493",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/prop-firm-intelligence/actions/runs/47156574956"
+      },
+      "dependencies": "Standalone supplied hypothetical versioned challenge rules; actual 51 equity handoff and sixty-component verification host",
+      "benchmark": {
+        "component_id": 58,
+        "operations": 100,
+        "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+        "elapsed_ms": 1.987,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    }
+  ]
+}
