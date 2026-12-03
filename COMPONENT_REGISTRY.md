@@ -2,83 +2,89 @@
 
 IDs, names, and domains come from MASTER_SCOPE.md. Repository names and dependencies have not been assigned or validated. “TBD” indicates unknown, not no dependencies. Status applies to this workspace.
 
-| ID | Component | Domain | Repository | Dependencies | Status |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Global News Intelligence | Global Intelligence | TBD | TBD | Not started |
-| 02 | Geopolitical Intelligence | Global Intelligence | TBD | TBD | Not started |
-| 03 | Global Event Impact Engine | Global Intelligence | TBD | TBD | Not started |
-| 04 | Global Economic Contagion Engine | Global Intelligence | TBD | TBD | Not started |
-| 05 | Supply Chain Intelligence | Global Intelligence | TBD | TBD | Not started |
-| 06 | Regulatory Intelligence | Global Intelligence | TBD | TBD | Not started |
-| 07 | Alternative Data Intelligence | Global Intelligence | TBD | TBD | Not started |
-| 08 | Financial News Verification | Global Intelligence | TBD | TBD | Not started |
-| 09 | Financial Knowledge Graph | Global Intelligence | TBD | TBD | Not started |
-| 10 | Macroeconomic Intelligence | Economic Intelligence | TBD | TBD | Not started |
-| 11 | Monetary Policy Intelligence | Economic Intelligence | TBD | TBD | Not started |
-| 12 | Currency Intelligence | Economic Intelligence | TBD | TBD | Not started |
-| 13 | Personal Inflation Tracker | Economic Intelligence | TBD | TBD | Not started |
-| 14 | Economic Forecasting | Economic Intelligence | TBD | TBD | Not started |
-| 15 | Global Economic Observatory | Economic Intelligence | TBD | TBD | Not started |
-| 16 | Corporate Fundamental Analysis | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 17 | Financial Filing Intelligence | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 18 | Insider Cluster-Buy Radar | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 19 | Institutional Holding Intelligence | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 20 | Earnings Call Intelligence | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 21 | Earnings Call Stress Detector | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 22 | Financial Valuation Engine | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 23 | Bull vs. Bear AI Debate | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 24 | Financial Research Report Generator | Corporate and Investment Intelligence | TBD | TBD | Not started |
-| 25 | Equity Market Intelligence | Market Intelligence | TBD | TBD | Not started |
-| 26 | Commodity Intelligence | Market Intelligence | TBD | TBD | Not started |
-| 27 | Fixed Income Intelligence | Market Intelligence | TBD | TBD | Not started |
-| 28 | Derivatives Analytics | Market Intelligence | TBD | TBD | Not started |
-| 29 | Cross-Asset Intelligence | Market Intelligence | TBD | TBD | Not started |
-| 30 | Market Regime Detection | Market Intelligence | TBD | TBD | Not started |
-| 31 | Market Sentiment Intelligence | Market Intelligence | TBD | TBD | Not started |
-| 32 | Market Microstructure Analytics | Market Intelligence | TBD | TBD | Not started |
-| 33 | Strategy Scout | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 34 | Strategy Designer | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 35 | Strategy Analyst | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 36 | Strategy Builder | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 37 | Strategy Verifier | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 38 | Quantitative Validator | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 39 | Strategy Registry | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 40 | Head of Desk | Autonomous Quantitative Research Desk | TBD | TBD | Not started |
-| 41 | Stock Exchange Matching Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 42 | Limit Order Book | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 43 | Market Data Distribution | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 44 | Order Management System | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 45 | Execution Management System | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 46 | Algorithmic Trading Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 47 | Backtesting Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 48 | Paper Trading Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 49 | Transaction Cost Simulator | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 50 | Trade Reconciliation System | Trading and Exchange Infrastructure | TBD | TBD | Not started |
-| 51 | Portfolio Management System | Portfolio Management and Risk | TBD | TBD | Not started |
-| 52 | Portfolio Optimization Engine | Portfolio Management and Risk | TBD | TBD | Not started |
-| 53 | Portfolio Exposure Intelligence | Portfolio Management and Risk | TBD | TBD | Not started |
-| 54 | Financial Risk Management | Portfolio Management and Risk | TBD | TBD | Not started |
-| 55 | Systemic Risk Intelligence | Portfolio Management and Risk | TBD | TBD | Not started |
-| 56 | Capital and Margin Management | Portfolio Management and Risk | TBD | TBD | Not started |
-| 57 | Performance Attribution | Portfolio Management and Risk | TBD | TBD | Not started |
-| 58 | Prop Firm Intelligence | Portfolio Management and Risk | TBD | TBD | Not started |
-| 59 | Automated Risk Enforcement | Portfolio Management and Risk | TBD | TBD | Not started |
-| 60 | Financial Digital Twin | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 61 | Historical Market Replay | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 62 | Economic Scenario Simulator | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 63 | Stress Testing Engine | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 64 | Monte Carlo Simulation | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 65 | Strategy Incubation System | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 66 | Prediction Accountability System | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 67 | Model and Strategy Experimentation Lab | Financial Research and Simulation Laboratory | TBD | TBD | Not started |
-| 68 | Financial Data Ingestion | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 69 | Real-Time Event Processing | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 70 | Financial Data Lakehouse | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 71 | Data Quality and Reconciliation | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 72 | Point-in-Time Data Management | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 73 | AI Model Serving | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 74 | Multi-Agent Orchestration | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 75 | Security and Access Management | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 76 | Audit and Governance | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 77 | System Observability | Shared Engineering Infrastructure | TBD | TBD | Not started |
-| 78 | Intelligence Command Centre | Shared Engineering Infrastructure | TBD | TBD | Not started |
+| ID | Component | Domain | Repository URL | Dependencies | Status | Tested commit/release | Completed on | Test evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Global News Intelligence | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 02 | Geopolitical Intelligence | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 03 | Global Event Impact Engine | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 04 | Global Economic Contagion Engine | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 05 | Supply Chain Intelligence | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 06 | Regulatory Intelligence | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 07 | Alternative Data Intelligence | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 08 | Financial News Verification | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 09 | Financial Knowledge Graph | Global Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 10 | Macroeconomic Intelligence | Economic Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 11 | Monetary Policy Intelligence | Economic Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 12 | Currency Intelligence | Economic Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 13 | Personal Inflation Tracker | Economic Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 14 | Economic Forecasting | Economic Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 15 | Global Economic Observatory | Economic Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 16 | Corporate Fundamental Analysis | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 17 | Financial Filing Intelligence | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 18 | Insider Cluster-Buy Radar | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 19 | Institutional Holding Intelligence | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 20 | Earnings Call Intelligence | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 21 | Earnings Call Stress Detector | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 22 | Financial Valuation Engine | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 23 | Bull vs. Bear AI Debate | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 24 | Financial Research Report Generator | Corporate and Investment Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 25 | Equity Market Intelligence | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 26 | Commodity Intelligence | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 27 | Fixed Income Intelligence | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 28 | Derivatives Analytics | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 29 | Cross-Asset Intelligence | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 30 | Market Regime Detection | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 31 | Market Sentiment Intelligence | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 32 | Market Microstructure Analytics | Market Intelligence | TBD | TBD | Not started | TBD | TBD | TBD |
+| 33 | Strategy Scout | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 34 | Strategy Designer | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 35 | Strategy Analyst | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 36 | Strategy Builder | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 37 | Strategy Verifier | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 38 | Quantitative Validator | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 39 | Strategy Registry | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 40 | Head of Desk | Autonomous Quantitative Research Desk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 41 | Stock Exchange Matching Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 42 | Limit Order Book | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 43 | Market Data Distribution | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 44 | Order Management System | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 45 | Execution Management System | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 46 | Algorithmic Trading Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 47 | Backtesting Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 48 | Paper Trading Engine | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 49 | Transaction Cost Simulator | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 50 | Trade Reconciliation System | Trading and Exchange Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 51 | Portfolio Management System | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 52 | Portfolio Optimization Engine | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 53 | Portfolio Exposure Intelligence | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 54 | Financial Risk Management | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 55 | Systemic Risk Intelligence | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 56 | Capital and Margin Management | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 57 | Performance Attribution | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 58 | Prop Firm Intelligence | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 59 | Automated Risk Enforcement | Portfolio Management and Risk | TBD | TBD | Not started | TBD | TBD | TBD |
+| 60 | Financial Digital Twin | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 61 | Historical Market Replay | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 62 | Economic Scenario Simulator | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 63 | Stress Testing Engine | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 64 | Monte Carlo Simulation | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 65 | Strategy Incubation System | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 66 | Prediction Accountability System | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 67 | Model and Strategy Experimentation Lab | Financial Research and Simulation Laboratory | TBD | TBD | Not started | TBD | TBD | TBD |
+| 68 | Financial Data Ingestion | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 69 | Real-Time Event Processing | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 70 | Financial Data Lakehouse | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 71 | Data Quality and Reconciliation | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 72 | Point-in-Time Data Management | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 73 | AI Model Serving | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 74 | Multi-Agent Orchestration | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 75 | Security and Access Management | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 76 | Audit and Governance | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 77 | System Observability | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+| 78 | Intelligence Command Centre | Shared Engineering Infrastructure | TBD | TBD | Not started | TBD | TBD | TBD |
+
+## Completion update rule
+
+When a component is built, tested, and completed, save its verified repository URL in COMPONENT_REGISTRY.md in this central context repository. Record the tested commit or release, completion date, and a link to test evidence before marking it Completed. Update PROGRESS.md and its ROADMAP.md checkboxes to match, and commit and push the context changes.
+
+Repository URLs may be recorded earlier when verified. A URL alone does not establish completion. Keep unknown values as TBD; never invent links, commit IDs, dates, or test results. Test evidence must identify the tested revision and actual results. Completion dates use YYYY-MM-DD.

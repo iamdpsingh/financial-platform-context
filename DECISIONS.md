@@ -12,6 +12,8 @@
 
 - D007: Maintain a from-scratch build-and-test list covering all 78 components, as requested by the user.
 
+- D008: Save each completed component’s verified repository link in the central component registry, together with its tested revision, completion date, and test evidence.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.

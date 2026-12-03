@@ -16,3 +16,5 @@ Update this file with verified work and limitations. Git history records publica
 - Recorded the strict workspace scope in the local parent AGENTS.md and shared context.
 
 - Created a 78-component build-and-test checklist in seven proposed phases. Each component has distinct implementation and verification tasks; no application tests have run.
+
+- Added the completion-record workflow and registry fields for component repository links, tested revisions, completion dates, and test evidence. All 78 components remain Not started.

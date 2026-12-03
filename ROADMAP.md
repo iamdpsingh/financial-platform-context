@@ -456,6 +456,10 @@ Validate broader simulation and unified workflows against the independently test
 - [ ] **Build:** Implement a unified interface consuming the selected component contracts and health states.
 - [ ] **Test:** Verify permission isolation, stale data indicators, degraded services, end-to-end workflows, and usability/accessibility.
 
+## Save each completed component in the central registry
+
+When a component is built, tested, and completed, save its verified repository URL in COMPONENT_REGISTRY.md in this central context repository. Record the tested commit or release, completion date, and a link to test evidence before marking it Completed. Update PROGRESS.md and its ROADMAP.md checkboxes to match, and commit and push the context changes.
+
 ## Integration verification after component tests
 
 Use a separate verification record for each integrated workflow, identifying every component version and dataset used. These are integration milestones, not additional components or repositories.

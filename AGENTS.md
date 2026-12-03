@@ -25,3 +25,7 @@ Update the registry when repository mappings or dependencies are verified. Recor
 This workspace is strictly for developing and testing the 78 components listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
 
 Component implementation and tests belong in their respective repositories. Shared documentation in this repository supports that development and testing.
+
+## Component completion records
+
+When a component is built, tested, and completed, save its verified repository URL in COMPONENT_REGISTRY.md in this central context repository. Record the tested commit or release, completion date, and a link to test evidence before marking it Completed. Update PROGRESS.md and its ROADMAP.md checkboxes to match, and commit and push the context changes.
