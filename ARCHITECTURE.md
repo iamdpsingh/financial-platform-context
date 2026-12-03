@@ -15,7 +15,7 @@ Runtime topology, data ownership, synchronous versus asynchronous interfaces, ev
 
 For the selected component, establish its requirements and boundaries, data sources and rights, upstream and downstream contracts, failure behavior, and validation criteria. Describe integration options and their tradeoffs before selecting a stack.
 
-No dependency graph or architecture has yet been validated.
+The full 78-component dependency graph remains unvalidated. Only the local component boundaries and tested workflow edges documented below have been verified.
 
 ## Implemented component boundary — 75
 
@@ -30,3 +30,11 @@ Component 76 is a standalone local library/JSON CLI in `iamdpsingh/audit-and-gov
 68 captures immutable raw bytes and emits versioned captured facts; 71 enforces schema/time/uniqueness/referential checks and exact currency-grouped totals; 70 commits native Parquet objects behind immutable transactional manifests; 72 selects only revisions available by both publication and actual capture time. 77 provides persistent metrics, redacted logs, local trace context and durable failure/recovery alert delivery. The core components remain independently runnable without sibling runtime dependencies.
 
 The optional real workflow uses installed CLIs rather than mocks: interrupted/resumed capture, quarantine, exact 0.30/0.60 USD totals, old snapshot reads, compaction, late-revision exclusion, real loopback webhooks and component 76 signed lineage. The existing real 75-to-76 import also runs. Component 72 CI pins all six sibling source revisions and repeats the workflow. Dataset sizes, local SQLite/Parquet limits, trust boundaries and unsupported production features are documented in each public component specification.
+
+## Verified local event/model/agent extension — 69, 73, 74
+
+69 wraps selected captured facts in a bounded CloudEvents structured subset and uses a retained partitioned log with fenced consumer leases. 73 serves content-verified safe JSON models over authenticated loopback HTTP, with immutable model/route/request provenance. 74 is an independently usable trusted-code DAG runtime; optional narrowly configured connectors call 73 and 69. Deterministic built-in agents do not constitute an LLM provider.
+
+The tested edge is 68 → 71 → 70 → 72 → 69 → 74 → 73 → 74 → 69, plus 76 signed lineage and 77 telemetry. The prior real 75 → 76 import also runs. A stable workflow ID derived from the source event prevents duplicate DAG submission, while stable per-step operation keys coordinate 73 request receipts and 69 event deduplication. The integration deliberately redelivers the input after workflow completion but before acknowledgement and observes one inference and one output event. This proves that scenario with cooperating local sinks, not universal exactly-once external effects.
+
+Component 74 CI pins the other nine public revisions and repeats the complete workflow. State remains single-host private SQLite/files; per-partition watermarks, cooperative inference deadlines, process termination limits, bearer-token authentication and fixed tool cost units are explicit local boundaries. Production identity integration, arbitrary-model quality evaluation, distributed brokers/schedulers and broader 78-component topology remain separate work. See the [latest verification](docs/verification/next-three-components/REPORT.md).

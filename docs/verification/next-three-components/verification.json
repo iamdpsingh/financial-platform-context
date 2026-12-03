@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-03",
+  "new_tests": 62,
+  "recorded_total_tests": 337,
+  "components": [
+    {
+      "id": 69,
+      "slug": "real-time-event-processing",
+      "name": "Real-Time Event Processing",
+      "tests": 16,
+      "coverage": "93.91",
+      "dependencies": "Standalone core; captured-fact adapter 68/72 and 74 producer verified",
+      "commit": "10a535fa2d7f65db93bbb923dd67ee6cb8d13d3d",
+      "tested_source": "5607b790862f6853cd40d3479f38cdaa530ecb41",
+      "repository": "https://github.com/iamdpsingh/real-time-event-processing",
+      "benchmark": {
+        "component_id": 69,
+        "workload": "500 durable publications, leased claims and transactional exact-decimal reductions",
+        "operations": 500,
+        "elapsed_ms": 441.273,
+        "budget_ms": 5000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      },
+      "ci": "https://github.com/iamdpsingh/real-time-event-processing/actions/runs/47099525105"
+    },
+    {
+      "id": 73,
+      "slug": "ai-model-serving",
+      "name": "AI Model Serving",
+      "tests": 23,
+      "coverage": "95.07",
+      "dependencies": "Standalone core; real HTTP connector from 74 verified",
+      "commit": "4773006d838669cab33274addd3fdd3fb20a7b84",
+      "tested_source": "26c4a57aa873216e1f9a4b0c000819ed20f41d77",
+      "repository": "https://github.com/iamdpsingh/ai-model-serving",
+      "benchmark": {
+        "component_id": 73,
+        "workload": "100 artifact-verified, idempotent synthetic model inference requests with persisted receipts",
+        "operations": 100,
+        "elapsed_ms": 41.975,
+        "budget_ms": 5000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      },
+      "ci": "https://github.com/iamdpsingh/ai-model-serving/actions/runs/47099549389"
+    },
+    {
+      "id": 74,
+      "slug": "multi-agent-orchestration",
+      "name": "Multi-Agent Orchestration",
+      "tests": 23,
+      "coverage": "93.42",
+      "dependencies": "Standalone DAG; optional real 73 inference and 69 publication verified",
+      "commit": "61e9945da149c78c36488160f3a04844f198875c",
+      "tested_source": "e0f9275b6d5ca8e340d6cc379976d3f13ce7452b",
+      "repository": "https://github.com/iamdpsingh/multi-agent-orchestration",
+      "benchmark": {
+        "component_id": 74,
+        "workload": "five sequential DAG nodes using ten actual spawned planner/tool processes and durable receipts",
+        "operations": 5,
+        "elapsed_ms": 985.98,
+        "budget_ms": 20000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      },
+      "ci": "https://github.com/iamdpsingh/multi-agent-orchestration/actions/runs/47099599411"
+    }
+  ],
+  "publication": [
+    {
+      "repository": {
+        "licenseInfo": {
+          "key": "mit",
+          "name": "MIT License",
+          "nickname": ""
+        },
+        "name": "real-time-event-processing",
+        "url": "https://github.com/iamdpsingh/real-time-event-processing",
+        "visibility": "PUBLIC"
+      },
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47099525105,
+        "headSha": "10a535fa2d7f65db93bbb923dd67ee6cb8d13d3d",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/real-time-event-processing/actions/runs/47099525105"
+      },
+      "tested_source": "5607b790862f6853cd40d3479f38cdaa530ecb41"
+    },
+    {
+      "repository": {
+        "licenseInfo": {
+          "key": "mit",
+          "name": "MIT License",
+          "nickname": ""
+        },
+        "name": "ai-model-serving",
+        "url": "https://github.com/iamdpsingh/ai-model-serving",
+        "visibility": "PUBLIC"
+      },
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47099549389,
+        "headSha": "4773006d838669cab33274addd3fdd3fb20a7b84",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/ai-model-serving/actions/runs/47099549389"
+      },
+      "tested_source": "26c4a57aa873216e1f9a4b0c000819ed20f41d77"
+    },
+    {
+      "repository": {
+        "licenseInfo": {
+          "key": "mit",
+          "name": "MIT License",
+          "nickname": ""
+        },
+        "name": "multi-agent-orchestration",
+        "url": "https://github.com/iamdpsingh/multi-agent-orchestration",
+        "visibility": "PUBLIC"
+      },
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47099599411,
+        "headSha": "61e9945da149c78c36488160f3a04844f198875c",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/multi-agent-orchestration/actions/runs/47099599411"
+      },
+      "tested_source": "e0f9275b6d5ca8e340d6cc379976d3f13ce7452b"
+    }
+  ],
+  "context_visibility": "PRIVATE"
+}
