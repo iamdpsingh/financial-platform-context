@@ -1,0 +1,24 @@
+# Financial Platform Context
+
+Shared context for the Global Financial Intelligence & Quantitative Trading Platform.
+
+## Confirmed repository arrangement
+
+The parent `Fintech - Components/` folder is the local workspace. Each of the 78 components will have its own separate repository. This repository holds shared documentation, not the component implementations.
+
+Canonical remote: https://github.com/iamdpsingh/financial-platform-context.git
+
+## Context documents
+
+- [Master scope](MASTER_SCOPE.md): authoritative component IDs, names, functionality, domains, and inspiration.
+- [Platform vision](PLATFORM_VISION.md): purpose and scope boundaries.
+- [Component registry](COMPONENT_REGISTRY.md): repository mappings, dependencies, and status.
+- [Architecture](ARCHITECTURE.md): confirmed boundaries and open design questions.
+- [Engineering standards](ENGINEERING_STANDARDS.md) and [security standards](SECURITY_STANDARDS.md): proposed baselines.
+- [Integration standards](INTEGRATION_STANDARDS.md): proposed contract practices and context distribution options.
+- [Roadmap](ROADMAP.md): current next steps; no component build order selected.
+- [Decisions](DECISIONS.md): confirmed decisions and pending proposals.
+- [Progress](PROGRESS.md): evidence-based development status.
+- [Agent instructions](AGENTS.md): guidance for work in this repository.
+
+Only the component list and inspiration were retained from the pasted master document. Other design details in that document or the shared chat are not automatically accepted decisions. New recommendations here are explicitly marked as proposals.

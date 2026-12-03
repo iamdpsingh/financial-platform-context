@@ -1,0 +1,142 @@
+# Master Scope — Global Financial Intelligence & Quantitative Trading Platform
+
+Source: user-provided master list, received 2026-12-03. This document retains only the component list, functionality, and inspiration. IDs and component names are preserved.
+
+## **1. Global Intelligence**
+
+| ID | System                           | Primary functionality                                                                   |
+| -- | -------------------------------- | --------------------------------------------------------------------------------------- |
+| 01 | Global News Intelligence         | Worldwide news monitoring and event classification.                                     |
+| 02 | Geopolitical Intelligence        | Wars, elections, sanctions and international relations.                                 |
+| 03 | Global Event Impact Engine       | Analyse direct and indirect financial consequences of global events.                    |
+| 04 | Global Economic Contagion Engine | Identify how economic shocks propagate across countries and markets.                    |
+| 05 | Supply Chain Intelligence        | Map global supply chains and corporate dependencies.                                    |
+| 06 | Regulatory Intelligence          | Monitor laws, regulations, sanctions and government policies.                           |
+| 07 | Alternative Data Intelligence    | Analyse shipping, satellite-derived, employment and search-trend data.                  |
+| 08 | Financial News Verification      | Verify sources, contradictory information and potentially misleading news.              |
+| 09 | Financial Knowledge Graph        | Establish relationships between companies, countries, events, institutions and markets. |
+
+## **2. Economic Intelligence**
+
+| ID | System                       | Primary functionality                                         |
+| -- | ---------------------------- | ------------------------------------------------------------- |
+| 10 | Macroeconomic Intelligence   | GDP, employment, inflation, productivity and economic growth. |
+| 11 | Monetary Policy Intelligence | Central banks, interest rates and monetary policy decisions.  |
+| 12 | Currency Intelligence        | Exchange rates, currency movements and economic exposure.     |
+| 13 | Personal Inflation Tracker   | Receipt-based inflation analysis compared with official CPI.  |
+| 14 | Economic Forecasting         | Statistical forecasting of economic indicators.               |
+| 15 | Global Economic Observatory  | Compare economic conditions across countries.                 |
+
+## **3. Corporate and Investment Intelligence**
+
+| ID | System                              | Primary functionality                                                                                                     |
+| -- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 16 | Corporate Fundamental Analysis      | Financial statements, profitability, debt and company performance.                                                        |
+| 17 | Financial Filing Intelligence       | Automated analysis of SEC, NSE and BSE disclosures.                                                                       |
+| 18 | Insider Cluster-Buy Radar           | Detect concentrated buying activity among corporate insiders.                                                             |
+| 19 | Institutional Holding Intelligence  | Track institutional ownership and portfolio changes.                                                                      |
+| 20 | Earnings Call Intelligence          | Analyse earnings transcripts, management statements and financial sentiment.                                              |
+| 21 | Earnings Call Stress Detector       | Investigate vocal and linguistic stress indicators without assuming they reliably establish deception or predict returns. |
+| 22 | Financial Valuation Engine          | DCF, comparable-company analysis and valuation scenarios.                                                                 |
+| 23 | Bull vs. Bear AI Debate             | Independent AI agents develop and evaluate opposing investment arguments.                                                 |
+| 24 | Financial Research Report Generator | Generate evidence-backed company, industry and economic research reports.                                                 |
+
+## **4. Market Intelligence**
+
+| ID | System                          | Primary functionality                                               |
+| -- | ------------------------------- | ------------------------------------------------------------------- |
+| 25 | Equity Market Intelligence      | Stock prices, volumes, sectors and market performance.              |
+| 26 | Commodity Intelligence          | Energy, metals and agricultural markets.                            |
+| 27 | Fixed Income Intelligence       | Government bonds, corporate bonds and yield curves.                 |
+| 28 | Derivatives Analytics           | Options, futures, Greeks and implied volatility.                    |
+| 29 | Cross-Asset Intelligence        | Relationships between equities, currencies, commodities and bonds.  |
+| 30 | Market Regime Detection         | Identify bullish, bearish, volatile and sideways market conditions. |
+| 31 | Market Sentiment Intelligence   | Analyse financial news and public market sentiment.                 |
+| 32 | Market Microstructure Analytics | Order books, liquidity, spreads and execution quality.              |
+
+## **5. Autonomous Quantitative Research Desk**
+
+Inspired by the `ath-quant-desk` concept.
+
+| ID | System                 | Primary functionality                                          |
+| -- | ---------------------- | -------------------------------------------------------------- |
+| 33 | Strategy Scout         | Discover quantitative trading hypotheses.                      |
+| 34 | Strategy Designer      | Convert hypotheses into formal trading strategies.             |
+| 35 | Strategy Analyst       | Assess strategy logic, assumptions and supporting evidence.    |
+| 36 | Strategy Builder       | Implement reproducible trading algorithms.                     |
+| 37 | Strategy Verifier      | Audit strategy implementation and trade execution.             |
+| 38 | Quantitative Validator | Conduct independent statistical and out-of-sample validation.  |
+| 39 | Strategy Registry      | Store versioned strategies, parameters and validation results. |
+| 40 | Head of Desk           | Coordinate agents, research activities and reporting.          |
+
+## **6. Trading and Exchange Infrastructure**
+
+| ID | System                         | Primary functionality                                            |
+| -- | ------------------------------ | ---------------------------------------------------------------- |
+| 41 | Stock Exchange Matching Engine | Match buy and sell orders using price-time priority.             |
+| 42 | Limit Order Book               | Manage market and limit orders, partial fills and cancellations. |
+| 43 | Market Data Distribution       | Stream real-time market and order-book updates.                  |
+| 44 | Order Management System        | Manage the complete order lifecycle.                             |
+| 45 | Execution Management System    | Control order execution and execution quality.                   |
+| 46 | Algorithmic Trading Engine     | Run independently validated trading strategies.                  |
+| 47 | Backtesting Engine             | Test strategies against historical market data.                  |
+| 48 | Paper Trading Engine           | Execute strategies in a simulated trading environment.           |
+| 49 | Transaction Cost Simulator     | Model commissions, slippage, spreads and market impact.          |
+| 50 | Trade Reconciliation System    | Reconcile orders, executions, positions and balances.            |
+
+## **7. Portfolio Management and Risk**
+
+| ID | System                          | Primary functionality                                                  |
+| -- | ------------------------------- | ---------------------------------------------------------------------- |
+| 51 | Portfolio Management System     | Manage holdings, positions and allocations.                            |
+| 52 | Portfolio Optimization Engine   | Construct diversified portfolios under defined constraints.            |
+| 53 | Portfolio Exposure Intelligence | Identify geographical, sector, currency and asset exposure.            |
+| 54 | Financial Risk Management       | Measure market, liquidity, concentration and counterparty risk.        |
+| 55 | Systemic Risk Intelligence      | Identify interconnected financial vulnerabilities.                     |
+| 56 | Capital and Margin Management   | Enforce leverage, capital and margin requirements.                     |
+| 57 | Performance Attribution         | Identify sources of portfolio returns and losses.                      |
+| 58 | Prop Firm Intelligence          | Analyse challenge rules, restrictions and simulated expected outcomes. |
+| 59 | Automated Risk Enforcement      | Deterministic risk limits, trading circuit breakers and kill switches. |
+
+## **8. Financial Research and Simulation Laboratory**
+
+| ID | System                                 | Primary functionality                                           |
+| -- | -------------------------------------- | --------------------------------------------------------------- |
+| 60 | Financial Digital Twin                 | Simulate financial markets and interacting market participants. |
+| 61 | Historical Market Replay               | Reconstruct historical market conditions.                       |
+| 62 | Economic Scenario Simulator            | Simulate geopolitical and macroeconomic shocks.                 |
+| 63 | Stress Testing Engine                  | Evaluate strategies and portfolios under extreme conditions.    |
+| 64 | Monte Carlo Simulation                 | Model uncertain financial outcomes and risk distributions.      |
+| 65 | Strategy Incubation System             | Evaluate strategies before controlled deployment.               |
+| 66 | Prediction Accountability System       | Record forecasts and measure their subsequent accuracy.         |
+| 67 | Model and Strategy Experimentation Lab | Conduct reproducible research and controlled experiments.       |
+
+## **9. Shared Engineering Infrastructure**
+
+| ID | System                          | Primary functionality                                                  |
+| -- | ------------------------------- | ---------------------------------------------------------------------- |
+| 68 | Financial Data Ingestion        | Collect structured and unstructured financial data.                    |
+| 69 | Real-Time Event Processing      | Process continuous financial and global event streams.                 |
+| 70 | Financial Data Lakehouse        | Store and process historical and real-time datasets.                   |
+| 71 | Data Quality and Reconciliation | Validate accuracy, completeness, consistency and freshness.            |
+| 72 | Point-in-Time Data Management   | Preserve historical information availability and prevent data leakage. |
+| 73 | AI Model Serving                | Deploy, version and monitor machine learning models.                   |
+| 74 | Multi-Agent Orchestration       | Coordinate specialized AI agents and enforce permissions.              |
+| 75 | Security and Access Management  | Authentication, authorization, secrets and access controls.            |
+| 76 | Audit and Governance            | Preserve decision trails, data lineage and research accountability.    |
+| 77 | System Observability            | Metrics, logs, tracing, alerts and failure monitoring.                 |
+| 78 | Intelligence Command Centre     | Unified interface for all integrated systems.                          |
+
+## Professional platforms for inspiration
+
+| Platform | Inspiration stated in the source |
+| --- | --- |
+| Bloomberg Terminal | Global financial and economic intelligence. |
+| BlackRock Aladdin | Portfolio management, investment operations and risk. |
+| Palantir Foundry | Knowledge graphs, data integration and decision intelligence. |
+| QuantConnect | Quantitative research and algorithmic trading infrastructure. |
+| LSEG Workspace | Market intelligence and institutional research. |
+
+The Autonomous Quantitative Research Desk (33–40) is also inspired by the `ath-quant-desk` concept. Its repository or source URL has not been supplied.
+
+These are inspiration references, not claims of feature parity, integrations, licenses, or verified technical architecture. The source image links are omitted because they do not define components or requirements.
