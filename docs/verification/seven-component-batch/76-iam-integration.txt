@@ -1,0 +1,1 @@
+PASS: real IAM HTTP export → audit CLI import; 3 source records, exact actor attribution, idempotent retry, credential exclusion, and checkpoint verification

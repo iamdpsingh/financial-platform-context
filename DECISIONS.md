@@ -22,10 +22,14 @@
 
 - D012: After the requested component 75 retest passed, implement component 76 as an independently runnable local audit/lineage/decision ledger with strict facts, atomic SQLite batches, HMAC-SHA256 record chaining, signed checkpoints, and an optional component 75 export importer. The signer/host is trusted, event storage is plaintext, and an independently retained checkpoint is required for suffix/rollback detection. No production audit service or regulatory certification is claimed.
 
+- D013: Fulfill the requested seven-component batch as seven completed in total (75, 76, 77, 68, 71, 70, 72), as stated before work began. Add five independently implemented/tested public repositories and rerun 75/76 regression checks.
+- D014: Components 68/71/70/72 exchange captured-fact contract v1 with stable fact identities, raw-source and payload hashes, lexical monetary decimals, separate event/publication/capture times and conservative knowledge gating. This is a component-level tested contract, not an architecture mandate for all 78 components.
+- D015: The local data workflow now includes resume/quarantine/quality/reconciliation, immutable Parquet snapshots, point-in-time revisions, real observability failure/recovery webhooks, signed audit lineage and real IAM-to-audit import. Its pinned CI test passed; production deployment, distributed storage/services and broader integrations remain separate work.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.
 - P002: Choose a shared-context distribution mechanism for component repositories.
-- P003: ROADMAP.md proposes seven build phases. Component 75 is the first implementation; component 76 follows component 75, with component 77 next after its release. Validate each next component’s boundaries, dependencies, repository name, and plan before implementing it.
+- P003: ROADMAP.md proposes seven build phases. Component 75 is the first implementation; component 76 follows component 75, followed by the seven-component batch recorded in D013. Validate each next component’s boundaries, dependencies, repository name, and plan before implementing it.
 
 For future decisions, record status, date, rationale, evidence, alternatives, and affected component IDs. Do not promote a proposal to a confirmed decision without supporting user direction or an authorized implementation decision.

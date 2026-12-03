@@ -24,3 +24,9 @@ Component 75 is a standalone local IAM/secret-access service in `iamdpsingh/secu
 ## Implemented component boundary — 76
 
 Component 76 is a standalone local library/JSON CLI in `iamdpsingh/audit-and-governance`, with no external component dependency for its core. It verifies a keyed record chain, reconstructs versioned lineage, records decision/research facts, and checks signed checkpoint prefixes. Its optional IAM importer consumes component 75 export records; a real HTTP-to-CLI test verifies mapping, duplicate retries, and credential exclusion. It does not provide hosted ingestion, remote writer authorization, managed key custody, or remote checkpoint retention.
+
+## Verified local foundation workflow — components 68, 71, 70, 72, 77
+
+68 captures immutable raw bytes and emits versioned captured facts; 71 enforces schema/time/uniqueness/referential checks and exact currency-grouped totals; 70 commits native Parquet objects behind immutable transactional manifests; 72 selects only revisions available by both publication and actual capture time. 77 provides persistent metrics, redacted logs, local trace context and durable failure/recovery alert delivery. The core components remain independently runnable without sibling runtime dependencies.
+
+The optional real workflow uses installed CLIs rather than mocks: interrupted/resumed capture, quarantine, exact 0.30/0.60 USD totals, old snapshot reads, compaction, late-revision exclusion, real loopback webhooks and component 76 signed lineage. The existing real 75-to-76 import also runs. Component 72 CI pins all six sibling source revisions and repeats the workflow. Dataset sizes, local SQLite/Parquet limits, trust boundaries and unsupported production features are documented in each public component specification.

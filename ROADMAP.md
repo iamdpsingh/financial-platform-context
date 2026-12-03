@@ -2,7 +2,7 @@
 
 Created 2026-12-03. Scope: develop all 78 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-Status: 2/78 components completed for their documented local release scope: components 75 and 76, version 0.1. The remaining 76 components are not started. The optional 75-to-76 export/import workflow has been verified locally; full platform integration remains pending. Completion evidence and repository links are in COMPONENT_REGISTRY.md; production deployment and platform integration are separate milestones.
+Status: 7/78 components completed for their documented local v0.1 scope: 75, 76, 77, 68, 71, 70 and 72. The remaining 71 components are not started. The seven-component data/audit/observability workflow has passed locally and in pinned CI. Full platform integration and production deployment remain pending.
 
 ## How to use this list
 
@@ -54,28 +54,38 @@ Establish independently testable access, audit, observability, data, model, and 
 
 #### 03. Component 77 — System Observability
 
-- [ ] **Build:** Implement metrics, structured logs, traces, alerts, and health checks.
-- [ ] **Test:** Inject failures and verify alert delivery, trace continuity, redaction, and bounded telemetry overhead.
+- [x] **Build:** Implement metrics, structured logs, traces, alerts, and health checks.
+- [x] **Test:** Inject failures and verify alert delivery, trace continuity, redaction, and bounded telemetry overhead.
+
+Evidence: 21 passing tests, 92.47% local statement coverage, real CLI smoke and Python 3.12/3.13 CI. See component registry for tested revision, benchmark, scope limits and links.
 
 #### 04. Component 68 — Financial Data Ingestion
 
-- [ ] **Build:** Implement source adapters, normalization, checkpoints, retries, and raw capture.
-- [ ] **Test:** Verify malformed input, rate limits, duplicates, source outages, and restart from checkpoints.
+- [x] **Build:** Implement source adapters, normalization, checkpoints, retries, and raw capture.
+- [x] **Test:** Verify malformed input, rate limits, duplicates, source outages, and restart from checkpoints.
+
+Evidence: 23 passing tests, 95.73% local statement coverage, real CLI smoke and Python 3.12/3.13 CI. See component registry for tested revision, benchmark, scope limits and links.
 
 #### 05. Component 71 — Data Quality and Reconciliation
 
-- [ ] **Build:** Implement schema, completeness, freshness, uniqueness, and reconciliation checks.
-- [ ] **Test:** Use known bad datasets to verify detection, quarantine, false positives, and reconciliation totals.
+- [x] **Build:** Implement schema, completeness, freshness, uniqueness, and reconciliation checks.
+- [x] **Test:** Use known bad datasets to verify detection, quarantine, false positives, and reconciliation totals.
+
+Evidence: 31 passing tests, 97.25% local statement coverage, real CLI smoke and Python 3.12/3.13 CI. See component registry for tested revision, benchmark, scope limits and links.
 
 #### 06. Component 70 — Financial Data Lakehouse
 
-- [ ] **Build:** Implement raw and curated storage, metadata, partitioning, and versioned datasets.
-- [ ] **Test:** Verify round-trip accuracy, schema changes, interrupted writes, access control, and restore.
+- [x] **Build:** Implement raw and curated storage, metadata, partitioning, and versioned datasets.
+- [x] **Test:** Verify round-trip accuracy, schema changes, interrupted writes, access control, and restore.
+
+Evidence: 23 passing tests, 97.13% local statement coverage, real CLI smoke and Python 3.12/3.13 CI. See component registry for tested revision, benchmark, scope limits and links.
 
 #### 07. Component 72 — Point-in-Time Data Management
 
-- [ ] **Build:** Implement event, publication, ingestion, and revision times with as-of queries.
-- [ ] **Test:** Verify that later corrections and late arrivals never appear in earlier as-of results.
+- [x] **Build:** Implement event, publication, ingestion, and revision times with as-of queries.
+- [x] **Test:** Verify that later corrections and late arrivals never appear in earlier as-of results.
+
+Evidence: 20 passing tests, 98.89% local statement coverage, real CLI smoke and Python 3.12/3.13 CI. See component registry for tested revision, benchmark, scope limits and links.
 
 #### 08. Component 69 — Real-Time Event Processing
 
