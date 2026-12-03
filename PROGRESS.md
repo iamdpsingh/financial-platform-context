@@ -1,6 +1,6 @@
 # Progress
 
-As of 2026-12-03 (Asia/Kolkata): **20/78 components completed for documented local v0.1 scope; 58 not started.** Actual twenty-component verification passed locally and in pinned CI. Broader feature coverage/platform integration and production deployment remain separate milestones.
+As of 2026-12-03 (Asia/Kolkata): **40/78 documented local v0.1 scopes completed; 38 not started.** Actual forty-component verification passed locally and in pinned CI. Broader feature/platform coverage, empirical model validity and production deployment remain separate milestones.
 
 ## Completed components
 
@@ -26,8 +26,28 @@ As of 2026-12-03 (Asia/Kolkata): **20/78 components completed for documented loc
 | 25 | [Equity Market Intelligence](https://github.com/iamdpsingh/equity-market-intelligence) | 15 | 99.43% |
 | 26 | [Commodity Intelligence](https://github.com/iamdpsingh/commodity-intelligence) | 16 | 99.37% |
 | 27 | [Fixed Income Intelligence](https://github.com/iamdpsingh/fixed-income-intelligence) | 14 | 98.95% |
+| 28 | [Derivatives Analytics](https://github.com/iamdpsingh/derivatives-analytics) | 9 | 99.32% |
+| 12 | [Currency Intelligence](https://github.com/iamdpsingh/currency-intelligence) | 12 | 100.00% |
+| 10 | [Macroeconomic Intelligence](https://github.com/iamdpsingh/macroeconomic-intelligence) | 6 | 99.52% |
+| 11 | [Monetary Policy Intelligence](https://github.com/iamdpsingh/monetary-policy-intelligence) | 10 | 100.00% |
+| 13 | [Personal Inflation Tracker](https://github.com/iamdpsingh/personal-inflation-tracker) | 15 | 100.00% |
+| 15 | [Global Economic Observatory](https://github.com/iamdpsingh/global-economic-observatory) | 10 | 100.00% |
+| 01 | [Global News Intelligence](https://github.com/iamdpsingh/global-news-intelligence) | 9 | 100.00% |
+| 02 | [Geopolitical Intelligence](https://github.com/iamdpsingh/geopolitical-intelligence) | 10 | 100.00% |
+| 06 | [Regulatory Intelligence](https://github.com/iamdpsingh/regulatory-intelligence) | 6 | 100.00% |
+| 07 | [Alternative Data Intelligence](https://github.com/iamdpsingh/alternative-data-intelligence) | 12 | 100.00% |
+| 08 | [Financial News Verification](https://github.com/iamdpsingh/financial-news-verification) | 11 | 100.00% |
+| 09 | [Financial Knowledge Graph](https://github.com/iamdpsingh/financial-knowledge-graph) | 13 | 99.17% |
+| 05 | [Supply Chain Intelligence](https://github.com/iamdpsingh/supply-chain-intelligence) | 10 | 98.54% |
+| 03 | [Global Event Impact Engine](https://github.com/iamdpsingh/global-event-impact-engine) | 11 | 100.00% |
+| 04 | [Global Economic Contagion Engine](https://github.com/iamdpsingh/global-economic-contagion-engine) | 10 | 100.00% |
+| 14 | [Economic Forecasting](https://github.com/iamdpsingh/economic-forecasting) | 13 | 100.00% |
+| 29 | [Cross-Asset Intelligence](https://github.com/iamdpsingh/cross-asset-intelligence) | 4 | 100.00% |
+| 30 | [Market Regime Detection](https://github.com/iamdpsingh/market-regime-detection) | 7 | 100.00% |
+| 31 | [Market Sentiment Intelligence](https://github.com/iamdpsingh/market-sentiment-intelligence) | 8 | 100.00% |
+| 66 | [Prediction Accountability System](https://github.com/iamdpsingh/prediction-accountability-system) | 8 | 99.22% |
 
-**463 tests recorded across twenty suites: the prior 337 plus 126 new passing tests.** Only the new ten full suites were rerun in this batch; actual integration also re-exercised the prior ten-component workflow. The [new report](docs/verification/research-ten-components/REPORT.md) and COMPONENT_REGISTRY.md preserve exact revisions, commands, results, scope and limitations.
+**657 tests recorded across forty suites: the prior 463 plus 194 new passing tests.** Only the new twenty full suites were rerun in this batch; actual integration re-exercises the prior twenty scenarios. [Latest report](docs/verification/intelligence-twenty-components/REPORT.md) preserves exact source/evidence/CI revisions, limits and observed results.
 
 ## Verified behavior
 
@@ -52,10 +72,18 @@ As of 2026-12-03 (Asia/Kolkata): **20/78 components completed for documented loc
 - 25/26/27: raw equity actions/sessions/gross returns, negative commodity prices/compatible units/explicit rolls, regular fixed-rate bond cash flows/price-yield/risk/curve conventions.
 - All ten new repositories passed local tests, actual CLI smoke, declared benchmarks, audits/builds and Python 3.12/3.13 CI. Actual twenty-component verification passed locally and in pinned CI. The bounded SEC subset excludes NSE/BSE/general document formats; supplied observations are not a live vendor feed.
 
+## New intelligence/economic/market scopes
+
+- 28/12/10/11/13/15: European option/carry/IV math, reference FX conversion, actual-capture macro vintages, policy announcement/effective histories, structured fixed-basket receipts and definition-compatible country comparisons.
+- 01/02/06/07/08/09: supplied news revisions/citations, geopolitical assertions/disputes, regulatory notices/diffs, aggregate alternative-data coverage/rights assertions, exact-span numeric corroboration and explicit temporal graph/alias resolution. No live global feed, automated truth model or general legal interpretation is claimed.
+- 05/03/04: source-qualified supply paths, explicit impact hypotheses with counterevidence and damped mass-conserving hypothetical country networks. These are not calibrated causal loss models.
+- 14/29/30/31/66: vintage-aware baseline forecasting/nowcasting, base-currency aligned returns, causal rule regimes, supplied-score sentiment aggregation, actual-time immutable forecast registration and matured outcome scoring. No empirical forecasting/trading skill or externally notarized registration is established.
+- All twenty new suites, actual CLI smoke, benchmark/audit/build and Python 3.12/3.13 CI passed. Component 66's pinned thirty-nine-sibling integration repeats actual forty-component scenarios. Detailed supported/deferred contracts are in the latest report.
+
 ## Publication and scope
 
-All twenty completed component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
+All forty completed component repositories are public, MIT licensed and include Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The central financial-platform-context repository is private. Remaining components inherit those rules when created. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
 
 ## Next
 
-Component 28 — Derivatives Analytics. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.
+Component 23 — Bull vs. Bear AI Debate. It has not started. Follow the existing research/specification/implementation/test/evidence workflow in a separate public repository.

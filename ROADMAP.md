@@ -2,7 +2,7 @@
 
 Created 2026-12-03. Scope: develop all 78 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-Status: 20/78 components completed for documented local v0.1 scope: 75, 76, 77, 68, 71, 70, 72, 69, 73, 74, 17, 16, 18, 19, 20, 21, 22, 25, 26 and 27. The remaining 58 components are not started. Actual twenty-component verification passed locally and in pinned CI. Full feature coverage/platform integration and production deployment remain separate milestones.
+Status: 40/78 components completed for documented local v0.1 scope; 38 not started. The original component IDs/names remain unchanged. Actual forty-component scenarios passed locally and in pinned CI. Full master-scope feature coverage, empirical model validity, production deployment and broader platform topology remain separate milestones.
 
 ## How to use this list
 
@@ -184,33 +184,45 @@ Evidence: 14 passing tests, 98.95% statement coverage, actual CLI smoke, benchma
 
 #### 21. Component 28 — Derivatives Analytics
 
-- [ ] **Build:** Implement explicitly scoped options and futures pricing, sensitivities, and implied volatility.
-- [ ] **Test:** Verify pricing identities where applicable, limiting cases, numerical convergence, and invalid market inputs.
+- [x] **Build:** Implement explicitly scoped options and futures pricing, sensitivities, and implied volatility.
+- [x] **Test:** Verify pricing identities where applicable, limiting cases, numerical convergence, and invalid market inputs.
+
+Evidence: 9 passing tests, 99.32% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 22. Component 12 — Currency Intelligence
 
-- [ ] **Build:** Implement currency pairs, conversion, reference timestamps, and FX exposure calculations.
-- [ ] **Test:** Verify quote inversion, cross rates, rounding, stale quotes, and multi-currency totals.
+- [x] **Build:** Implement currency pairs, conversion, reference timestamps, and FX exposure calculations.
+- [x] **Test:** Verify quote inversion, cross rates, rounding, stale quotes, and multi-currency totals.
+
+Evidence: 12 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 23. Component 10 — Macroeconomic Intelligence
 
-- [ ] **Build:** Implement macro series ingestion, units, vintages, and release calendars.
-- [ ] **Test:** Verify revisions, seasonal adjustments, frequency conversion, missing releases, and historical availability.
+- [x] **Build:** Implement macro series ingestion, units, vintages, and release calendars.
+- [x] **Test:** Verify revisions, seasonal adjustments, frequency conversion, missing releases, and historical availability.
+
+Evidence: 6 passing tests, 99.52% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 24. Component 11 — Monetary Policy Intelligence
 
-- [ ] **Build:** Implement central-bank decisions, rate histories, statements, and policy-event records.
-- [ ] **Test:** Verify announcement versus effective dates, time zones, revisions, and cited statement extraction.
+- [x] **Build:** Implement central-bank decisions, rate histories, statements, and policy-event records.
+- [x] **Test:** Verify announcement versus effective dates, time zones, revisions, and cited statement extraction.
+
+Evidence: 10 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 25. Component 13 — Personal Inflation Tracker
 
-- [ ] **Build:** Implement receipt extraction, item matching, basket calculations, and CPI comparison.
-- [ ] **Test:** Compare annotated receipts and hand-worked baskets; verify quantity changes, substitutions, missing items, and image privacy.
+- [x] **Build:** Implement receipt extraction, item matching, basket calculations, and CPI comparison.
+- [x] **Test:** Compare annotated receipts and hand-worked baskets; verify quantity changes, substitutions, missing items, and image privacy.
+
+Evidence: 15 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 26. Component 15 — Global Economic Observatory
 
-- [ ] **Build:** Implement comparable country indicators and a country-comparison interface.
-- [ ] **Test:** Verify incompatible definitions, currencies, base years, missing countries, and timestamp alignment.
+- [x] **Build:** Implement comparable country indicators and a country-comparison interface.
+- [x] **Test:** Verify incompatible definitions, currencies, base years, missing countries, and timestamp alignment.
+
+Evidence: 10 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 ### Phase 3: Global and derived intelligence (16 components)
 
@@ -218,73 +230,101 @@ Build derived analysis on available data while keeping evidence, time availabili
 
 #### 27. Component 01 — Global News Intelligence
 
-- [ ] **Build:** Implement news acquisition, deduplication, entity tagging, and event classification.
-- [ ] **Test:** Evaluate labeled stories, syndicated duplicates, corrections, timestamps, source outages, and language coverage.
+- [x] **Build:** Implement news acquisition, deduplication, entity tagging, and event classification.
+- [x] **Test:** Evaluate labeled stories, syndicated duplicates, corrections, timestamps, source outages, and language coverage.
+
+Evidence: 9 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 28. Component 02 — Geopolitical Intelligence
 
-- [ ] **Build:** Implement geopolitical event records with entities, locations, timelines, and evidence.
-- [ ] **Test:** Verify entity ambiguity, contested reports, chronology, source citations, and uncertain classifications.
+- [x] **Build:** Implement geopolitical event records with entities, locations, timelines, and evidence.
+- [x] **Test:** Verify entity ambiguity, contested reports, chronology, source citations, and uncertain classifications.
+
+Evidence: 10 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 29. Component 06 — Regulatory Intelligence
 
-- [ ] **Build:** Implement regulatory source tracking, document differences, and jurisdiction tagging.
-- [ ] **Test:** Verify amendments, withdrawn notices, effective versus publication dates, duplicate alerts, and source traceability.
+- [x] **Build:** Implement regulatory source tracking, document differences, and jurisdiction tagging.
+- [x] **Test:** Verify amendments, withdrawn notices, effective versus publication dates, duplicate alerts, and source traceability.
+
+Evidence: 6 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 30. Component 07 — Alternative Data Intelligence
 
-- [ ] **Build:** Implement selected alternative-data adapters, provenance, normalization, and coverage tracking.
-- [ ] **Test:** Verify licensing assumptions, missingness, geographic bias, timestamp leakage, and source changes.
+- [x] **Build:** Implement selected alternative-data adapters, provenance, normalization, and coverage tracking.
+- [x] **Test:** Verify licensing assumptions, missingness, geographic bias, timestamp leakage, and source changes.
+
+Evidence: 12 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 31. Component 08 — Financial News Verification
 
-- [ ] **Build:** Implement claim extraction, source comparison, contradiction tracking, and uncertainty labels.
-- [ ] **Test:** Evaluate corroborated, false, contradictory, and unresolved examples; verify citation fidelity and safe abstention.
+- [x] **Build:** Implement claim extraction, source comparison, contradiction tracking, and uncertainty labels.
+- [x] **Test:** Evaluate corroborated, false, contradictory, and unresolved examples; verify citation fidelity and safe abstention.
+
+Evidence: 11 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 32. Component 09 — Financial Knowledge Graph
 
-- [ ] **Build:** Implement entity resolution, typed relationships, provenance, and temporal graph queries.
-- [ ] **Test:** Verify identity collisions, duplicate edges, historical queries, conflicting evidence, and reproducible graph updates.
+- [x] **Build:** Implement entity resolution, typed relationships, provenance, and temporal graph queries.
+- [x] **Test:** Verify identity collisions, duplicate edges, historical queries, conflicting evidence, and reproducible graph updates.
+
+Evidence: 13 passing tests, 99.17% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 33. Component 05 — Supply Chain Intelligence
 
-- [ ] **Build:** Implement supplier-customer links, exposure paths, evidence, and coverage limitations.
-- [ ] **Test:** Verify known graph fixtures, cycles, time-valid links, unknown suppliers, and unsupported relationship rejection.
+- [x] **Build:** Implement supplier-customer links, exposure paths, evidence, and coverage limitations.
+- [x] **Test:** Verify known graph fixtures, cycles, time-valid links, unknown suppliers, and unsupported relationship rejection.
+
+Evidence: 10 passing tests, 98.54% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 34. Component 03 — Global Event Impact Engine
 
-- [ ] **Build:** Implement evidence-linked event-to-asset impact hypotheses and scenario paths.
-- [ ] **Test:** Verify temporal ordering, traceable assumptions, contradictory evidence, and separation of association from causal claims.
+- [x] **Build:** Implement evidence-linked event-to-asset impact hypotheses and scenario paths.
+- [x] **Test:** Verify temporal ordering, traceable assumptions, contradictory evidence, and separation of association from causal claims.
+
+Evidence: 11 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 35. Component 04 — Global Economic Contagion Engine
 
-- [ ] **Build:** Implement explicitly parameterized cross-country shock propagation.
-- [ ] **Test:** Verify zero-shock behavior, conservation constraints where defined, cycles, sensitivity, and documented model limits.
+- [x] **Build:** Implement explicitly parameterized cross-country shock propagation.
+- [x] **Test:** Verify zero-shock behavior, conservation constraints where defined, cycles, sensitivity, and documented model limits.
+
+Evidence: 10 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 36. Component 14 — Economic Forecasting
 
-- [ ] **Build:** Implement versioned economic forecasts, baseline models, and uncertainty intervals.
-- [ ] **Test:** Use vintage-aware rolling evaluation; verify leakage prevention, baseline comparison, and interval coverage.
+- [x] **Build:** Implement versioned economic forecasts, baseline models, and uncertainty intervals.
+- [x] **Test:** Use vintage-aware rolling evaluation; verify leakage prevention, baseline comparison, and interval coverage.
+
+Evidence: 13 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 37. Component 29 — Cross-Asset Intelligence
 
-- [ ] **Build:** Implement aligned cross-asset returns, dependence measures, and exposure relationships.
-- [ ] **Test:** Verify trading-calendar alignment, currency normalization, lag choices, missing data, and unstable correlations.
+- [x] **Build:** Implement aligned cross-asset returns, dependence measures, and exposure relationships.
+- [x] **Test:** Verify trading-calendar alignment, currency normalization, lag choices, missing data, and unstable correlations.
+
+Evidence: 4 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 38. Component 30 — Market Regime Detection
 
-- [ ] **Build:** Implement defined market-state features, detection, and state history.
-- [ ] **Test:** Verify online versus retrospectively revised labels, stability, transition lag, and time-separated evaluation.
+- [x] **Build:** Implement defined market-state features, detection, and state history.
+- [x] **Test:** Verify online versus retrospectively revised labels, stability, transition lag, and time-separated evaluation.
+
+Evidence: 7 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 39. Component 31 — Market Sentiment Intelligence
 
-- [ ] **Build:** Implement entity-aware sentiment aggregation with source and time attribution.
-- [ ] **Test:** Evaluate labeled finance text, negation, duplicate stories, source bias, drift, and future-information leakage.
+- [x] **Build:** Implement entity-aware sentiment aggregation with source and time attribution.
+- [x] **Test:** Evaluate labeled finance text, negation, duplicate stories, source bias, drift, and future-information leakage.
+
+Evidence: 8 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 40. Component 66 — Prediction Accountability System
 
-- [ ] **Build:** Implement timestamped forecast registration, immutable versions, outcomes, and scoring.
-- [ ] **Test:** Verify preregistration, no silent edits, horizon maturity, outcome revisions, scoring, and missing outcomes.
+- [x] **Build:** Implement timestamped forecast registration, immutable versions, outcomes, and scoring.
+- [x] **Test:** Verify preregistration, no silent edits, horizon maturity, outcome revisions, scoring, and missing outcomes.
+
+Evidence: 8 passing tests, 99.22% statement coverage, actual CLI smoke, benchmark/audit/build, Python 3.12/3.13 CI and actual forty-component verification. Checkboxes close only the bounded local v0.1 contract: supplied normalized data/annotations, explicit numerical assumptions and synthetic validation. Deferred acquisition/model capabilities and lack of empirical truth/causal/predictive validity are in the [batch report](docs/verification/intelligence-twenty-components/REPORT.md).
 
 #### 41. Component 23 — Bull vs. Bear AI Debate
 

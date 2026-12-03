@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-03",
+  "new_tests": 194,
+  "recorded_suite_total": 657,
+  "context_visibility": "PRIVATE",
+  "components": [
+    {
+      "id": 28,
+      "id_label": "28",
+      "name": "Derivatives Analytics",
+      "domain": "Market Intelligence",
+      "slug": "derivatives-analytics",
+      "tests": 9,
+      "coverage": "99.32",
+      "repository": "https://github.com/iamdpsingh/derivatives-analytics",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "22e321c62ec186e56ab9fe1c9295d7fcb0a3c189",
+      "tested_source": "5266984a21bd17c5ea04b7d004a3058090fa0f5e",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47142864441,
+        "headSha": "22e321c62ec186e56ab9fe1c9295d7fcb0a3c189",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/derivatives-analytics/actions/runs/47142864441"
+      },
+      "dependencies": "Standalone European options/carry; optional 11 supplied rate adapter verified",
+      "benchmark": {
+        "component_id": 28,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 0.965,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "id_label": "12",
+      "name": "Currency Intelligence",
+      "domain": "Economic Intelligence",
+      "slug": "currency-intelligence",
+      "tests": 12,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/currency-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "1a8019f6546cd7f72911e354ab8d05e9b52a75f4",
+      "tested_source": "dcea4760046b4356f6b1b80f27fb8621a9ddc68f",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47142890668,
+        "headSha": "1a8019f6546cd7f72911e354ab8d05e9b52a75f4",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/currency-intelligence/actions/runs/47142890668"
+      },
+      "dependencies": "Standalone reference FX quotes and exposure conversion",
+      "benchmark": {
+        "component_id": 12,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 2.43,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "id_label": "10",
+      "name": "Macroeconomic Intelligence",
+      "domain": "Economic Intelligence",
+      "slug": "macroeconomic-intelligence",
+      "tests": 6,
+      "coverage": "99.52",
+      "repository": "https://github.com/iamdpsingh/macroeconomic-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "275a67a7f2e43b54c211d9cf29faeaed4feb686a",
+      "tested_source": "7e512f4befa7151d13feb3e350a3a3a484a4674c",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47142922338,
+        "headSha": "275a67a7f2e43b54c211d9cf29faeaed4feb686a",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/macroeconomic-intelligence/actions/runs/47142922338"
+      },
+      "dependencies": "Standalone immutable vintages; actual-capture adapter to 14 verified",
+      "benchmark": {
+        "component_id": 10,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 56.912,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "id_label": "11",
+      "name": "Monetary Policy Intelligence",
+      "domain": "Economic Intelligence",
+      "slug": "monetary-policy-intelligence",
+      "tests": 10,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/monetary-policy-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "9f7ee9d31081408eef7f16b5f5d0bd16a1335bea",
+      "tested_source": "33333c6ea1702d2e1689a4eb3b122e2bb166985b",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47142952017,
+        "headSha": "9f7ee9d31081408eef7f16b5f5d0bd16a1335bea",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/monetary-policy-intelligence/actions/runs/47142952017"
+      },
+      "dependencies": "Standalone supplied decisions; rate handoff to 28 verified",
+      "benchmark": {
+        "component_id": 11,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 51.571,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "id_label": "13",
+      "name": "Personal Inflation Tracker",
+      "domain": "Economic Intelligence",
+      "slug": "personal-inflation-tracker",
+      "tests": 15,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/personal-inflation-tracker",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "6325ec6e5e1b27f1bb0daf37e4f948aeaa4e564b",
+      "tested_source": "b2d933c1074686b3968284511462c985ed31be18",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47142981292,
+        "headSha": "6325ec6e5e1b27f1bb0daf37e4f948aeaa4e564b",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/personal-inflation-tracker/actions/runs/47142981292"
+      },
+      "dependencies": "Standalone structured receipt CSV, explicit item/CPI assumptions",
+      "benchmark": {
+        "component_id": 13,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 3.467,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "id_label": "15",
+      "name": "Global Economic Observatory",
+      "domain": "Economic Intelligence",
+      "slug": "global-economic-observatory",
+      "tests": 10,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/global-economic-observatory",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "2ca3e1dcf10adc2dbb939bce00c12c0556478acd",
+      "tested_source": "4a0ee9c2189535c1cf7388dc6a5b98e11f525cc9",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143010806,
+        "headSha": "2ca3e1dcf10adc2dbb939bce00c12c0556478acd",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/global-economic-observatory/actions/runs/47143010806"
+      },
+      "dependencies": "Standalone normalized country indicators/definitions",
+      "benchmark": {
+        "component_id": 15,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 2.338,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 1,
+      "id_label": "01",
+      "name": "Global News Intelligence",
+      "domain": "Global Intelligence",
+      "slug": "global-news-intelligence",
+      "tests": 9,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/global-news-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "30be7a33f903ccc8c85a27fef3fe64bcc729eb0b",
+      "tested_source": "7119e8af551af70009d5e03f260ed2445cd48f59",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143042143,
+        "headSha": "30be7a33f903ccc8c85a27fef3fe64bcc729eb0b",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/global-news-intelligence/actions/runs/47143042143"
+      },
+      "dependencies": "Standalone immutable local story snapshots; cited adapter to 08 verified",
+      "benchmark": {
+        "component_id": 1,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 40.764,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "id_label": "02",
+      "name": "Geopolitical Intelligence",
+      "domain": "Global Intelligence",
+      "slug": "geopolitical-intelligence",
+      "tests": 10,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/geopolitical-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "10ed26e987b727b3c9a1dd99354806f2899e4387",
+      "tested_source": "12147fd4467c45b54b903df9c2657f83c2517269",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143070181,
+        "headSha": "10ed26e987b727b3c9a1dd99354806f2899e4387",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/geopolitical-intelligence/actions/runs/47143070181"
+      },
+      "dependencies": "Standalone supplied geopolitical assertions/disputes",
+      "benchmark": {
+        "component_id": 2,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 42.372,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "id_label": "06",
+      "name": "Regulatory Intelligence",
+      "domain": "Global Intelligence",
+      "slug": "regulatory-intelligence",
+      "tests": 6,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/regulatory-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "d7e6edd88100a57a85ee77fd231399cae99c446f",
+      "tested_source": "3d55c4dfdd0adea258ca5d503340f117ab5fb8a9",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143094857,
+        "headSha": "d7e6edd88100a57a85ee77fd231399cae99c446f",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/regulatory-intelligence/actions/runs/47143094857"
+      },
+      "dependencies": "Standalone supplied regulatory notice versions/text diffs",
+      "benchmark": {
+        "component_id": 6,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 42.307,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "id_label": "07",
+      "name": "Alternative Data Intelligence",
+      "domain": "Global Intelligence",
+      "slug": "alternative-data-intelligence",
+      "tests": 12,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/alternative-data-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "885985dfc13d9d7e01b640c5836cc7b8c38ea965",
+      "tested_source": "fd80900c30202ffc05b59d0335e3cdd6b03d7cfc",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143123392,
+        "headSha": "885985dfc13d9d7e01b640c5836cc7b8c38ea965",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/alternative-data-intelligence/actions/runs/47143123392"
+      },
+      "dependencies": "Standalone licensed-use assertions and aggregate CSV coverage",
+      "benchmark": {
+        "component_id": 7,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 1.651,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "id_label": "08",
+      "name": "Financial News Verification",
+      "domain": "Global Intelligence",
+      "slug": "financial-news-verification",
+      "tests": 11,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/financial-news-verification",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "ec0bc51f4c1cc1bee6345c6f98f8088f6e96d430",
+      "tested_source": "d19d2d4e767c6e7fffaf03d30179a41f339e1570",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143808835,
+        "headSha": "ec0bc51f4c1cc1bee6345c6f98f8088f6e96d430",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/financial-news-verification/actions/runs/47143808835"
+      },
+      "dependencies": "Standalone annotated numeric evidence; real 01 story handoff verified",
+      "benchmark": {
+        "component_id": 8,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 2.273,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "id_label": "09",
+      "name": "Financial Knowledge Graph",
+      "domain": "Global Intelligence",
+      "slug": "financial-knowledge-graph",
+      "tests": 13,
+      "coverage": "99.17",
+      "repository": "https://github.com/iamdpsingh/financial-knowledge-graph",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "807023806e3915dfbb2075dcd0248450da05ca31",
+      "tested_source": "1d5dfd06183684780a9d780434807da3a2697c9e",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143177968,
+        "headSha": "807023806e3915dfbb2075dcd0248450da05ca31",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/financial-knowledge-graph/actions/runs/47143177968"
+      },
+      "dependencies": "Standalone temporal graph snapshots; asserted-link handoff to 05 verified",
+      "benchmark": {
+        "component_id": 9,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 56.992,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "id_label": "05",
+      "name": "Supply Chain Intelligence",
+      "domain": "Global Intelligence",
+      "slug": "supply-chain-intelligence",
+      "tests": 10,
+      "coverage": "98.54",
+      "repository": "https://github.com/iamdpsingh/supply-chain-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "6816ab8e7a19e62cf71f2b351161154dbd53b4de",
+      "tested_source": "b8a10149d9781fc2e79dd728104d066ea0aec28b",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143204098,
+        "headSha": "6816ab8e7a19e62cf71f2b351161154dbd53b4de",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/supply-chain-intelligence/actions/runs/47143204098"
+      },
+      "dependencies": "Standalone supplied input shares; real 09\u219205\u219203 scenario path verified",
+      "benchmark": {
+        "component_id": 5,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 2.767,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "id_label": "03",
+      "name": "Global Event Impact Engine",
+      "domain": "Global Intelligence",
+      "slug": "global-event-impact-engine",
+      "tests": 11,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/global-event-impact-engine",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "a9eca58008e5970b565a98d0b33bb6f3fc0af31a",
+      "tested_source": "b1d6116e89a7b913691e14d095d9f7f89bf76194",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143236385,
+        "headSha": "a9eca58008e5970b565a98d0b33bb6f3fc0af31a",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/global-event-impact-engine/actions/runs/47143236385"
+      },
+      "dependencies": "Standalone explicit impact assumptions; 05 path/citation handoff verified",
+      "benchmark": {
+        "component_id": 3,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 1.937,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "id_label": "04",
+      "name": "Global Economic Contagion Engine",
+      "domain": "Global Intelligence",
+      "slug": "global-economic-contagion-engine",
+      "tests": 10,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/global-economic-contagion-engine",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "5f8a33f432393e2415cf7024fcb0f34e4c7bc7e0",
+      "tested_source": "9ec79ea72e952c2cc59f4dc2611f5e97f4e6d661",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143260656,
+        "headSha": "5f8a33f432393e2415cf7024fcb0f34e4c7bc7e0",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/global-economic-contagion-engine/actions/runs/47143260656"
+      },
+      "dependencies": "Standalone explicit damped allocation network",
+      "benchmark": {
+        "component_id": 4,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 1.945,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "id_label": "14",
+      "name": "Economic Forecasting",
+      "domain": "Economic Intelligence",
+      "slug": "economic-forecasting",
+      "tests": 13,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/economic-forecasting",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "693b8294c05e794d766847233d1ecb30be2d9eb0",
+      "tested_source": "b5a899e5825bb74a55061155e6d076d61f2f7450",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143289191,
+        "headSha": "693b8294c05e794d766847233d1ecb30be2d9eb0",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/economic-forecasting/actions/runs/47143289191"
+      },
+      "dependencies": "Standalone supplied vintages; real 10 adapter and 66 registration handoff verified",
+      "benchmark": {
+        "component_id": 14,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 11.97,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "id_label": "29",
+      "name": "Cross-Asset Intelligence",
+      "domain": "Market Intelligence",
+      "slug": "cross-asset-intelligence",
+      "tests": 4,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/cross-asset-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "2bba058d67c72b3883bc4fcd8bd5f54b9f16087a",
+      "tested_source": "6d12a45b59e543908c26fa2aafa0d1f3fff0257e",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143321428,
+        "headSha": "2bba058d67c72b3883bc4fcd8bd5f54b9f16087a",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/cross-asset-intelligence/actions/runs/47143321428"
+      },
+      "dependencies": "Standalone normalized total-return/FX inputs; actual 30 handoff verified",
+      "benchmark": {
+        "component_id": 29,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 9.919,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "id_label": "30",
+      "name": "Market Regime Detection",
+      "domain": "Market Intelligence",
+      "slug": "market-regime-detection",
+      "tests": 7,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/market-regime-detection",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "61bf1bc8a7892713fcd89a0d7373bee5744eaa7f",
+      "tested_source": "709355d3ebcc8e37d6d97d728a625e52ab87dfdd",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143352377,
+        "headSha": "61bf1bc8a7892713fcd89a0d7373bee5744eaa7f",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/market-regime-detection/actions/runs/47143352377"
+      },
+      "dependencies": "Standalone causal trailing rule; real normalized 29 return handoff verified",
+      "benchmark": {
+        "component_id": 30,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 7.071,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "id_label": "31",
+      "name": "Market Sentiment Intelligence",
+      "domain": "Market Intelligence",
+      "slug": "market-sentiment-intelligence",
+      "tests": 8,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/market-sentiment-intelligence",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "9e305b46e2b4e2583fd7f970a47553c7b825890a",
+      "tested_source": "79d6bd4a4ec54d10b809cf3100a0073364e41084",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143387688,
+        "headSha": "9e305b46e2b4e2583fd7f970a47553c7b825890a",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/market-sentiment-intelligence/actions/runs/47143387688"
+      },
+      "dependencies": "Standalone supplied scores; real 20 cited lexical-score handoff verified",
+      "benchmark": {
+        "component_id": 31,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 2.443,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 66,
+      "id_label": "66",
+      "name": "Prediction Accountability System",
+      "domain": "Financial Research and Simulation Laboratory",
+      "slug": "prediction-accountability-system",
+      "tests": 8,
+      "coverage": "99.22",
+      "repository": "https://github.com/iamdpsingh/prediction-accountability-system",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "bd63cf72b68c4138fe87723e11666c421cf9cbfb",
+      "tested_source": "f4924018382f3db769b35f30db70d4c99d18e924",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47143901517,
+        "headSha": "bd63cf72b68c4138fe87723e11666c421cf9cbfb",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/prediction-accountability-system/actions/runs/47143901517"
+      },
+      "dependencies": "Standalone actual-time forecast journal; 14 handoff and forty-component verification host",
+      "benchmark": {
+        "component_id": 66,
+        "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+        "operations": 100,
+        "elapsed_ms": 43.857,
+        "budget_ms": 10000,
+        "passed": true,
+        "environment": {
+          "python": "3.12.12",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    }
+  ]
+}
