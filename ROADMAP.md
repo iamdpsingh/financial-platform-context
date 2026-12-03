@@ -2,7 +2,7 @@
 
 Created 2026-12-03. Scope: develop all 78 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-Status: 1/78 components completed for its documented local release scope: component 75, version 0.1. The remaining 77 components are not started. Completion evidence and repository links are in COMPONENT_REGISTRY.md; production deployment and platform integration are separate milestones.
+Status: 2/78 components completed for their documented local release scope: components 75 and 76, version 0.1. The remaining 76 components are not started. The optional 75-to-76 export/import workflow has been verified locally; full platform integration remains pending. Completion evidence and repository links are in COMPONENT_REGISTRY.md; production deployment and platform integration are separate milestones.
 
 ## How to use this list
 
@@ -49,8 +49,8 @@ Establish independently testable access, audit, observability, data, model, and 
 
 #### 02. Component 76 — Audit and Governance
 
-- [ ] **Build:** Implement audit events, provenance records, and decision history.
-- [ ] **Test:** Verify missing-event detection, attribution, tamper detection, and lineage reconstruction.
+- [x] **Build:** Implement audit events, provenance records, and decision history. Completed for version 0.1 local scope; repository and boundaries are in the registry.
+- [x] **Test:** Verify missing-event detection, attribution, tamper detection, and lineage reconstruction. 78 tests passed; 99.21% local statement coverage; real component 75 integration and Linux CI on Python 3.12/3.13 passed. Tail removal requires a trusted earlier checkpoint.
 
 #### 03. Component 77 — System Observability
 

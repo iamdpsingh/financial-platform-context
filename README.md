@@ -32,7 +32,7 @@ Component implementation and tests belong in their respective repositories. Shar
 
 ## Current implementation status
 
-1/78 local component releases completed: [75 — Security and Access Management](https://github.com/iamdpsingh/security-and-access-management), version 0.1. [Registry](COMPONENT_REGISTRY.md) records its tested revision and evidence. The other 77 components are not started. Platform integration and production readiness are tracked separately.
+2/78 local component releases completed: [75 — Security and Access Management](https://github.com/iamdpsingh/security-and-access-management) and [76 — Audit and Governance](https://github.com/iamdpsingh/audit-and-governance), version 0.1. [Registry](COMPONENT_REGISTRY.md) records tested revisions and evidence. The other 76 components are not started. The optional 75-to-76 audit import is locally verified; full platform integration and production readiness are separate milestones.
 
 ## Owner and license
 

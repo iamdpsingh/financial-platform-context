@@ -19,4 +19,8 @@ No dependency graph or architecture has yet been validated.
 
 ## Implemented component boundary — 75
 
-Component 75 is a standalone local IAM/secret-access service in `iamdpsingh/security-and-access-management`. It has no dependency on another component repository for version 0.1. Its local security events are not the future component 76 audit system. Export to 76 and telemetry to 77 remain pending integrations. See that repository’s specification, architecture, and security limits; its stack does not constrain the remaining components.
+Component 75 is a standalone local IAM/secret-access service in `iamdpsingh/security-and-access-management`. It has no dependency on another component repository for version 0.1. Its local security events are not the future component 76 audit system. The optional component 76 batch import has been verified against a temporary real component 75 HTTP server. Continuous export/delivery and telemetry to 77 remain pending. See that repository’s specification, architecture, and security limits; its stack does not constrain the remaining components.
+
+## Implemented component boundary — 76
+
+Component 76 is a standalone local library/JSON CLI in `iamdpsingh/audit-and-governance`, with no external component dependency for its core. It verifies a keyed record chain, reconstructs versioned lineage, records decision/research facts, and checks signed checkpoint prefixes. Its optional IAM importer consumes component 75 export records; a real HTTP-to-CLI test verifies mapping, duplicate retries, and credential exclusion. It does not provide hosted ingestion, remote writer authorization, managed key custody, or remote checkpoint retention.

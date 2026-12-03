@@ -20,10 +20,12 @@
 
 - D011: Keep `financial-platform-context` private and all 78 component repositories public. This supersedes D010’s visibility choice for the central repository; MIT licensing and owner attribution remain in effect. Retest component 75 before proceeding to component 76.
 
+- D012: After the requested component 75 retest passed, implement component 76 as an independently runnable local audit/lineage/decision ledger with strict facts, atomic SQLite batches, HMAC-SHA256 record chaining, signed checkpoints, and an optional component 75 export importer. The signer/host is trusted, event storage is plaintext, and an independently retained checkpoint is required for suffix/rollback detection. No production audit service or regulatory certification is claimed.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.
 - P002: Choose a shared-context distribution mechanism for component repositories.
-- P003: ROADMAP.md proposes seven build phases. Component 75 is the first implementation; component 76 is next in sequence. Validate each next component’s boundaries, dependencies, repository name, and plan before implementing it.
+- P003: ROADMAP.md proposes seven build phases. Component 75 is the first implementation; component 76 follows component 75, with component 77 next after its release. Validate each next component’s boundaries, dependencies, repository name, and plan before implementing it.
 
 For future decisions, record status, date, rationale, evidence, alternatives, and affected component IDs. Do not promote a proposal to a confirmed decision without supporting user direction or an authorized implementation decision.
