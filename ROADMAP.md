@@ -1,8 +1,8 @@
-# Roadmap — Build and Test All 80 Components
+# Roadmap — Build and Test All 83 Components
 
-Created 2026-12-03. Expanded 2026-12-04 with IDs 79/80. Scope: develop all 80 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
+Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Scope: develop all 83 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-Status: 78/80 components completed for documented local v0.1 scope; 2 not started (79/80). Existing verification covers the original 78 only. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
+Status: 78/83 components completed for documented local v0.1 scope; 5 not started (79–83). Components 81–83 require full standalone-project acceptance, not just the original bounded local-release gates. Existing verification covers the original 78 only. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
 
 ## How to use this list
 
@@ -621,6 +621,25 @@ Added by the user on 2026-12-04. Component names and inclusion are confirmed; th
 
 - [ ] **Build:** Implement actual trainable neural hedging policies for an explicitly scoped option liability, hedge instruments, rebalancing schedule, transaction costs, funding/financing conventions, constraints and declared risk objective. Provide versioned training artifacts and a conventional delta-hedging benchmark; distinguish assumed simulator dynamics from observed data.
 - [ ] **Test:** Verify payoff/valuation reference cases, self-financing and funding/cost accounting, causal features, expiry/settlement, positions/limits, extreme paths and deterministic seeds. Separate training/validation/untouched evaluation paths or periods and report baseline comparisons, terminal hedging-error distributions, tail risk, turnover/costs and sensitivity across seeds and misspecified market dynamics. Verify independent risk and paper adapters before claiming integration; neither calibration nor hedge superiority follows from passing software tests.
+
+### Phase 9: Full standalone AI projects (3 components; not started)
+
+The user requires each of 81–83 to be a complete independently usable project and a composable component in its own repository. Follow [the full-project requirements](docs/planning/standalone-ai-projects.md). Product-specific contracts, datasets, providers, budgets and measurable release thresholds must be established before implementation. Interim demos/prototypes remain in progress; the original 78-component CI does not validate these projects.
+
+#### 81. Component 81 — Self-Improving AI Trading Agent
+
+- [ ] **Build:** Deliver the standalone strategy discovery → experiment → independent validation → bounded optimization/adaptation → paper monitoring → version/rollback workflow, with usable interfaces, persistent state, independent risk controls, evaluation reports and operational documentation. Reuse compatible research components through explicit contracts; provide actual model/strategy improvement experiments rather than a relabeled fixed rule.
+- [ ] **Test:** Verify causal data and frozen holdouts, recorded search trials/selection bias, realistic costs/fills, baseline and multi-seed comparisons, adaptation rejection/rollback, risk/kill/restart behavior, provider failures, authorization, audit and measured workload/recovery. Complete the full-project acceptance matrix; software tests alone do not prove profitable adaptation.
+
+#### 82. Component 82 — Advanced RAG System
+
+- [ ] **Build:** Deliver a standalone multi-source knowledge product with ingestion/update/delete pipelines, provenance/versioned indexing, retrieval/reranking, contextual answers, source-backed claim checks, abstention/conflict handling, identity/collection permissions, usable query/admin interfaces and operations documentation. Specify and implement the supported modalities and providers.
+- [ ] **Test:** Use frozen versioned evaluation sets to measure retrieval and answer/citation quality; test unanswerable/conflicting/stale material, access isolation before retrieval, prompt injection, malicious documents, source deletion/reindexing, provider outages and resource limits. Measure latency/cost/load and backup/restore behavior and complete the full-project acceptance matrix; citations alone do not establish truth.
+
+#### 83. Component 83 — Autonomous Research AI System
+
+- [ ] **Build:** Deliver a standalone bounded research workflow for scoping questions, gathering sources, formulating hypotheses, planning and running sandboxed experiments, analyzing results, independently verifying findings and publishing reproducible evidence-linked reports. Include resumable jobs, budgets/capabilities, review controls and operations documentation; implement and evaluate each claimed research domain.
+- [ ] **Test:** Verify evidence/source integrity, hypothesis-to-experiment traceability, reproducibility and negative findings; test fabricated/circular support, contradictory results, tool/agent failures, checkpoint recovery, budget/time limits, sandbox/network boundaries and review enforcement. Evaluate research quality against independent tasks/rubrics and complete the full-project acceptance matrix; autonomy does not establish scientific validity.
 
 ## Save each completed component in the central registry
 

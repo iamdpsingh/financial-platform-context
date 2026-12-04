@@ -71,6 +71,9 @@
 
 - D050 (2026-12-04): The user asks to retain the supplied ML/AI notes and repository references in the context for use in relevant future component/project development. Record this future-use intent without mandating all techniques, selecting algorithms, starting implementation or changing existing component completion claims. Scope and status remain 80 components: 78 completed local v0.1 releases and 79/80 not started.
 
+- D051 (2026-12-04): The user adds 81 — Self-Improving AI Trading Agent, 82 — Advanced RAG System and 83 — Autonomous Research AI System. Each must be both a reusable component and a full independently usable industrial project in its own public MIT repository, not completed merely by a thin wrapper or bounded local prototype. Preserve IDs 01–80, expand current scope to 83, and record 78 existing local releases / 5 not-started additions (79–83). Detailed product scope and measurable full-project acceptance must be specified and evidenced before completion; no implementation or production readiness is claimed now.
+- D052 (2026-12-04): Retain the stated potential applications of 81–83, including ArthaVenture and TRĀYAK, as downstream reuse targets without renaming this platform or authorizing work on those separate products. Keep candidate component reuse unverified until contracts are tested. Confirm the three supplied repositories remain in the master context reference list without duplicate entries or additional component counts. Shared context remains PRIVATE and the public MIT/owner attribution policy extends to all 83 scoped component repositories when created.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.

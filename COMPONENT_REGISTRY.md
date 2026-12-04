@@ -1,6 +1,6 @@
 # Component Registry
 
-Current scope: **80 components; 78 completed local v0.1 scopes and 2 not started (79/80)**. Prior all-component evidence covers original IDs 01–78 only.
+Current scope: **83 components; 78 completed local v0.1 scopes and 5 not started (79–83)**. Prior all-component evidence covers original IDs 01–78 only.
 
 IDs, names, and domains come from MASTER_SCOPE.md. Repository mappings and dependencies are recorded as components are implemented; unassigned entries remain TBD. “TBD” indicates unknown, not no dependencies. Status applies to this workspace.
 
@@ -86,6 +86,9 @@ IDs, names, and domains come from MASTER_SCOPE.md. Repository mappings and depen
 | 78 | Intelligence Command Centre | Shared Engineering Infrastructure | [Repository](https://github.com/iamdpsingh/intelligence-command-centre) | Standalone authorized snapshot CLI/loopback browser; actual 75 IAM introspection, 76 signed audit export, 78-ID views and all-component workflow host | Completed (v0.1 local scope) | [be30c37](https://github.com/iamdpsingh/intelligence-command-centre/commit/be30c371a85dbd6ddf134c00d14e3d2d8a5d27f8) | 2026-12-04 | [Retest](https://github.com/iamdpsingh/intelligence-command-centre/blob/f1197a84d018e1b65703697ed6ee7cb9ad223b87/docs/retests/2026-12-04/REPORT.md), [CI](https://github.com/iamdpsingh/intelligence-command-centre/actions/runs/47277643326), [All-component retest](docs/verification/all-component-hardening-2026-12-04/REPORT.md) |
 | 79 | RL-Based Market Maker | Trading and Exchange Infrastructure | TBD — not created | Proposed: 41/42/43/49/59/60/61/67/73; contracts unverified | Not started | — | — | — |
 | 80 | Deep Hedging for Options | Portfolio Management and Risk | TBD — not created | Proposed: 28/49/54/59/64/67/73; contracts unverified | Not started | — | — | — |
+| 81 | Self-Improving AI Trading Agent | Standalone AI Project Components | TBD — not created | Proposed: research 33–40, experimentation 67, risk 59 and paper/incubation 48/65; contracts unverified | Not started (full standalone project required) | — | — | — |
+| 82 | Advanced RAG System | Standalone AI Project Components | TBD — not created | Proposed: ingestion/provenance 68/70/71/72, serving 73 and IAM/audit 75/76; contracts unverified | Not started (full standalone project required) | — | — | — |
+| 83 | Autonomous Research AI System | Standalone AI Project Components | TBD — not created | Proposed: experiments 67, orchestration 74, IAM/audit 75/76 and optional RAG 82; contracts unverified | Not started (full standalone project required) | — | — | — |
 
 ## Completion update rule
 

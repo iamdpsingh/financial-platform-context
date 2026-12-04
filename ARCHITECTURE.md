@@ -3,7 +3,7 @@
 ## Confirmed boundaries
 
 - One central context repository: `iamdpsingh/financial-platform-context`.
-- One separate repository per component, using IDs 01–80 from MASTER_SCOPE.md. Original IDs 01–78 are retained; 79/80 are planned additions.
+- One separate repository per component, using IDs 01–83 from MASTER_SCOPE.md. Original IDs 01–78 are retained; 79–83 are planned additions, with 81–83 requiring full standalone projects.
 - Component code belongs in its respective repository, with local checkouts alongside this repository in the parent workspace.
 - Repository separation does not determine process, service, database, or deployment boundaries.
 
@@ -15,7 +15,7 @@ Runtime topology, data ownership, synchronous versus asynchronous interfaces, ev
 
 For the selected component, establish its requirements and boundaries, data sources and rights, upstream and downstream contracts, failure behavior, and validation criteria. Describe integration options and their tradeoffs before selecting a stack.
 
-The full 80-component dependency graph remains unvalidated. Components 79/80 have no implemented or tested edges yet; existing all-component workflows still cover only original IDs 01–78. Only the local component boundaries and tested workflow edges documented below have been verified.
+The full 83-component dependency graph remains unvalidated. Components 79/80 have no implemented or tested edges yet; existing all-component workflows still cover only original IDs 01–78. Only the local component boundaries and tested workflow edges documented below have been verified.
 
 ## Implemented component boundary — 75
 
@@ -88,3 +88,9 @@ Component 78 now runs all 78 declared full repository gates on both Python 3.12/
 The user added RL-Based Market Maker (79) under Trading and Exchange Infrastructure and Deep Hedging for Options (80) under Portfolio Management and Risk. Both are not started. Proposed boundaries keep learned quoting/hedging policy training and evaluation in their own repositories while reusing compatible simulator, replay, cost, risk, experimentation and model-serving contracts. Candidate edges in the registry require contract validation; existing 78-ID command-centre views, manifests, scripts and CI have not been expanded or represented as 80-component verification.
 
 Algorithms, observation/action spaces, option/venue scope, simulation dynamics, data rights, objectives and evaluation thresholds remain design decisions. The supplied reference notes do not select PPO/SAC or another stack and do not establish an optimal technique or empirical trading skill.
+
+## Planned standalone AI project components — 81–83
+
+Each is an independently runnable full product and a reusable component with explicit APIs/SDKs or other suitable interfaces: strategy research/adaptation (81), multi-source RAG knowledge (82), and bounded autonomous research (83). [Project requirements](docs/planning/standalone-ai-projects.md) distinguish their core functions, shared operational acceptance and candidate reuse of existing components. They may share compatible libraries/contracts without becoming a monorepo or thin wrappers that omit their own product capability. No new dependency, deployed topology or integration is verified yet.
+
+ArthaVenture and TRĀYAK in the supplied application list describe potential downstream consumers. They do not rename this platform or add implementation of those external products here; a future adapter requires an explicitly scoped task and validated contract.

@@ -1,6 +1,6 @@
 # Master Scope — Global Financial Intelligence & Quantitative Trading Platform
 
-Source: user-provided master list, received 2026-12-03. This document retains only the component list, functionality, and inspiration. Original IDs 01–78 and component names are preserved. On 2026-12-04 the user added 79 — RL-Based Market Maker and 80 — Deep Hedging for Options, bringing the scope to 80 components. The accompanying ML/AI notes are [reference material](docs/research/quantitative-ml-reference-2026-12-04.md), not an adopted algorithm ranking or additional component list.
+Source: user-provided master list, received 2026-12-03. This document retains only the component list, functionality, and inspiration. Original IDs 01–78 and component names are preserved. On 2026-12-04 the user added 79 — RL-Based Market Maker and 80 — Deep Hedging for Options, bringing the scope to 80 components at that point. The user subsequently added full standalone project components 81–83 on the same date; current scope is 83 components. The accompanying ML/AI notes are [reference material](docs/research/quantitative-ml-reference-2026-12-04.md), not an adopted algorithm ranking or additional component list.
 
 ## **1. Global Intelligence**
 
@@ -128,6 +128,16 @@ Inspired by the `ath-quant-desk` concept.
 | 76 | Audit and Governance            | Preserve decision trails, data lineage and research accountability.    |
 | 77 | System Observability            | Metrics, logs, tracing, alerts and failure monitoring.                 |
 | 78 | Intelligence Command Centre     | Unified interface for all integrated systems.                          |
+
+## **10. Standalone AI Project Components**
+
+These three user-added components must also be full independently usable industrial projects, each with its own public repository. Their product scope, potential applications and full-project release criteria are in [the standalone-project plan](docs/planning/standalone-ai-projects.md). All three are not started.
+
+| ID | System | Primary functionality |
+| --- | --- | --- |
+| 81 | Self-Improving AI Trading Agent | Discover, validate, optimise and adapt quantitative trading strategies. |
+| 82 | Advanced RAG System | Retrieve, contextualise and verify knowledge across multiple data sources. |
+| 83 | Autonomous Research AI System | Independently research, formulate hypotheses, conduct experiments and verify findings. |
 
 ## Professional platforms for inspiration
 
