@@ -30,3 +30,15 @@ These are real public MIT repositories with requirements/owner attribution, not 
 ## Limits
 
 No empirical trading skill, calibrated financial model, full master-feature completeness, industrial deployment scale, disabled-user/screen-reader certification, live routing or running public service deployment is established. Root publication was explicitly authorized even though the historical context was private. Raw history/test logs and original scoped limitations remain visible as historical evidence.
+
+## Final clean-source and GitHub verification
+
+Tested source: `faf24d41bbb828933f1b002c177e713c51c7969a`. All **79 implemented folders and 1,082 tests per version** passed on Python 3.12/3.13 both locally and in [GitHub CI](https://github.com/iamdpsingh/financial-platform-context/actions/runs/47353668145). Local and CI each contain 2,164 test executions. Component 80 is explicitly pending; 79 remains in progress despite its passing software milestone. All declared coverage gates, lint/format, actual CLI smoke, available benchmarks, audits and package builds passed. Actual integration and browser jobs also passed, for four successful CI jobs.
+
+[Local 3.12](local-3.12.json), [local 3.13](local-3.13.json), [CI 3.12](ci-3.12.json), [CI 3.13](ci-3.13.json) and the [full run record](github-run.json) retain exact commands, source IDs, counts and results. Their matching `*-raw.tar.gz` archives preserve per-component JSON/stdout/stderr without packaging virtual environments or build outputs. The subsequent record commit changes only root documentation/evidence; source and workflow are unchanged.
+
+## Completed archival and final structure
+
+All **78 legacy repositories are PUBLIC, MIT and ARCHIVED**, with original source HEADs unchanged and their homepages pointing to the corresponding canonical folders. [Archival record](archived-repositories.json) and [GitHub state check](repository-state.json) preserve the result. All four active repositories—the consolidated repository and projects 81–83—are PUBLIC/MIT. The old local Git checkouts were moved intact to `../legacy-repositories/`; no histories were deleted. Their old environment entry points may reference former locations, so historical inspection should recreate an environment.
+
+The central registry and current progress table use canonical folder links for 01–80 and actual separate repository links for 81–83. All 80 folders are present on GitHub. The three project repositories contain requirements/licensing only and are not represented as implemented industrial products. All migration/conditional archival work is complete; component 79 is an ongoing development milestone and the five unfinished component scopes remain visible.

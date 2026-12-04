@@ -4,7 +4,7 @@
 
 - One central context repository: `iamdpsingh/financial-platform-context`.
 - Components 01–80 live in `components/<slug>/` in this public consolidated repository. Each remains independently runnable with its own package/tests/contracts. Components 81–83 remain separate public full-project repositories. This user-authorized change supersedes the original repository layout.
-- Canonical component code belongs in the folders above; the original 78 repositories are historical migration sources and will be archived after successful migrated checks. Local legacy checkouts are retained under `../legacy-repositories/` after verification.
+- Canonical component code belongs in the folders above; the original 78 repositories are historical migration sources and are archived following successful migrated checks. Local legacy checkouts are retained under `../legacy-repositories/` after verification.
 - Repository separation does not determine process, service, database, or deployment boundaries.
 
 ## Open design questions

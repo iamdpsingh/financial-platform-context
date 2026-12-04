@@ -18,84 +18,84 @@ Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research no
 
 | ID | Component | Tests | Local statement coverage |
 | --- | --- | --- | --- |
-| 75 | [Security and Access Management](https://github.com/iamdpsingh/security-and-access-management) | 79 | 98.14% |
-| 76 | [Audit and Governance](https://github.com/iamdpsingh/audit-and-governance) | 78 | 99.21% |
-| 77 | [System Observability](https://github.com/iamdpsingh/system-observability) | 21 | 92.47% |
-| 68 | [Financial Data Ingestion](https://github.com/iamdpsingh/financial-data-ingestion) | 23 | 95.73% |
-| 71 | [Data Quality and Reconciliation](https://github.com/iamdpsingh/data-quality-and-reconciliation) | 31 | 97.25% |
-| 70 | [Financial Data Lakehouse](https://github.com/iamdpsingh/financial-data-lakehouse) | 23 | 97.13% |
-| 72 | [Point-in-Time Data Management](https://github.com/iamdpsingh/point-in-time-data-management) | 20 | 98.89% |
-| 69 | [Real-Time Event Processing](https://github.com/iamdpsingh/real-time-event-processing) | 16 | 93.91% |
-| 73 | [AI Model Serving](https://github.com/iamdpsingh/ai-model-serving) | 23 | 95.07% |
-| 74 | [Multi-Agent Orchestration](https://github.com/iamdpsingh/multi-agent-orchestration) | 23 | 93.42% |
-| 17 | [Financial Filing Intelligence](https://github.com/iamdpsingh/financial-filing-intelligence) | 17 | 100.00% |
-| 16 | [Corporate Fundamental Analysis](https://github.com/iamdpsingh/corporate-fundamental-analysis) | 12 | 100.00% |
-| 18 | [Insider Cluster-Buy Radar](https://github.com/iamdpsingh/insider-cluster-buy-radar) | 8 | 100.00% |
-| 19 | [Institutional Holding Intelligence](https://github.com/iamdpsingh/institutional-holding-intelligence) | 12 | 99.63% |
-| 20 | [Earnings Call Intelligence](https://github.com/iamdpsingh/earnings-call-intelligence) | 11 | 100.00% |
-| 21 | [Earnings Call Stress Detector](https://github.com/iamdpsingh/earnings-call-stress-detector) | 9 | 98.72% |
-| 22 | [Financial Valuation Engine](https://github.com/iamdpsingh/financial-valuation-engine) | 12 | 100.00% |
-| 25 | [Equity Market Intelligence](https://github.com/iamdpsingh/equity-market-intelligence) | 15 | 99.43% |
-| 26 | [Commodity Intelligence](https://github.com/iamdpsingh/commodity-intelligence) | 16 | 99.37% |
-| 27 | [Fixed Income Intelligence](https://github.com/iamdpsingh/fixed-income-intelligence) | 14 | 98.95% |
-| 28 | [Derivatives Analytics](https://github.com/iamdpsingh/derivatives-analytics) | 9 | 99.32% |
-| 12 | [Currency Intelligence](https://github.com/iamdpsingh/currency-intelligence) | 12 | 100.00% |
-| 10 | [Macroeconomic Intelligence](https://github.com/iamdpsingh/macroeconomic-intelligence) | 6 | 99.52% |
-| 11 | [Monetary Policy Intelligence](https://github.com/iamdpsingh/monetary-policy-intelligence) | 10 | 100.00% |
-| 13 | [Personal Inflation Tracker](https://github.com/iamdpsingh/personal-inflation-tracker) | 15 | 100.00% |
-| 15 | [Global Economic Observatory](https://github.com/iamdpsingh/global-economic-observatory) | 10 | 100.00% |
-| 01 | [Global News Intelligence](https://github.com/iamdpsingh/global-news-intelligence) | 9 | 100.00% |
-| 02 | [Geopolitical Intelligence](https://github.com/iamdpsingh/geopolitical-intelligence) | 10 | 100.00% |
-| 06 | [Regulatory Intelligence](https://github.com/iamdpsingh/regulatory-intelligence) | 6 | 100.00% |
-| 07 | [Alternative Data Intelligence](https://github.com/iamdpsingh/alternative-data-intelligence) | 12 | 100.00% |
-| 08 | [Financial News Verification](https://github.com/iamdpsingh/financial-news-verification) | 11 | 100.00% |
-| 09 | [Financial Knowledge Graph](https://github.com/iamdpsingh/financial-knowledge-graph) | 13 | 99.17% |
-| 05 | [Supply Chain Intelligence](https://github.com/iamdpsingh/supply-chain-intelligence) | 10 | 98.54% |
-| 03 | [Global Event Impact Engine](https://github.com/iamdpsingh/global-event-impact-engine) | 11 | 100.00% |
-| 04 | [Global Economic Contagion Engine](https://github.com/iamdpsingh/global-economic-contagion-engine) | 10 | 100.00% |
-| 14 | [Economic Forecasting](https://github.com/iamdpsingh/economic-forecasting) | 13 | 100.00% |
-| 29 | [Cross-Asset Intelligence](https://github.com/iamdpsingh/cross-asset-intelligence) | 4 | 100.00% |
-| 30 | [Market Regime Detection](https://github.com/iamdpsingh/market-regime-detection) | 7 | 100.00% |
-| 31 | [Market Sentiment Intelligence](https://github.com/iamdpsingh/market-sentiment-intelligence) | 8 | 100.00% |
-| 66 | [Prediction Accountability System](https://github.com/iamdpsingh/prediction-accountability-system) | 8 | 99.22% |
-| 23 | [Bull vs. Bear AI Debate](https://github.com/iamdpsingh/bull-vs-bear-ai-debate) | 11 | 100.00% |
-| 24 | [Financial Research Report Generator](https://github.com/iamdpsingh/financial-research-report-generator) | 13 | 99.35% |
-| 42 | [Limit Order Book](https://github.com/iamdpsingh/limit-order-book) | 6 | 99.12% |
-| 41 | [Stock Exchange Matching Engine](https://github.com/iamdpsingh/stock-exchange-matching-engine) | 7 | 98.50% |
-| 43 | [Market Data Distribution](https://github.com/iamdpsingh/market-data-distribution) | 6 | 99.53% |
-| 32 | [Market Microstructure Analytics](https://github.com/iamdpsingh/market-microstructure-analytics) | 8 | 100.00% |
-| 44 | [Order Management System](https://github.com/iamdpsingh/order-management-system) | 7 | 99.13% |
-| 49 | [Transaction Cost Simulator](https://github.com/iamdpsingh/transaction-cost-simulator) | 9 | 100.00% |
-| 61 | [Historical Market Replay](https://github.com/iamdpsingh/historical-market-replay) | 10 | 99.55% |
-| 47 | [Backtesting Engine](https://github.com/iamdpsingh/backtesting-engine) | 11 | 98.77% |
-| 51 | [Portfolio Management System](https://github.com/iamdpsingh/portfolio-management-system) | 7 | 99.23% |
-| 50 | [Trade Reconciliation System](https://github.com/iamdpsingh/trade-reconciliation-system) | 4 | 100.00% |
-| 64 | [Monte Carlo Simulation](https://github.com/iamdpsingh/monte-carlo-simulation) | 9 | 99.27% |
-| 53 | [Portfolio Exposure Intelligence](https://github.com/iamdpsingh/portfolio-exposure-intelligence) | 8 | 100.00% |
-| 54 | [Financial Risk Management](https://github.com/iamdpsingh/financial-risk-management) | 8 | 100.00% |
-| 52 | [Portfolio Optimization Engine](https://github.com/iamdpsingh/portfolio-optimization-engine) | 10 | 100.00% |
-| 56 | [Capital and Margin Management](https://github.com/iamdpsingh/capital-and-margin-management) | 9 | 100.00% |
-| 57 | [Performance Attribution](https://github.com/iamdpsingh/performance-attribution) | 8 | 100.00% |
-| 59 | [Automated Risk Enforcement](https://github.com/iamdpsingh/automated-risk-enforcement) | 9 | 98.66% |
-| 58 | [Prop Firm Intelligence](https://github.com/iamdpsingh/prop-firm-intelligence) | 10 | 100.00% |
-| 62 | [Economic Scenario Simulator](https://github.com/iamdpsingh/economic-scenario-simulator) | 23 | 100.00% |
-| 63 | [Stress Testing Engine](https://github.com/iamdpsingh/stress-testing-engine) | 20 | 99.02% |
-| 55 | [Systemic Risk Intelligence](https://github.com/iamdpsingh/systemic-risk-intelligence) | 21 | 100.00% |
-| 67 | [Model and Strategy Experimentation Lab](https://github.com/iamdpsingh/model-and-strategy-experimentation-lab) | 10 | 98.93% |
-| 39 | [Strategy Registry](https://github.com/iamdpsingh/strategy-registry) | 13 | 99.42% |
-| 33 | [Strategy Scout](https://github.com/iamdpsingh/strategy-scout) | 6 | 100.00% |
-| 34 | [Strategy Designer](https://github.com/iamdpsingh/strategy-designer) | 5 | 100.00% |
-| 35 | [Strategy Analyst](https://github.com/iamdpsingh/strategy-analyst) | 6 | 100.00% |
-| 36 | [Strategy Builder](https://github.com/iamdpsingh/strategy-builder) | 5 | 100.00% |
-| 37 | [Strategy Verifier](https://github.com/iamdpsingh/strategy-verifier) | 6 | 100.00% |
-| 38 | [Quantitative Validator](https://github.com/iamdpsingh/quantitative-validator) | 14 | 98.79% |
-| 45 | [Execution Management System](https://github.com/iamdpsingh/execution-management-system) | 9 | 99.62% |
-| 48 | [Paper Trading Engine](https://github.com/iamdpsingh/paper-trading-engine) | 9 | 99.30% |
-| 46 | [Algorithmic Trading Engine](https://github.com/iamdpsingh/algorithmic-trading-engine) | 10 | 99.05% |
-| 65 | [Strategy Incubation System](https://github.com/iamdpsingh/strategy-incubation-system) | 9 | 99.66% |
-| 40 | [Head of Desk](https://github.com/iamdpsingh/head-of-desk) | 8 | 96.43% |
-| 60 | [Financial Digital Twin](https://github.com/iamdpsingh/financial-digital-twin) | 5 | 98.83% |
-| 78 | [Intelligence Command Centre](https://github.com/iamdpsingh/intelligence-command-centre) | 14 | 94.64% |
+| 75 | [Security and Access Management](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/security-and-access-management) | 79 | 98.14% |
+| 76 | [Audit and Governance](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/audit-and-governance) | 78 | 99.21% |
+| 77 | [System Observability](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/system-observability) | 21 | 92.47% |
+| 68 | [Financial Data Ingestion](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-data-ingestion) | 23 | 95.73% |
+| 71 | [Data Quality and Reconciliation](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/data-quality-and-reconciliation) | 31 | 97.25% |
+| 70 | [Financial Data Lakehouse](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-data-lakehouse) | 23 | 97.13% |
+| 72 | [Point-in-Time Data Management](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/point-in-time-data-management) | 20 | 98.89% |
+| 69 | [Real-Time Event Processing](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/real-time-event-processing) | 16 | 93.91% |
+| 73 | [AI Model Serving](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/ai-model-serving) | 23 | 95.07% |
+| 74 | [Multi-Agent Orchestration](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/multi-agent-orchestration) | 23 | 93.42% |
+| 17 | [Financial Filing Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-filing-intelligence) | 17 | 100.00% |
+| 16 | [Corporate Fundamental Analysis](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/corporate-fundamental-analysis) | 12 | 100.00% |
+| 18 | [Insider Cluster-Buy Radar](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/insider-cluster-buy-radar) | 8 | 100.00% |
+| 19 | [Institutional Holding Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/institutional-holding-intelligence) | 12 | 99.63% |
+| 20 | [Earnings Call Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/earnings-call-intelligence) | 11 | 100.00% |
+| 21 | [Earnings Call Stress Detector](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/earnings-call-stress-detector) | 9 | 98.72% |
+| 22 | [Financial Valuation Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-valuation-engine) | 12 | 100.00% |
+| 25 | [Equity Market Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/equity-market-intelligence) | 15 | 99.43% |
+| 26 | [Commodity Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/commodity-intelligence) | 16 | 99.37% |
+| 27 | [Fixed Income Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/fixed-income-intelligence) | 14 | 98.95% |
+| 28 | [Derivatives Analytics](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/derivatives-analytics) | 9 | 99.32% |
+| 12 | [Currency Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/currency-intelligence) | 12 | 100.00% |
+| 10 | [Macroeconomic Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/macroeconomic-intelligence) | 6 | 99.52% |
+| 11 | [Monetary Policy Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/monetary-policy-intelligence) | 10 | 100.00% |
+| 13 | [Personal Inflation Tracker](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/personal-inflation-tracker) | 15 | 100.00% |
+| 15 | [Global Economic Observatory](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/global-economic-observatory) | 10 | 100.00% |
+| 01 | [Global News Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/global-news-intelligence) | 9 | 100.00% |
+| 02 | [Geopolitical Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/geopolitical-intelligence) | 10 | 100.00% |
+| 06 | [Regulatory Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/regulatory-intelligence) | 6 | 100.00% |
+| 07 | [Alternative Data Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/alternative-data-intelligence) | 12 | 100.00% |
+| 08 | [Financial News Verification](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-news-verification) | 11 | 100.00% |
+| 09 | [Financial Knowledge Graph](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-knowledge-graph) | 13 | 99.17% |
+| 05 | [Supply Chain Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/supply-chain-intelligence) | 10 | 98.54% |
+| 03 | [Global Event Impact Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/global-event-impact-engine) | 11 | 100.00% |
+| 04 | [Global Economic Contagion Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/global-economic-contagion-engine) | 10 | 100.00% |
+| 14 | [Economic Forecasting](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/economic-forecasting) | 13 | 100.00% |
+| 29 | [Cross-Asset Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/cross-asset-intelligence) | 4 | 100.00% |
+| 30 | [Market Regime Detection](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/market-regime-detection) | 7 | 100.00% |
+| 31 | [Market Sentiment Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/market-sentiment-intelligence) | 8 | 100.00% |
+| 66 | [Prediction Accountability System](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/prediction-accountability-system) | 8 | 99.22% |
+| 23 | [Bull vs. Bear AI Debate](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/bull-vs-bear-ai-debate) | 11 | 100.00% |
+| 24 | [Financial Research Report Generator](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-research-report-generator) | 13 | 99.35% |
+| 42 | [Limit Order Book](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/limit-order-book) | 6 | 99.12% |
+| 41 | [Stock Exchange Matching Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/stock-exchange-matching-engine) | 7 | 98.50% |
+| 43 | [Market Data Distribution](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/market-data-distribution) | 6 | 99.53% |
+| 32 | [Market Microstructure Analytics](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/market-microstructure-analytics) | 8 | 100.00% |
+| 44 | [Order Management System](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/order-management-system) | 7 | 99.13% |
+| 49 | [Transaction Cost Simulator](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/transaction-cost-simulator) | 9 | 100.00% |
+| 61 | [Historical Market Replay](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/historical-market-replay) | 10 | 99.55% |
+| 47 | [Backtesting Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/backtesting-engine) | 11 | 98.77% |
+| 51 | [Portfolio Management System](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/portfolio-management-system) | 7 | 99.23% |
+| 50 | [Trade Reconciliation System](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/trade-reconciliation-system) | 4 | 100.00% |
+| 64 | [Monte Carlo Simulation](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/monte-carlo-simulation) | 9 | 99.27% |
+| 53 | [Portfolio Exposure Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/portfolio-exposure-intelligence) | 8 | 100.00% |
+| 54 | [Financial Risk Management](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-risk-management) | 8 | 100.00% |
+| 52 | [Portfolio Optimization Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/portfolio-optimization-engine) | 10 | 100.00% |
+| 56 | [Capital and Margin Management](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/capital-and-margin-management) | 9 | 100.00% |
+| 57 | [Performance Attribution](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/performance-attribution) | 8 | 100.00% |
+| 59 | [Automated Risk Enforcement](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/automated-risk-enforcement) | 9 | 98.66% |
+| 58 | [Prop Firm Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/prop-firm-intelligence) | 10 | 100.00% |
+| 62 | [Economic Scenario Simulator](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/economic-scenario-simulator) | 23 | 100.00% |
+| 63 | [Stress Testing Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/stress-testing-engine) | 20 | 99.02% |
+| 55 | [Systemic Risk Intelligence](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/systemic-risk-intelligence) | 21 | 100.00% |
+| 67 | [Model and Strategy Experimentation Lab](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/model-and-strategy-experimentation-lab) | 10 | 98.93% |
+| 39 | [Strategy Registry](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/strategy-registry) | 13 | 99.42% |
+| 33 | [Strategy Scout](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/strategy-scout) | 6 | 100.00% |
+| 34 | [Strategy Designer](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/strategy-designer) | 5 | 100.00% |
+| 35 | [Strategy Analyst](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/strategy-analyst) | 6 | 100.00% |
+| 36 | [Strategy Builder](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/strategy-builder) | 5 | 100.00% |
+| 37 | [Strategy Verifier](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/strategy-verifier) | 6 | 100.00% |
+| 38 | [Quantitative Validator](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/quantitative-validator) | 14 | 98.79% |
+| 45 | [Execution Management System](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/execution-management-system) | 9 | 99.62% |
+| 48 | [Paper Trading Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/paper-trading-engine) | 9 | 99.30% |
+| 46 | [Algorithmic Trading Engine](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/algorithmic-trading-engine) | 10 | 99.05% |
+| 65 | [Strategy Incubation System](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/strategy-incubation-system) | 9 | 99.66% |
+| 40 | [Head of Desk](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/head-of-desk) | 8 | 96.43% |
+| 60 | [Financial Digital Twin](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-digital-twin) | 5 | 98.83% |
+| 78 | [Intelligence Command Centre](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/intelligence-command-centre) | 14 | 94.64% |
 
 **1,020 tests across 78 suites, freshly passed on Python 3.12 and 3.13 (2,040 executions).** Six regressions cover four repaired defects. All component coverage, lint/format, CLI smoke, available benchmark, audit and build gates passed on both versions. [Current hardening evidence](docs/verification/all-component-hardening-2026-12-04/REPORT.md) preserves sources, raw results and limits; [original final-batch evidence](docs/verification/final-fifteen-components/REPORT.md) remains historical.
 
@@ -156,7 +156,7 @@ Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research no
 
 ## Publication and scope
 
-The consolidated financial-platform-context repository is now public by explicit user instruction, with components 01–80 under components/. Projects 81–83 have separate public MIT repositories. Preserve Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The 78 legacy repositories are retained and archived only after successful migration verification. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
+The consolidated financial-platform-context repository is now public by explicit user instruction, with components 01–80 under components/. Projects 81–83 have separate public MIT repositories. Preserve Dhruv Pratap Singh owner/GitHub/LinkedIn/portfolio attribution. The 78 legacy repositories are retained as archived historical repositories after successful migration verification. No production credentials, live trades, public service deployment or institutional-scale claim is included in this local release batch.
 
 ## Remaining platform milestones
 

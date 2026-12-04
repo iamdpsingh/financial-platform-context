@@ -16,7 +16,7 @@ financial-platform-context/
 
 [Open the 80 component folders](components/) · [Full component registry](COMPONENT_REGISTRY.md)
 
-Each component remains independently runnable with its own package, tests, configuration and MIT license. There are no nested Git repositories or submodules. The original 78 public repositories retain historical source/test evidence and are archived after successful consolidated verification; their histories are not deleted. Earlier documentation/evidence describing a private context or separate 01–80 repositories records the previous arrangement.
+Each component remains independently runnable with its own package, tests, configuration and MIT license. There are no nested Git repositories or submodules. The original 78 public repositories retain historical source/test evidence and are now archived following successful consolidated verification; their histories are not deleted. Earlier documentation/evidence describing a private context or separate 01–80 repositories records the previous arrangement.
 
 The following full standalone projects remain in separate public repositories:
 
