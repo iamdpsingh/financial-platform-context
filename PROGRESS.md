@@ -1,18 +1,16 @@
 # Progress
 
-As of 2026-12-04 (Asia/Kolkata): **78/83 documented local v0.1 scopes completed; 79/80 in release verification and 3 not started (81–83).** The user added RL-Based Market Maker (79), Deep Hedging for Options (80) and three full standalone project components (81–83) on this date. All earlier all-component verification refers to original IDs 01–78 and does not cover these additions. Actual all-component verification passed locally and in pinned CI, including authenticated command-centre IAM/audit and browser/accessibility checks. Full master functionality, empirical calibration/validity, broader production topology and deployment remain separate milestones.
+As of 2026-12-04 (Asia/Kolkata): **80/83 documented local/research v0.1 scopes completed; 3 not started (81–83).** The user added RL-Based Market Maker (79), Deep Hedging for Options (80) and three full standalone project components (81–83) on this date. Earlier reports remain historical; the current 79/80 release verifies all 80 component folders. Actual all-component verification passed locally and in pinned CI, including authenticated command-centre IAM/audit and browser/accessibility checks. Full master functionality, empirical calibration/validity, broader production topology and deployment remain separate milestones.
 
-## New development — 5 components still incomplete
+## Remaining development — 3 full standalone projects
 
 | ID | Component | Repository / evidence |
 | --- | --- | --- |
-| 79 | RL-Based Market Maker | Implementation complete; release verification pending: 109 targeted tests, recorded selection/assessment, causal queue/latency replay and fresh quotes; candidate rejected |
-| 80 | Deep Hedging for Options | Implementation complete; release verification pending: 95 targeted tests, actual neural training/inference, self-financing ledger and delta comparison; candidate rejected |
 | 81 | Self-Improving AI Trading Agent | [Repository](https://github.com/iamdpsingh/self-improving-ai-trading-agent) prepared; full-project implementation not started |
 | 82 | Advanced RAG System | [Repository](https://github.com/iamdpsingh/advanced-rag-system) prepared; full-project implementation not started |
 | 83 | Autonomous Research AI System | [Repository](https://github.com/iamdpsingh/autonomous-research-ai-system) prepared; full-project implementation not started |
 
-Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research notes are [reference only](docs/research/quantitative-ml-reference-2026-12-04.md). The original 78 suites retain 1,020 tests. The 79/80 targeted suites add 204 tests (1,224 across implemented folders), while clean-source/CI release verification remains pending. [Full standalone-project acceptance](docs/planning/standalone-ai-projects.md) applies to 81–83; none of the five additions is closed by the prior release evidence.
+Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research notes are [reference only](docs/research/quantitative-ml-reference-2026-12-04.md). The original 78 suites retain 1,020 tests. The completed 79/80 suites add 204 tests (1,224 across all 80 folders), freshly passed on Python 3.12/3.13 locally and in CI. [Full standalone-project acceptance](docs/planning/standalone-ai-projects.md) applies to 81–83; the current release evidence closes the documented 79/80 research-software scopes; 81–83 retain their full-project acceptance requirements.
 
 ## Completed components
 
@@ -96,8 +94,10 @@ Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research no
 | 40 | [Head of Desk](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/head-of-desk) | 8 | 96.43% |
 | 60 | [Financial Digital Twin](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/financial-digital-twin) | 5 | 98.83% |
 | 78 | [Intelligence Command Centre](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/intelligence-command-centre) | 14 | 94.64% |
+| 79 | [RL-Based Market Maker](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/rl-based-market-maker) | 109 | 98.19% |
+| 80 | [Deep Hedging for Options](https://github.com/iamdpsingh/financial-platform-context/tree/main/components/deep-hedging-for-options) | 95 | 98.80% |
 
-**1,020 tests across 78 suites, freshly passed on Python 3.12 and 3.13 (2,040 executions).** Six regressions cover four repaired defects. All component coverage, lint/format, CLI smoke, available benchmark, audit and build gates passed on both versions. [Current hardening evidence](docs/verification/all-component-hardening-2026-12-04/REPORT.md) preserves sources, raw results and limits; [original final-batch evidence](docs/verification/final-fifteen-components/REPORT.md) remains historical.
+**Latest verification: 1,224 tests across all 80 suites, passed on Python 3.12 and 3.13 (2,448 executions locally and another 2,448 in CI).** [79/80 completion evidence](docs/verification/components79-80/REPORT.md) records exact source and gates. The earlier 1,020-test 78-component hardening is historical. Six regressions cover four repaired defects. All component coverage, lint/format, CLI smoke, available benchmark, audit and build gates passed on both versions. [Earlier hardening evidence](docs/verification/all-component-hardening-2026-12-04/REPORT.md) preserves sources, raw results and limits; [original final-batch evidence](docs/verification/final-fifteen-components/REPORT.md) remains historical.
 
 ## Verified behavior
 
@@ -160,4 +160,8 @@ The consolidated financial-platform-context repository is now public by explicit
 
 ## Remaining platform milestones
 
-Five release scopes remain incomplete until verification is recorded: 79/80 have completed implementations awaiting final release gates; 81–83 have separate planning repositories and their implementations are not started. The original 78 component repositories retain their recorded local release status. Documented local v0.1 release completion remains separate from full master-feature completion, expanded strategy/model families, empirically calibrated data/market assumptions, independently attested validation, broader remote-service authorization/topology and production deployment. Those milestones require separately scoped implementation and evidence; no live trading or public deployment occurred in this batch.
+Only the three full standalone projects 81–83 remain not started. Components 79/80 are complete for their documented research-software scope; both recorded candidate models failed promotion gates and remain unapproved. The original 78 component repositories retain their recorded local release status. Documented local v0.1 release completion remains separate from full master-feature completion, expanded strategy/model families, empirically calibrated data/market assumptions, independently attested validation, broader remote-service authorization/topology and production deployment. Those milestones require separately scoped implementation and evidence; no live trading or public deployment occurred in this batch.
+
+## Learned component release behavior — 79/80
+
+79 adds recorded validation-only selection, immutable assessment, causal queue/latency replay and fresh quotes. 80 adds actual neural self-financing optimization, independent gradient/accounting checks, fresh bounded hedge inference, delta comparisons and supplied-path evaluation. Both have strict data/artifact/split contracts and actual compatible risk/paper adapters. The candidate gates are false: no empirical superiority or model promotion is claimed by software completion. All 80 folder suites, actual integration and browser/accessibility jobs passed in the current release evidence.

@@ -1,0 +1,389 @@
+{
+  "conclusion": "success",
+  "databaseId": 47363618075,
+  "headSha": "0b7f7719280ed3f9187b490f66bce4d686effcbd",
+  "jobs": [
+    {
+      "completedAt": "2026-12-04T15:22:34Z",
+      "conclusion": "success",
+      "databaseId": 145147422145,
+      "name": "component_suites (3.12)",
+      "startedAt": "2026-12-04T15:19:54Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-04T15:19:56Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-04T15:19:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:19:57Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7.0.1",
+          "number": 2,
+          "startedAt": "2026-12-04T15:19:56Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:19:59Z",
+          "conclusion": "success",
+          "name": "Run astral-sh/setup-uv@v10.4.1",
+          "number": 3,
+          "startedAt": "2026-12-04T15:19:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:22Z",
+          "conclusion": "success",
+          "name": "Run python tools/verify_components.py --python 3.12 --output /home/runner/work/_temp/component-gates --jobs 3",
+          "number": 4,
+          "startedAt": "2026-12-04T15:19:59Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:23Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v7.0.2",
+          "number": 5,
+          "startedAt": "2026-12-04T15:22:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:26Z",
+          "conclusion": "success",
+          "name": "Post Run astral-sh/setup-uv@v10.4.1",
+          "number": 9,
+          "startedAt": "2026-12-04T15:22:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:27Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7.0.1",
+          "number": 10,
+          "startedAt": "2026-12-04T15:22:26Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:27Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 11,
+          "startedAt": "2026-12-04T15:22:27Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/iamdpsingh/financial-platform-context/actions/runs/47363618075/job/145147422145"
+    },
+    {
+      "completedAt": "2026-12-04T15:22:22Z",
+      "conclusion": "success",
+      "databaseId": 145147422616,
+      "name": "component_suites (3.13)",
+      "startedAt": "2026-12-04T15:19:55Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-04T15:19:57Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-04T15:19:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:20:01Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7.0.1",
+          "number": 2,
+          "startedAt": "2026-12-04T15:19:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:20:02Z",
+          "conclusion": "success",
+          "name": "Run astral-sh/setup-uv@v10.4.1",
+          "number": 3,
+          "startedAt": "2026-12-04T15:20:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:21:48Z",
+          "conclusion": "success",
+          "name": "Run python tools/verify_components.py --python 3.13 --output /home/runner/work/_temp/component-gates --jobs 3",
+          "number": 4,
+          "startedAt": "2026-12-04T15:20:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:21:49Z",
+          "conclusion": "success",
+          "name": "Run actions/upload-artifact@v7.0.2",
+          "number": 5,
+          "startedAt": "2026-12-04T15:21:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:21:52Z",
+          "conclusion": "success",
+          "name": "Post Run astral-sh/setup-uv@v10.4.1",
+          "number": 9,
+          "startedAt": "2026-12-04T15:21:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:21:52Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7.0.1",
+          "number": 10,
+          "startedAt": "2026-12-04T15:21:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:21:52Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 11,
+          "startedAt": "2026-12-04T15:21:52Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/iamdpsingh/financial-platform-context/actions/runs/47363618075/job/145147422616"
+    },
+    {
+      "completedAt": "2026-12-04T15:23:31Z",
+      "conclusion": "success",
+      "databaseId": 145149187257,
+      "name": "browser_accessibility",
+      "startedAt": "2026-12-04T15:22:37Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-04T15:22:40Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-04T15:22:38Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:42Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7.0.1",
+          "number": 2,
+          "startedAt": "2026-12-04T15:22:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:45Z",
+          "conclusion": "success",
+          "name": "Run astral-sh/setup-uv@v10.4.1",
+          "number": 3,
+          "startedAt": "2026-12-04T15:22:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:46Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v7.2.0",
+          "number": 4,
+          "startedAt": "2026-12-04T15:22:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:47Z",
+          "conclusion": "success",
+          "name": "Run uv sync --locked --python 3.12",
+          "number": 5,
+          "startedAt": "2026-12-04T15:22:46Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:48Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 6,
+          "startedAt": "2026-12-04T15:22:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:48Z",
+          "conclusion": "success",
+          "name": "Run npm audit --audit-level=low",
+          "number": 7,
+          "startedAt": "2026-12-04T15:22:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:48Z",
+          "conclusion": "success",
+          "name": "Use Ubuntu HTTPS archive for browser dependencies",
+          "number": 8,
+          "startedAt": "2026-12-04T15:22:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:23Z",
+          "conclusion": "success",
+          "name": "Run npx playwright install --with-deps chromium",
+          "number": 9,
+          "startedAt": "2026-12-04T15:22:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:27Z",
+          "conclusion": "success",
+          "name": "Run uv run python scripts/browser_qa.py",
+          "number": 10,
+          "startedAt": "2026-12-04T15:23:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:27Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v7.2.0",
+          "number": 18,
+          "startedAt": "2026-12-04T15:23:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:27Z",
+          "conclusion": "success",
+          "name": "Post Run astral-sh/setup-uv@v10.4.1",
+          "number": 19,
+          "startedAt": "2026-12-04T15:23:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:28Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7.0.1",
+          "number": 20,
+          "startedAt": "2026-12-04T15:23:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:28Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 21,
+          "startedAt": "2026-12-04T15:23:28Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/iamdpsingh/financial-platform-context/actions/runs/47363618075/job/145149187257"
+    },
+    {
+      "completedAt": "2026-12-04T15:24:08Z",
+      "conclusion": "success",
+      "databaseId": 145149187320,
+      "name": "actual_integration",
+      "startedAt": "2026-12-04T15:22:37Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-04T15:22:39Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-04T15:22:38Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:40Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v7.0.1",
+          "number": 2,
+          "startedAt": "2026-12-04T15:22:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:22:45Z",
+          "conclusion": "success",
+          "name": "Run astral-sh/setup-uv@v10.4.1",
+          "number": 3,
+          "startedAt": "2026-12-04T15:22:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:00Z",
+          "conclusion": "success",
+          "name": "Run python tools/prepare_integrations.py --python 3.12",
+          "number": 4,
+          "startedAt": "2026-12-04T15:22:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:00Z",
+          "conclusion": "success",
+          "name": "Run components/rl-based-market-maker/.venv/bin/ruff check tools",
+          "number": 5,
+          "startedAt": "2026-12-04T15:23:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:23:00Z",
+          "conclusion": "success",
+          "name": "Run components/rl-based-market-maker/.venv/bin/ruff format --check tools",
+          "number": 6,
+          "startedAt": "2026-12-04T15:23:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:24:02Z",
+          "conclusion": "success",
+          "name": "Run components/intelligence-command-centre/.venv/bin/python components/intelligence-command-centre/scripts/integration_platform.py --workspace components",
+          "number": 7,
+          "startedAt": "2026-12-04T15:23:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:24:03Z",
+          "conclusion": "success",
+          "name": "Run python tools/integration_market_maker.py",
+          "number": 8,
+          "startedAt": "2026-12-04T15:24:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:24:04Z",
+          "conclusion": "success",
+          "name": "Run python tools/integration_learned_components.py",
+          "number": 9,
+          "startedAt": "2026-12-04T15:24:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:24:05Z",
+          "conclusion": "success",
+          "name": "Post Run astral-sh/setup-uv@v10.4.1",
+          "number": 17,
+          "startedAt": "2026-12-04T15:24:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:24:05Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v7.0.1",
+          "number": 18,
+          "startedAt": "2026-12-04T15:24:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-04T15:24:05Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 19,
+          "startedAt": "2026-12-04T15:24:05Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/iamdpsingh/financial-platform-context/actions/runs/47363618075/job/145149187320"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/iamdpsingh/financial-platform-context/actions/runs/47363618075"
+}

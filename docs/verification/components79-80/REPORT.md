@@ -1,6 +1,6 @@
 # Components 79/80 — research software release verification
 
-Date: 2026-12-04 (Asia/Kolkata). Implementation and targeted checks pass; exact clean-source/CI results are appended after those gates complete. Completion is limited to the [predeclared release acceptance](../../planning/components79-80-release-contract.md), not full empirical/production capability.
+Date: 2026-12-04 (Asia/Kolkata). All required clean-source and GitHub CI gates passed; the documented research-software scopes are complete. Completion is limited to the [predeclared release acceptance](../../planning/components79-80-release-contract.md), not full empirical/production capability.
 
 ## Implemented scope
 
@@ -19,3 +19,11 @@ These are functioning research components that reject underperforming candidates
 ## Targeted and development-preview evidence
 
 The latest targeted suites pass 109 tests / 98.19% coverage (79) and 95 tests / 98.80% coverage (80). A development preview before the final two artifact-consistency tests passed all 80 folder gates on Python 3.12/3.13 with 1,222 tests per version; those dirty previews are not clean-source release evidence. Final source-specific checks must include the latest 1,224 tests across all 80 folders.
+
+## Final source-specific gates
+
+Tested source: `0b7f7719280ed3f9187b490f66bce4d686effcbd`. All **80 component folders and 1,224 tests per Python version** passed on Python 3.12/3.13, locally and in [GitHub CI](https://github.com/iamdpsingh/financial-platform-context/actions/runs/47363618075). This is 2,448 local test executions plus 2,448 CI executions. No component folder was skipped. All declared coverage thresholds, lint/format, actual CLI smoke, available benchmarks, resolved dependency audits and package builds passed. Four CI jobs passed: both suite matrices, actual integration and browser/accessibility.
+
+[Local 3.12](local-3.12.json), [local 3.13](local-3.13.json), [CI 3.12](ci-3.12.json), [CI 3.13](ci-3.13.json), [full CI run](github-run.json) and matching `*-raw.tar.gz` archives retain commands/results/source identities without virtual environments/build output. The [fresh actual learned-component integration](integration-learned-components.txt) also passed locally after the source was committed.
+
+79: **109 tests / 98.19%**. 80: **95 tests / 98.80%**. Both software scopes satisfy the recorded implementation/verification contract, while both selected models remain unapproved. Source-specific evidence does not close the three full industrial projects 81–83, certify observed-data rights or assert profitable/live-deployed strategies. Subsequent updates change only root documentation/evidence; component code, data and workflow remain exactly as tested.

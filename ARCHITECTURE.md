@@ -15,7 +15,7 @@ Runtime topology, data ownership, synchronous versus asynchronous interfaces, ev
 
 For the selected component, establish its requirements and boundaries, data sources and rights, upstream and downstream contracts, failure behavior, and validation criteria. Describe integration options and their tradeoffs before selecting a stack.
 
-The full 83-component dependency graph remains unvalidated. Components 79/80 have no implemented or tested edges yet; existing all-component workflows still cover only original IDs 01–78. Only the local component boundaries and tested workflow edges documented below have been verified.
+The full 83-component dependency graph remains unvalidated. Components 79/80 now have explicitly tested CLI/replay/pricing/risk/paper edges recorded in the current release; other edges remain unvalidated; existing all-component workflows still cover only original IDs 01–78. Only the local component boundaries and tested workflow edges documented below have been verified.
 
 ## Implemented component boundary — 75
 
@@ -85,7 +85,7 @@ Component 78 now runs all 78 declared full repository gates on both Python 3.12/
 
 ## Planned learned-policy extensions — 79/80
 
-The user added RL-Based Market Maker (79) under Trading and Exchange Infrastructure and Deep Hedging for Options (80) under Portfolio Management and Risk. Both are not started. Proposed boundaries keep learned quoting/hedging policy training and evaluation in their own repositories while reusing compatible simulator, replay, cost, risk, experimentation and model-serving contracts. Candidate edges in the registry require contract validation; existing 78-ID command-centre views, manifests, scripts and CI have not been expanded or represented as 80-component verification.
+The user added RL-Based Market Maker (79) under Trading and Exchange Infrastructure and Deep Hedging for Options (80) under Portfolio Management and Risk. Both now have completed documented research-software releases; the following candidate-reuse discussion records the original plan. Proposed boundaries keep learned quoting/hedging policy training and evaluation in their own repositories while reusing compatible simulator, replay, cost, risk, experimentation and model-serving contracts. Candidate edges in the registry require contract validation; existing 78-ID command-centre views, manifests, scripts and CI have not been expanded or represented as 80-component verification.
 
 Algorithms, observation/action spaces, option/venue scope, simulation dynamics, data rights, objectives and evaluation thresholds remain design decisions. The supplied reference notes do not select PPO/SAC or another stack and do not establish an optimal technique or empirical trading skill.
 
@@ -99,4 +99,10 @@ ArthaVenture and TRĀYAK in the supplied application list describe potential dow
 
 The user explicitly authorizes making this repository public, consolidating 01–80 here and archiving the 78 historical public repositories only after migration verification. Current folder paths and legacy source commits are recorded in components.json and the migration provenance record. Source/test hashes of the original 78 are preserved; location metadata and the copied component 78 verifier entry point are updated for the root catalog. Root CI runs independent suites with isolated coverage/environments, actual installed-CLI workflows and browser checks. Nested historical workflows do not trigger GitHub jobs.
 
-Component 79 now has an actual tabular Q-learning synthetic quoting environment, frozen evaluation, baseline comparisons and a tested 79→59→48→50 contract adapter. It remains in progress: the published learned candidate underperforms the inventory-skew baseline and historical/empirical/full-scope acceptance is pending. Component 80 has its canonical planning folder; 81–83 have separate planning repositories and are not implemented. Existing historical claims of a private context or separate 01–80 repositories describe the earlier layout only.
+Component 79 now has an actual tabular Q-learning synthetic quoting environment, frozen evaluation, baseline comparisons and a tested 79→59→48→50 contract adapter. That earlier milestone was in progress. The subsequent 79/80 release completes recorded selection, causal replay/inference, neural hedging, immutable rejection gates and actual compatible adapters; both saved candidates remain unapproved. Projects 81–83 still have planning repositories and are not implemented. Existing historical claims of a private context or separate 01–80 repositories describe the earlier layout only.
+
+## Verified learned-component research release — 79/80
+
+All 80 implemented-folder gates pass on Python 3.12/3.13. New actual edges are 61→79 recorded-event replay, 79 quote inference with 59/48/50 paper/risk/reconciliation, and 80 neural hedge inference/28 price reference with 59/48/50 under an explicit centi-share adapter. Each component remains independently packaged with strict data-only interfaces and source/protocol hashes. These are tested contracts, not a validated universal 83-component dependency graph or industrial deployment. The original command-centre browser still has its previously scoped snapshot behavior; no new 80-ID control UI is asserted.
+
+Both release candidates fail their frozen benchmark-improvement gates; component software completion is not model promotion. See docs/verification/components79-80/REPORT.md for exact source, raw matrices, full outcomes and empirical/production limits.

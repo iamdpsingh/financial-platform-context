@@ -30,11 +30,11 @@ Their [full-project acceptance requirements](docs/planning/standalone-ai-project
 
 ## Current development status
 
-**83 components: 78 completed local scopes, 79/80 under release verification, and 3 not started (81–83).** This distinguishes local release scopes from full master-feature coverage, empirical validity and production readiness.
+**83 components: 80 completed documented local/research v0.1 scopes and 3 not started (81–83).** This distinguishes local release scopes from full master-feature coverage, empirical validity and production readiness.
 
 Components [79 — RL-Based Market Maker](components/rl-based-market-maker/) and [80 — Deep Hedging for Options](components/deep-hedging-for-options/) now implement actual learned policies, causal inference, immutable selection/evaluation protocols, independent accounting/risk checks, replay/path interfaces and real compatible adapters. Their candidate-quality gates both **rejected** the recorded models; software capabilities and model promotion are tracked separately. [Release evidence](docs/verification/components79-80/REPORT.md) retains all failures as well as test results.
 
-The original 78 suites retain 1,020 tests; 79/80 add 204 targeted tests (1,224 total). Final clean-source and CI checks are required before marking their release scopes complete. The catalog identifies implemented folders; the registry is authoritative for verified completion. [Migration evidence](docs/migrations/components-consolidation/REPORT.md) and [earlier hardening](docs/verification/all-component-hardening-2026-12-04/REPORT.md) remain historical.
+The original 78 suites retain 1,020 tests; 79/80 add 204 targeted tests (1,224 total). Both clean-source Python 3.12/3.13 matrices, all four GitHub CI jobs, actual component integrations and browser/accessibility checks passed. The 79/80 research-software release scopes are complete; both recorded candidate models remain unapproved. The catalog identifies implemented folders; the registry is authoritative for verified completion. [Migration evidence](docs/migrations/components-consolidation/REPORT.md) and [earlier hardening](docs/verification/all-component-hardening-2026-12-04/REPORT.md) remain historical.
 
 ## Development and verification
 
