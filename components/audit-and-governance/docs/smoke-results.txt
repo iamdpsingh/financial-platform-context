@@ -1,0 +1,1 @@
+PASS: real CLI init, append, duplicate retry, decision history, lineage, checkpoint verification, and anchored tail-deletion detection

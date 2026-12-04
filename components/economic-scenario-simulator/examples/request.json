@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-12-03T00:00:00Z",
+  "dates": [
+    "2027-01-01",
+    "2027-02-01"
+  ],
+  "sources": [
+    {
+      "id": "synthetic",
+      "title": "Original synthetic assumptions; not observations",
+      "available_at": "2026-12-01T00:00:00Z"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "recession",
+      "unit": "severity",
+      "source_ids": [
+        "synthetic"
+      ]
+    }
+  ],
+  "factors": [
+    {
+      "id": "equity",
+      "unit": "index_point",
+      "response": "relative",
+      "baseline": [
+        "100",
+        "100"
+      ],
+      "minimum": "0",
+      "maximum": "1000",
+      "source_ids": [
+        "synthetic"
+      ]
+    },
+    {
+      "id": "rate",
+      "unit": "rate_fraction",
+      "response": "additive",
+      "baseline": [
+        "0.04",
+        "0.04"
+      ],
+      "minimum": "-0.1",
+      "maximum": "1",
+      "source_ids": [
+        "synthetic"
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "driver": "recession",
+      "factor": "equity",
+      "coefficient": "-0.2",
+      "lag": 0,
+      "source_ids": [
+        "synthetic"
+      ]
+    },
+    {
+      "driver": "recession",
+      "factor": "rate",
+      "coefficient": "0.01",
+      "lag": 1,
+      "source_ids": [
+        "synthetic"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "recession",
+      "kind": "hypothetical",
+      "description": "Unit severity shock, lagged rate move",
+      "source_ids": [
+        "synthetic"
+      ],
+      "shocks": [
+        {
+          "id": "recession",
+          "changes": [
+            "1",
+            "2"
+          ]
+        }
+      ]
+    }
+  ],
+  "scales": [
+    "0",
+    "1"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "wav_path": "synthetic.wav",
+  "segments": [
+    {
+      "speaker": "CEO",
+      "start_ms": 0,
+      "end_ms": 1000,
+      "text": "um revenue was strong"
+    }
+  ],
+  "baselines": {
+    "CEO": {
+      "rms": "0.25",
+      "zero_crossing_rate": "0.1"
+    }
+  }
+}

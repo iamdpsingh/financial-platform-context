@@ -1,0 +1,12 @@
+{
+  "action": "price",
+  "option": {
+    "spot": "100",
+    "strike": "100",
+    "years": "1",
+    "rate": ".05",
+    "dividend_yield": "0",
+    "volatility": ".2",
+    "kind": "call"
+  }
+}

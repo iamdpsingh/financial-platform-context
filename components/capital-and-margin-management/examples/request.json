@@ -1,0 +1,29 @@
+{
+  "rule": {
+    "version": "simulation-v1",
+    "effective_at": "2026-01-01T00:00:00Z",
+    "available_at": "2026-01-01T00:00:00Z",
+    "initial_rate": ".1",
+    "maintenance_rate": ".05",
+    "max_leverage": "10",
+    "haircuts": {
+      "cash": "0"
+    },
+    "citation": "synthetic margin schedule"
+  },
+  "known_at": "2026-06-01T00:00:00Z",
+  "equity": "100",
+  "positions": [
+    {
+      "id": "A",
+      "base_notional": "1000"
+    }
+  ],
+  "collateral": [
+    {
+      "id": "cash",
+      "kind": "cash",
+      "base_value": "100"
+    }
+  ]
+}

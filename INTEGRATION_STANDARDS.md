@@ -2,7 +2,7 @@
 
 ## Confirmed
 
-Components live in separate repositories. Shared context lives in this repository.
+Components 01–80 live under components/<slug>/ in this public consolidated repository. Projects 81–83 live in separate public repositories. Tests use canonical folder paths; legacy repository links and pinned source records remain historical evidence.
 
 ## Proposed baseline
 

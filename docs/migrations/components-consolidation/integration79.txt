@@ -1,0 +1,2 @@
+PASS: actual 79 learned-decision → 59 risk → 48 paper → 50 reconciliation; kill denies next quote
+LIMIT: synthetic adapter/unit binding only; this does not replicate queue fills or validate learned profitability

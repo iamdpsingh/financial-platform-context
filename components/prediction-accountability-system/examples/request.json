@@ -1,0 +1,13 @@
+{
+  "action": "register",
+  "forecast": {
+    "id": "f1",
+    "entity": "SYN",
+    "target_at": "2035-01-01T00:00:00Z",
+    "kind": "numeric",
+    "value": "10",
+    "lower": "8",
+    "upper": "12",
+    "citation": "synthetic baseline hypothesis"
+  }
+}

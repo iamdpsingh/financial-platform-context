@@ -1,0 +1,31 @@
+{
+  "event": {
+    "id": "e1",
+    "occurred_at": "2026-01-01T00:00:00Z",
+    "available_at": "2026-01-01T00:00:00Z",
+    "shock": ".1",
+    "shock_unit": "fraction_port_capacity",
+    "citation": "synthetic event"
+  },
+  "channels": [
+    {
+      "id": "h1",
+      "asset": "SYN",
+      "shock_unit": "fraction_port_capacity",
+      "response_unit": "fraction_revenue",
+      "coefficient": "-.5",
+      "assumed_at": "2026-01-01T00:00:00Z",
+      "horizon_at": "2026-12-31T00:00:00Z",
+      "supporting_evidence": [
+        {
+          "citation": "synthetic exposure",
+          "available_at": "2026-01-01T00:00:00Z",
+          "quote": "Explicit scenario assumption"
+        }
+      ],
+      "contradicting_evidence": [],
+      "assumption": "Hypothetical elasticity, not empirically estimated"
+    }
+  ],
+  "known_at": "2026-06-01T00:00:00Z"
+}

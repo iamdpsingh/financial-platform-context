@@ -1,0 +1,452 @@
+name: component-58-checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.12", "3.13"]
+    env:
+      UV_PYTHON: ${{ matrix.python }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.1
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pytest -q --cov=platform_propfirm --cov-report=term-missing --cov-fail-under=90
+      - run: uv run python scripts/smoke.py
+      - run: uv run pip-audit --skip-editable
+      - run: uv build
+  execution_integration:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      UV_PYTHON: "3.12"
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.1
+        with:
+          python-version: "3.12"
+      - run: uv sync --locked
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/security-and-access-management
+          ref: 17b990fcdcd3f5d082af9fc5d88586dfb6857530
+          path: .integration/security-and-access-management
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/security-and-access-management
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/audit-and-governance
+          ref: 695ffe61bff0de447bff252e752f98ac7eb88184
+          path: .integration/audit-and-governance
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/audit-and-governance
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/system-observability
+          ref: d8c1c6197f0a23e83d0309df8ef20517ebbbb502
+          path: .integration/system-observability
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/system-observability
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-data-ingestion
+          ref: 4d68367ed58f52a9b35fecefa9517605e2656216
+          path: .integration/financial-data-ingestion
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-data-ingestion
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/data-quality-and-reconciliation
+          ref: b7fa634950fccb18614cca3699ecc795e8875512
+          path: .integration/data-quality-and-reconciliation
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/data-quality-and-reconciliation
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-data-lakehouse
+          ref: bf4104fdd3a60545636b3d5a3cd44a4e786463bd
+          path: .integration/financial-data-lakehouse
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-data-lakehouse
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/point-in-time-data-management
+          ref: 5b16e97f3bcac91b2ae4655a7bf7bad7239200b5
+          path: .integration/point-in-time-data-management
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/point-in-time-data-management
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/real-time-event-processing
+          ref: 10a535fa2d7f65db93bbb923dd67ee6cb8d13d3d
+          path: .integration/real-time-event-processing
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/real-time-event-processing
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/ai-model-serving
+          ref: 4773006d838669cab33274addd3fdd3fb20a7b84
+          path: .integration/ai-model-serving
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/ai-model-serving
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/multi-agent-orchestration
+          ref: 61e9945da149c78c36488160f3a04844f198875c
+          path: .integration/multi-agent-orchestration
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/multi-agent-orchestration
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-filing-intelligence
+          ref: 5fb5926d3488312d7b9716e53460574d616e0376
+          path: .integration/financial-filing-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-filing-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/corporate-fundamental-analysis
+          ref: 5b05ec54a9279d3e614c6e9b42b210b1dc208d1d
+          path: .integration/corporate-fundamental-analysis
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/corporate-fundamental-analysis
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/insider-cluster-buy-radar
+          ref: c7007f5d64adee10bd748c87f7a7e1eb8b2d72a3
+          path: .integration/insider-cluster-buy-radar
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/insider-cluster-buy-radar
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/institutional-holding-intelligence
+          ref: 32458dcbe618c20f80c49c5a003249b02bb25bef
+          path: .integration/institutional-holding-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/institutional-holding-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/earnings-call-intelligence
+          ref: b5b3aa36983fd098cf1b54f23a7734067138263e
+          path: .integration/earnings-call-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/earnings-call-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/earnings-call-stress-detector
+          ref: f9926e60b393e72ef8d602b4554eb9c1c4996498
+          path: .integration/earnings-call-stress-detector
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/earnings-call-stress-detector
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-valuation-engine
+          ref: 6410c8e5d47783875fb83c17229dcbeb7d915fc4
+          path: .integration/financial-valuation-engine
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-valuation-engine
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/equity-market-intelligence
+          ref: ebe9d3e9fba68fe916a94ffa2207fe1942836e2c
+          path: .integration/equity-market-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/equity-market-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/commodity-intelligence
+          ref: 853d249cd0b83c53835c13d3912655396c57fd69
+          path: .integration/commodity-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/commodity-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/fixed-income-intelligence
+          ref: 0c9cba43f1fb8fb74a6b4b1e72f1ef92a59257a4
+          path: .integration/fixed-income-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/fixed-income-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/derivatives-analytics
+          ref: 22e321c62ec186e56ab9fe1c9295d7fcb0a3c189
+          path: .integration/derivatives-analytics
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/derivatives-analytics
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/currency-intelligence
+          ref: 1a8019f6546cd7f72911e354ab8d05e9b52a75f4
+          path: .integration/currency-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/currency-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/macroeconomic-intelligence
+          ref: 275a67a7f2e43b54c211d9cf29faeaed4feb686a
+          path: .integration/macroeconomic-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/macroeconomic-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/monetary-policy-intelligence
+          ref: 9f7ee9d31081408eef7f16b5f5d0bd16a1335bea
+          path: .integration/monetary-policy-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/monetary-policy-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/personal-inflation-tracker
+          ref: 6325ec6e5e1b27f1bb0daf37e4f948aeaa4e564b
+          path: .integration/personal-inflation-tracker
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/personal-inflation-tracker
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/global-economic-observatory
+          ref: 2ca3e1dcf10adc2dbb939bce00c12c0556478acd
+          path: .integration/global-economic-observatory
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/global-economic-observatory
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/global-news-intelligence
+          ref: 30be7a33f903ccc8c85a27fef3fe64bcc729eb0b
+          path: .integration/global-news-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/global-news-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/geopolitical-intelligence
+          ref: 10ed26e987b727b3c9a1dd99354806f2899e4387
+          path: .integration/geopolitical-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/geopolitical-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/regulatory-intelligence
+          ref: d7e6edd88100a57a85ee77fd231399cae99c446f
+          path: .integration/regulatory-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/regulatory-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/alternative-data-intelligence
+          ref: 885985dfc13d9d7e01b640c5836cc7b8c38ea965
+          path: .integration/alternative-data-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/alternative-data-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-news-verification
+          ref: ec0bc51f4c1cc1bee6345c6f98f8088f6e96d430
+          path: .integration/financial-news-verification
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-news-verification
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-knowledge-graph
+          ref: 807023806e3915dfbb2075dcd0248450da05ca31
+          path: .integration/financial-knowledge-graph
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-knowledge-graph
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/supply-chain-intelligence
+          ref: 6816ab8e7a19e62cf71f2b351161154dbd53b4de
+          path: .integration/supply-chain-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/supply-chain-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/global-event-impact-engine
+          ref: a9eca58008e5970b565a98d0b33bb6f3fc0af31a
+          path: .integration/global-event-impact-engine
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/global-event-impact-engine
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/global-economic-contagion-engine
+          ref: 5f8a33f432393e2415cf7024fcb0f34e4c7bc7e0
+          path: .integration/global-economic-contagion-engine
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/global-economic-contagion-engine
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/economic-forecasting
+          ref: 693b8294c05e794d766847233d1ecb30be2d9eb0
+          path: .integration/economic-forecasting
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/economic-forecasting
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/cross-asset-intelligence
+          ref: 2bba058d67c72b3883bc4fcd8bd5f54b9f16087a
+          path: .integration/cross-asset-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/cross-asset-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/market-regime-detection
+          ref: 61bf1bc8a7892713fcd89a0d7373bee5744eaa7f
+          path: .integration/market-regime-detection
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/market-regime-detection
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/market-sentiment-intelligence
+          ref: 9e305b46e2b4e2583fd7f970a47553c7b825890a
+          path: .integration/market-sentiment-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/market-sentiment-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/prediction-accountability-system
+          ref: bd63cf72b68c4138fe87723e11666c421cf9cbfb
+          path: .integration/prediction-accountability-system
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/prediction-accountability-system
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/bull-vs-bear-ai-debate
+          ref: e6407f9753ccf52e84ef52aa717710153856a1ba
+          path: .integration/bull-vs-bear-ai-debate
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/bull-vs-bear-ai-debate
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-research-report-generator
+          ref: 0d5243d0356fa60d88996dd70f2a7cc9c3e2789d
+          path: .integration/financial-research-report-generator
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-research-report-generator
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/limit-order-book
+          ref: e8365e345aa6783130d036182546721328130e5d
+          path: .integration/limit-order-book
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/limit-order-book
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/stock-exchange-matching-engine
+          ref: 58b9eb8682c628cff0a3e504450955648a33c9b3
+          path: .integration/stock-exchange-matching-engine
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/stock-exchange-matching-engine
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/market-data-distribution
+          ref: 8f2f08a38498e347b9a0b5355488cbe91bdc2fef
+          path: .integration/market-data-distribution
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/market-data-distribution
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/market-microstructure-analytics
+          ref: 7246c25eba5374eed17021ad15a6fc41314d56e7
+          path: .integration/market-microstructure-analytics
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/market-microstructure-analytics
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/order-management-system
+          ref: 142bc22691c2c35c9360c1c56dfa37e4ba3e55f8
+          path: .integration/order-management-system
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/order-management-system
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/transaction-cost-simulator
+          ref: b163d4e9c7b1765326ab81fa9ecad2da412c772f
+          path: .integration/transaction-cost-simulator
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/transaction-cost-simulator
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/historical-market-replay
+          ref: ad91e468750f16a22e612e53c9b755a234879f1b
+          path: .integration/historical-market-replay
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/historical-market-replay
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/backtesting-engine
+          ref: 7efda00d353ecb42ff3959c361da4eed72875d18
+          path: .integration/backtesting-engine
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/backtesting-engine
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/portfolio-management-system
+          ref: 5b254a9db1387f06eed2a7d99ce47252ad13217b
+          path: .integration/portfolio-management-system
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/portfolio-management-system
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/trade-reconciliation-system
+          ref: edc2ae0559ad2a0e1cb09e78d91dd3abb5705a1d
+          path: .integration/trade-reconciliation-system
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/trade-reconciliation-system
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/monte-carlo-simulation
+          ref: 10bd4fa7ba83219fb41f0f165faadb8516cbab17
+          path: .integration/monte-carlo-simulation
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/monte-carlo-simulation
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/portfolio-exposure-intelligence
+          ref: 6d730cb570c23772c7fdf021a8c6834232ca3a44
+          path: .integration/portfolio-exposure-intelligence
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/portfolio-exposure-intelligence
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/financial-risk-management
+          ref: 678ea6546c12f3a67f94eeb09846edf009ce3426
+          path: .integration/financial-risk-management
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/financial-risk-management
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/portfolio-optimization-engine
+          ref: 05a50c7c78ee225f2c831dc5af311bc6ef6ffeba
+          path: .integration/portfolio-optimization-engine
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/portfolio-optimization-engine
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/capital-and-margin-management
+          ref: 8eea59a27c4327ea9ac8bb85ba7f42c1f78eef4b
+          path: .integration/capital-and-margin-management
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/capital-and-margin-management
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/performance-attribution
+          ref: 747497453935fd29696e10ba828d569f9c2289b6
+          path: .integration/performance-attribution
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/performance-attribution
+      - uses: actions/checkout@v7.0.1
+        with:
+          repository: iamdpsingh/automated-risk-enforcement
+          ref: b7cca5216cc150bf12fd61ad86052c3acc37aaec
+          path: .integration/automated-risk-enforcement
+          persist-credentials: false
+      - run: uv sync --locked --project .integration/automated-risk-enforcement
+      - run: uv run python scripts/integration_execution.py --workspace .integration

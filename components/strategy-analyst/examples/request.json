@@ -1,0 +1,30 @@
+{
+  "spec": {
+    "schema": "strategy-v1",
+    "name": "synthetic-trend",
+    "symbol": "SYN",
+    "mode": "trend",
+    "window": 2,
+    "threshold": "0.01",
+    "max_units": 2,
+    "max_order_units": 2,
+    "cost_bps": "10",
+    "timing": "close_to_next_event",
+    "route": "simulation"
+  },
+  "as_of": "2026-12-04T12:00:00Z",
+  "training_end": "2026-12-01",
+  "validation_start": "2026-12-02",
+  "test_start": "2026-12-03",
+  "trials": 1,
+  "holdout_registered": true,
+  "zero_cost_reason": "",
+  "evidence": [
+    {
+      "id": "synthetic",
+      "quote": "Original synthetic training evidence; no predictive claim",
+      "available_at": "2026-12-01T00:00:00Z",
+      "sample": "training"
+    }
+  ]
+}

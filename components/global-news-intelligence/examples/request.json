@@ -1,0 +1,22 @@
+{
+  "action": "ingest",
+  "records": [
+    {
+      "id": "n1",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "story_id": "story1",
+        "revision": "v1",
+        "url": "https://example.invalid/story?utm_source=synthetic",
+        "origin": "agency1",
+        "published_at": "2026-01-01T00:00:00Z",
+        "headline": "Revenue growth",
+        "body": "Revenue growth was strong.",
+        "language": "en",
+        "entities": [
+          "SYN"
+        ]
+      }
+    }
+  ]
+}

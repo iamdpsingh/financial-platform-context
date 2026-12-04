@@ -1,0 +1,42 @@
+{
+  "observations": [
+    {
+      "country": "AA",
+      "indicator": "GDPpc",
+      "period": "2025-01-01",
+      "value": "100",
+      "unit": "USD_per_person",
+      "definition": "nominal synthetic GDP per capita",
+      "base_year": null,
+      "currency": "USD",
+      "frequency": "A",
+      "seasonal_adjustment": "NSA",
+      "available_at": "2026-01-01T00:00:00Z",
+      "captured_at": "2026-01-02T00:00:00Z",
+      "citation": "synthetic country"
+    },
+    {
+      "country": "BB",
+      "indicator": "GDPpc",
+      "period": "2025-01-01",
+      "value": "200",
+      "unit": "USD_per_person",
+      "definition": "nominal synthetic GDP per capita",
+      "base_year": null,
+      "currency": "USD",
+      "frequency": "A",
+      "seasonal_adjustment": "NSA",
+      "available_at": "2026-01-01T00:00:00Z",
+      "captured_at": "2026-01-02T00:00:00Z",
+      "citation": "synthetic country"
+    }
+  ],
+  "indicator": "GDPpc",
+  "period": "2025-01-01",
+  "known_at": "2026-06-01T00:00:00Z",
+  "countries": [
+    "AA",
+    "BB",
+    "CC"
+  ]
+}

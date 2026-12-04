@@ -1,0 +1,104 @@
+{
+  "id": 38,
+  "slug": "quantitative-validator",
+  "version": "3.12",
+  "source": "7ece18cb849ca91515aae87d916804856a53a485",
+  "checks": [
+    {
+      "name": "sync",
+      "command": [
+        "uv",
+        "sync",
+        "--locked"
+      ],
+      "exit_code": 0,
+      "seconds": 0.11
+    },
+    {
+      "name": "lint",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.083
+    },
+    {
+      "name": "format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.022
+    },
+    {
+      "name": "tests",
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q",
+        "--cov=platform_validator",
+        "--cov-report=term-missing",
+        "--cov-fail-under=90"
+      ],
+      "exit_code": 0,
+      "seconds": 1.497,
+      "passed": 14,
+      "coverage": "98.79"
+    },
+    {
+      "name": "smoke",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/smoke.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.562
+    },
+    {
+      "name": "benchmark",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/benchmark.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.549
+    },
+    {
+      "name": "audit",
+      "command": [
+        "uv",
+        "run",
+        "pip-audit",
+        "--skip-editable",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.473
+    },
+    {
+      "name": "build",
+      "command": [
+        "uv",
+        "build"
+      ],
+      "exit_code": 0,
+      "seconds": 0.445
+    }
+  ],
+  "passed": true
+}

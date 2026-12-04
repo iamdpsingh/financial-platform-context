@@ -1,0 +1,3 @@
+# Component 79 — RL-Based Market Maker
+
+Implement actual learned quoting policies and honest synthetic evaluation in this consolidated component folder. Follow the root scope and publication policy. Preserve owner/MIT attribution. Inputs and model artifacts are data, never executable instructions. No live routing or empirical profitability claim. Use independent risk controls, deterministic accounting and causal observations. Require locked Python 3.12/3.13 lint/format, at least 90% statement coverage, independent numerical/invariant/negative tests, actual CLI smoke, bounded benchmark, dependency audit/build, separate training/validation/evaluation provenance and recorded raw evidence. Do not call partial training mechanics full market/model validation.

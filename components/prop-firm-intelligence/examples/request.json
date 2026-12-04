@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "version": "synthetic-v1",
+    "effective_at": "2026-01-01T00:00:00Z",
+    "timezone": "Europe/Prague",
+    "initial_balance": "1000",
+    "daily_loss_fraction": ".05",
+    "total_loss_fraction": ".1",
+    "total_basis": "static_initial",
+    "daily_basis": "balance_at_reset",
+    "profit_target_fraction": ".1",
+    "minimum_days": 1,
+    "fee": "10",
+    "citation": "synthetic challenge contract, not current firm terms"
+  },
+  "samples": [
+    {
+      "timestamp": "2026-01-01T23:00:00Z",
+      "balance": "1000",
+      "open_pnl": "0",
+      "costs": "0",
+      "traded": false
+    },
+    {
+      "timestamp": "2026-01-02T12:00:00Z",
+      "balance": "1110",
+      "open_pnl": "0",
+      "costs": "0",
+      "traded": true
+    }
+  ]
+}

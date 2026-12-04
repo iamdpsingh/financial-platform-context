@@ -1,0 +1,37 @@
+[
+  {
+    "event_id": "example-ingest-1",
+    "component_id": 76,
+    "kind": "research",
+    "actor": "synthetic-researcher",
+    "action": "ingest",
+    "resource": "example-study",
+    "occurred_at": "2026-12-03T00:00:00Z",
+    "correlation_id": "example-run-1",
+    "outputs": [{"id": "raw-data", "version": "v1"}]
+  },
+  {
+    "event_id": "example-transform-1",
+    "component_id": 76,
+    "kind": "lineage",
+    "actor": "synthetic-researcher",
+    "action": "clean",
+    "resource": "example-study",
+    "occurred_at": "2026-12-03T00:01:00Z",
+    "correlation_id": "example-run-1",
+    "inputs": [{"id": "raw-data", "version": "v1"}],
+    "outputs": [{"id": "clean-data", "version": "v1"}]
+  },
+  {
+    "event_id": "example-decision-1",
+    "component_id": 76,
+    "kind": "decision",
+    "actor": "synthetic-reviewer",
+    "action": "review",
+    "resource": "example-study",
+    "occurred_at": "2026-12-03T00:02:00Z",
+    "correlation_id": "example-run-1",
+    "decision": "approved",
+    "rationale": "Synthetic example only; no real research approval is asserted."
+  }
+]

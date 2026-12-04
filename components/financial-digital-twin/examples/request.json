@@ -1,0 +1,46 @@
+{
+  "seed": 17,
+  "steps": 8,
+  "fundamental_ticks": [
+    100,
+    100,
+    100,
+    95,
+    95,
+    95,
+    100,
+    100
+  ],
+  "noise_ticks": 3,
+  "max_order_units": 2,
+  "fee_bps": "10",
+  "participants": [
+    {
+      "id": "buyer",
+      "style": "value",
+      "cash": "10000",
+      "inventory": 0,
+      "bias_ticks": 2
+    },
+    {
+      "id": "seller",
+      "style": "value",
+      "cash": "10000",
+      "inventory": 20,
+      "bias_ticks": -2
+    },
+    {
+      "id": "noise",
+      "style": "noise",
+      "cash": "10000",
+      "inventory": 20,
+      "bias_ticks": 0
+    }
+  ],
+  "reference_moments": {
+    "mean_return": "0",
+    "return_stdev": "0",
+    "tolerance": "1",
+    "source": "Original synthetic illustrative reference, not empirical observations"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "financial-platform-command-browser-qa",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Optional local browser/accessibility verification; no application JavaScript",
+  "license": "MIT",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.65.2"
+  },
+  "author": "Dhruv Pratap Singh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iamdpsingh/intelligence-command-centre.git"
+  },
+  "homepage": "https://iamdpsingh.vercel.app/"
+}

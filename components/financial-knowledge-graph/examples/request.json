@@ -1,0 +1,57 @@
+{
+  "action": "ingest",
+  "record": {
+    "id": "graph1",
+    "available_at": "2026-01-01T00:00:00Z",
+    "payload": {
+      "entities": [
+        {
+          "id": "A",
+          "kind": "company",
+          "name": "A",
+          "aliases": [
+            "Shared"
+          ]
+        },
+        {
+          "id": "B",
+          "kind": "company",
+          "name": "B",
+          "aliases": [
+            "Shared"
+          ]
+        },
+        {
+          "id": "C",
+          "kind": "company",
+          "name": "C",
+          "aliases": []
+        }
+      ],
+      "edges": [
+        {
+          "id": "ab",
+          "source": "A",
+          "target": "B",
+          "relation": "supplies",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "valid_to": null,
+          "available_at": "2026-01-01T00:00:00Z",
+          "citation": "synthetic supply link",
+          "stance": "asserted"
+        },
+        {
+          "id": "bc",
+          "source": "B",
+          "target": "C",
+          "relation": "supplies",
+          "valid_from": "2026-01-01T00:00:00Z",
+          "valid_to": null,
+          "available_at": "2026-01-01T00:00:00Z",
+          "citation": "synthetic supply link",
+          "stance": "asserted"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "create",
+  "action": "create",
+  "order": {
+    "order_id": "o1",
+    "symbol": "SYN",
+    "owner": "buyer",
+    "side": "buy",
+    "quantity_lots": 5,
+    "limit_ticks": 100,
+    "venue": "simulation"
+  }
+}

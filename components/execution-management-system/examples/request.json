@@ -1,0 +1,12 @@
+{
+  "action": "create",
+  "id": "parent-1",
+  "parent_id": "parent",
+  "symbol": "SYN",
+  "side": "buy",
+  "quantity": 2,
+  "limit_price": "120",
+  "slices": 2,
+  "start_at": "2026-01-01T00:00:00Z",
+  "interval_ms": 100
+}

@@ -1,0 +1,76 @@
+{
+  "assets": [
+    {
+      "id": "A",
+      "currency": "USD",
+      "observations": [
+        {
+          "date": "2026-01-01",
+          "local_total_return": "0.01",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-01T22:00:00Z",
+          "citation": "synthetic returns"
+        },
+        {
+          "date": "2026-01-02",
+          "local_total_return": "0.02",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-02T22:00:00Z",
+          "citation": "synthetic returns"
+        },
+        {
+          "date": "2026-01-03",
+          "local_total_return": "0.03",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-03T22:00:00Z",
+          "citation": "synthetic returns"
+        },
+        {
+          "date": "2026-01-04",
+          "local_total_return": "0.04",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-04T22:00:00Z",
+          "citation": "synthetic returns"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "currency": "USD",
+      "observations": [
+        {
+          "date": "2026-01-01",
+          "local_total_return": "0.02",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-01T22:00:00Z",
+          "citation": "synthetic returns"
+        },
+        {
+          "date": "2026-01-02",
+          "local_total_return": "0.04",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-02T22:00:00Z",
+          "citation": "synthetic returns"
+        },
+        {
+          "date": "2026-01-03",
+          "local_total_return": "0.06",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-03T22:00:00Z",
+          "citation": "synthetic returns"
+        },
+        {
+          "date": "2026-01-04",
+          "local_total_return": "0.08",
+          "fx_return_to_base": "0",
+          "available_at": "2026-01-04T22:00:00Z",
+          "citation": "synthetic returns"
+        }
+      ]
+    }
+  ],
+  "known_at": "2026-06-01T00:00:00Z",
+  "base_currency": "USD",
+  "lag": 0,
+  "minimum_pairs": 3
+}

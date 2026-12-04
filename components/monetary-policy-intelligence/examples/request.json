@@ -1,0 +1,25 @@
+{
+  "action": "ingest",
+  "records": [
+    {
+      "id": "p1",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "bank": "SYNBANK",
+        "decision_id": "d1",
+        "revision": "v1",
+        "announced_at": "2026-01-01T00:00:00Z",
+        "effective_at": "2026-01-02T00:00:00Z",
+        "rate": ".05",
+        "statement": "The committee raised the policy rate.",
+        "excerpts": [
+          {
+            "quote": "raised the policy rate",
+            "topic": "rate"
+          }
+        ],
+        "citation": "synthetic policy"
+      }
+    }
+  ]
+}

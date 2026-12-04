@@ -1,0 +1,15 @@
+{
+  "action": "dcf",
+  "assumptions": {
+    "currency": "USD",
+    "cash_flows": [
+      "110",
+      "121"
+    ],
+    "discount_rate": "0.1",
+    "terminal_growth": "0",
+    "cash": "10",
+    "debt": "20",
+    "shares": "10"
+  }
+}

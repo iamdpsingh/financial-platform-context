@@ -3,8 +3,8 @@
 ## Confirmed boundaries
 
 - One central context repository: `iamdpsingh/financial-platform-context`.
-- One separate repository per component, using IDs 01–83 from MASTER_SCOPE.md. Original IDs 01–78 are retained; 79–83 are planned additions, with 81–83 requiring full standalone projects.
-- Component code belongs in its respective repository, with local checkouts alongside this repository in the parent workspace.
+- Components 01–80 live in `components/<slug>/` in this public consolidated repository. Each remains independently runnable with its own package/tests/contracts. Components 81–83 remain separate public full-project repositories. This user-authorized change supersedes the original repository layout.
+- Canonical component code belongs in the folders above; the original 78 repositories are historical migration sources and will be archived after successful migrated checks. Local legacy checkouts are retained under `../legacy-repositories/` after verification.
 - Repository separation does not determine process, service, database, or deployment boundaries.
 
 ## Open design questions
@@ -94,3 +94,9 @@ Algorithms, observation/action spaces, option/venue scope, simulation dynamics, 
 Each is an independently runnable full product and a reusable component with explicit APIs/SDKs or other suitable interfaces: strategy research/adaptation (81), multi-source RAG knowledge (82), and bounded autonomous research (83). [Project requirements](docs/planning/standalone-ai-projects.md) distinguish their core functions, shared operational acceptance and candidate reuse of existing components. They may share compatible libraries/contracts without becoming a monorepo or thin wrappers that omit their own product capability. No new dependency, deployed topology or integration is verified yet.
 
 ArthaVenture and TRĀYAK in the supplied application list describe potential downstream consumers. They do not rename this platform or add implementation of those external products here; a future adapter requires an explicitly scoped task and validated contract.
+
+## Consolidation and first learned-policy milestone — 2026-12-04
+
+The user explicitly authorizes making this repository public, consolidating 01–80 here and archiving the 78 historical public repositories only after migration verification. Current folder paths and legacy source commits are recorded in components.json and the migration provenance record. Source/test hashes of the original 78 are preserved; location metadata and the copied component 78 verifier entry point are updated for the root catalog. Root CI runs independent suites with isolated coverage/environments, actual installed-CLI workflows and browser checks. Nested historical workflows do not trigger GitHub jobs.
+
+Component 79 now has an actual tabular Q-learning synthetic quoting environment, frozen evaluation, baseline comparisons and a tested 79→59→48→50 contract adapter. It remains in progress: the published learned candidate underperforms the inventory-skew baseline and historical/empirical/full-scope acceptance is pending. Component 80 has its canonical planning folder; 81–83 have separate planning repositories and are not implemented. Existing historical claims of a private context or separate 01–80 repositories describe the earlier layout only.

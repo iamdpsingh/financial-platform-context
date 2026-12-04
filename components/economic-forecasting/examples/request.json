@@ -1,0 +1,87 @@
+{
+  "observations": [
+    {
+      "period": "2025-01-01",
+      "available_at": "2025-01-02T00:00:00Z",
+      "captured_at": "2025-01-03T00:00:00Z",
+      "value": "10",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    },
+    {
+      "period": "2025-02-01",
+      "available_at": "2025-02-02T00:00:00Z",
+      "captured_at": "2025-02-03T00:00:00Z",
+      "value": "20",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    },
+    {
+      "period": "2025-03-01",
+      "available_at": "2025-03-02T00:00:00Z",
+      "captured_at": "2025-03-03T00:00:00Z",
+      "value": "30",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    },
+    {
+      "period": "2025-04-01",
+      "available_at": "2025-04-02T00:00:00Z",
+      "captured_at": "2025-04-03T00:00:00Z",
+      "value": "40",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    },
+    {
+      "period": "2025-05-01",
+      "available_at": "2025-05-02T00:00:00Z",
+      "captured_at": "2025-05-03T00:00:00Z",
+      "value": "50",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    },
+    {
+      "period": "2025-06-01",
+      "available_at": "2025-06-02T00:00:00Z",
+      "captured_at": "2025-06-03T00:00:00Z",
+      "value": "60",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    },
+    {
+      "period": "2025-07-01",
+      "available_at": "2025-07-02T00:00:00Z",
+      "captured_at": "2025-07-03T00:00:00Z",
+      "value": "70",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    },
+    {
+      "period": "2025-08-01",
+      "available_at": "2025-08-02T00:00:00Z",
+      "captured_at": "2025-08-03T00:00:00Z",
+      "value": "80",
+      "revision": "v1",
+      "citation": "synthetic historical vintage"
+    }
+  ],
+  "periods": [
+    "2025-01-01",
+    "2025-02-01",
+    "2025-03-01",
+    "2025-04-01",
+    "2025-05-01",
+    "2025-06-01",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-09-01",
+    "2025-10-01"
+  ],
+  "origins": [
+    "2025-06-04T00:00:00Z"
+  ],
+  "horizon": 2,
+  "model": "drift",
+  "season_length": 2,
+  "known_at": "2026-06-01T00:00:00Z"
+}

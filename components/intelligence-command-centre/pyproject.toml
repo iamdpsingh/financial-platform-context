@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+[project]
+name = "financial-platform-command"
+version = "0.1.0"
+description = "Component 78: intelligence-command-centre"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Dhruv Pratap Singh"}]
+dependencies = []
+[project.urls]
+Repository = "https://github.com/iamdpsingh/financial-platform-context/tree/main/components/intelligence-command-centre"
+LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
+Portfolio = "https://iamdpsingh.vercel.app/"
+[project.scripts]
+intelligence-command-centre = "platform_command.cli:main"
+intelligence-command-centre-serve = "platform_command.web:main"
+[dependency-groups]
+dev = ['pytest>=8.3,<10', 'pytest-cov>=6,<8', 'ruff>=0.11,<1', 'pip-audit>=2.9,<3']
+[tool.hatch.build.targets.wheel]
+packages = ["src/platform_command"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["E501"]
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]
+"scripts/*" = ["S101", "S105", "S106"]

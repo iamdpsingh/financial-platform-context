@@ -1,0 +1,74 @@
+name: consolidated-component-checks
+on:
+  push:
+    paths:
+      - "components/**"
+      - "tools/**"
+      - "components.json"
+      - "ruff.toml"
+      - ".github/workflows/**"
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  component_suites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.1
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python tools/verify_components.py --python ${{ matrix.python }} --output ${{ runner.temp }}/component-gates --jobs 3
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: component-gates-${{ matrix.python }}
+          path: |
+            ${{ runner.temp }}/component-gates/summary.json
+            ${{ runner.temp }}/component-gates/*/result.json
+            ${{ runner.temp }}/component-gates/*/*.txt
+          retention-days: 14
+  actual_integration:
+    needs: component_suites
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.1
+        with:
+          python-version: "3.12"
+      - run: python tools/prepare_integrations.py --python 3.12
+      - run: components/rl-based-market-maker/.venv/bin/ruff check tools
+      - run: components/rl-based-market-maker/.venv/bin/ruff format --check tools
+      - run: components/intelligence-command-centre/.venv/bin/python components/intelligence-command-centre/scripts/integration_platform.py --workspace components
+      - run: python tools/integration_market_maker.py
+  browser_accessibility:
+    needs: component_suites
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: components/intelligence-command-centre
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.1
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: "24"
+      - run: uv sync --locked --python 3.12
+      - run: npm ci
+      - run: npm audit --audit-level=low
+      - name: Use Ubuntu HTTPS archive for browser dependencies
+        run: |
+          if [ -f /etc/apt/apt-mirrors.txt ]; then
+            sudo sed -i 's|http://azure.archive.ubuntu.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' /etc/apt/apt-mirrors.txt
+          fi
+      - run: npx playwright install --with-deps chromium
+      - run: uv run python scripts/browser_qa.py

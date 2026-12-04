@@ -1,0 +1,1 @@
+PASS: actual component 18 CLI, independent expected values, redacted invalid input; durable source replay/restart verified

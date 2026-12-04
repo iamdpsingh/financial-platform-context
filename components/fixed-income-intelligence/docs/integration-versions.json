@@ -1,0 +1,21 @@
+{
+  "security-and-access-management": "17b990fcdcd3f5d082af9fc5d88586dfb6857530",
+  "audit-and-governance": "695ffe61bff0de447bff252e752f98ac7eb88184",
+  "system-observability": "d8c1c6197f0a23e83d0309df8ef20517ebbbb502",
+  "financial-data-ingestion": "4d68367ed58f52a9b35fecefa9517605e2656216",
+  "data-quality-and-reconciliation": "b7fa634950fccb18614cca3699ecc795e8875512",
+  "financial-data-lakehouse": "bf4104fdd3a60545636b3d5a3cd44a4e786463bd",
+  "point-in-time-data-management": "5b16e97f3bcac91b2ae4655a7bf7bad7239200b5",
+  "real-time-event-processing": "10a535fa2d7f65db93bbb923dd67ee6cb8d13d3d",
+  "ai-model-serving": "4773006d838669cab33274addd3fdd3fb20a7b84",
+  "multi-agent-orchestration": "61e9945da149c78c36488160f3a04844f198875c",
+  "financial-filing-intelligence": "5fb5926d3488312d7b9716e53460574d616e0376",
+  "corporate-fundamental-analysis": "5b05ec54a9279d3e614c6e9b42b210b1dc208d1d",
+  "insider-cluster-buy-radar": "c7007f5d64adee10bd748c87f7a7e1eb8b2d72a3",
+  "institutional-holding-intelligence": "32458dcbe618c20f80c49c5a003249b02bb25bef",
+  "earnings-call-intelligence": "b5b3aa36983fd098cf1b54f23a7734067138263e",
+  "earnings-call-stress-detector": "f9926e60b393e72ef8d602b4554eb9c1c4996498",
+  "financial-valuation-engine": "6410c8e5d47783875fb83c17229dcbeb7d915fc4",
+  "equity-market-intelligence": "ebe9d3e9fba68fe916a94ffa2207fe1942836e2c",
+  "commodity-intelligence": "853d249cd0b83c53835c13d3912655396c57fd69"
+}

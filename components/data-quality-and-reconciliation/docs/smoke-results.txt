@@ -1,0 +1,1 @@
+PASS: real quality gate, exact 0.10+0.20 reconciliation and nonzero failure on forged data

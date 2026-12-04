@@ -1,0 +1,20 @@
+{
+  "countries": [
+    "AA",
+    "BB"
+  ],
+  "links": [
+    {
+      "from": "AA",
+      "to": "BB",
+      "weight": "1",
+      "citation": "synthetic allocation"
+    }
+  ],
+  "shock": {
+    "AA": "100"
+  },
+  "damping": ".5",
+  "steps": 20,
+  "tolerance": ".000001"
+}

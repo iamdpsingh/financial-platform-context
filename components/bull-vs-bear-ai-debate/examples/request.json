@@ -1,0 +1,46 @@
+{
+  "question": "Does the supplied evidence support a constructive thesis?",
+  "known_at": "2026-06-01T00:00:00Z",
+  "evidence": [
+    {
+      "id": "e1",
+      "source_id": "statement1",
+      "available_at": "2026-01-01T00:00:00Z",
+      "body": "Synthetic revenue grew 10%.",
+      "quote": "revenue grew 10%",
+      "stance": "bull"
+    },
+    {
+      "id": "e2",
+      "source_id": "statement2",
+      "available_at": "2026-01-01T00:00:00Z",
+      "body": "Synthetic margins declined.",
+      "quote": "margins declined",
+      "stance": "bear"
+    }
+  ],
+  "bull": [
+    {
+      "id": "b1",
+      "claim": "Revenue growth supports the supplied bull case.",
+      "evidence_ids": [
+        "e1"
+      ],
+      "counterargument_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "bear": [
+    {
+      "id": "s1",
+      "claim": "Margin decline supports the supplied bear case.",
+      "evidence_ids": [
+        "e2"
+      ],
+      "counterargument_ids": [
+        "b1"
+      ]
+    }
+  ]
+}

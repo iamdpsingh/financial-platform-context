@@ -1,0 +1,46 @@
+{
+  "title": "Synthetic company research",
+  "known_at": "2026-06-01T00:00:00Z",
+  "facts": [
+    {
+      "id": "revenue",
+      "label": "revenue",
+      "kind": "numeric",
+      "value": "100",
+      "unit": "USD",
+      "available_at": "2026-01-01T00:00:00Z",
+      "citation": "synthetic statement #revenue",
+      "source_text": "Synthetic revenue 100 USD."
+    },
+    {
+      "id": "cost",
+      "label": "cost",
+      "kind": "numeric",
+      "value": "60",
+      "unit": "USD",
+      "available_at": "2026-01-01T00:00:00Z",
+      "citation": "synthetic statement #cost",
+      "source_text": "Synthetic cost 60 USD."
+    }
+  ],
+  "calculations": [
+    {
+      "id": "gross_profit",
+      "operation": "difference",
+      "inputs": [
+        "revenue",
+        "cost"
+      ],
+      "unit": "USD"
+    },
+    {
+      "id": "margin",
+      "operation": "ratio",
+      "inputs": [
+        "gross_profit",
+        "revenue"
+      ],
+      "unit": "ratio"
+    }
+  ]
+}

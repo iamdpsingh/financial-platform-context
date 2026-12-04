@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "i1",
+      "entity": "SYN",
+      "origin": "origin1",
+      "story_key": "story1",
+      "published_at": "2026-01-01T00:00:00Z",
+      "available_at": "2026-01-01T00:00:00Z",
+      "score": ".5",
+      "confidence": "1",
+      "quote": "Synthetic annotated text",
+      "citation": "synthetic source"
+    },
+    {
+      "id": "i2",
+      "entity": "SYN",
+      "origin": "origin2",
+      "story_key": "story2",
+      "published_at": "2026-01-01T00:00:00Z",
+      "available_at": "2026-01-01T00:00:00Z",
+      "score": "-.5",
+      "confidence": "1",
+      "quote": "Synthetic annotated text",
+      "citation": "synthetic source"
+    }
+  ],
+  "entity": "SYN",
+  "as_of": "2026-01-01T01:00:00Z",
+  "half_life_seconds": 3600,
+  "max_age_seconds": 86400,
+  "source_weights": {
+    "origin1": "1",
+    "origin2": "1"
+  }
+}

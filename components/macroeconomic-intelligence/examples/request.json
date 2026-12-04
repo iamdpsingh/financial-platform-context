@@ -1,0 +1,83 @@
+{
+  "action": "ingest",
+  "records": [
+    {
+      "id": "m1",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "series": "SYN",
+        "period": "2025-01-01",
+        "value": "10",
+        "unit": "index",
+        "frequency": "M",
+        "seasonal_adjustment": "NSA",
+        "citation": "synthetic macro 1"
+      }
+    },
+    {
+      "id": "m2",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "series": "SYN",
+        "period": "2025-02-01",
+        "value": "20",
+        "unit": "index",
+        "frequency": "M",
+        "seasonal_adjustment": "NSA",
+        "citation": "synthetic macro 2"
+      }
+    },
+    {
+      "id": "m3",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "series": "SYN",
+        "period": "2025-03-01",
+        "value": "30",
+        "unit": "index",
+        "frequency": "M",
+        "seasonal_adjustment": "NSA",
+        "citation": "synthetic macro 3"
+      }
+    },
+    {
+      "id": "m4",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "series": "SYN",
+        "period": "2025-04-01",
+        "value": "40",
+        "unit": "index",
+        "frequency": "M",
+        "seasonal_adjustment": "NSA",
+        "citation": "synthetic macro 4"
+      }
+    },
+    {
+      "id": "m5",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "series": "SYN",
+        "period": "2025-05-01",
+        "value": "50",
+        "unit": "index",
+        "frequency": "M",
+        "seasonal_adjustment": "NSA",
+        "citation": "synthetic macro 5"
+      }
+    },
+    {
+      "id": "m6",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "series": "SYN",
+        "period": "2025-06-01",
+        "value": "60",
+        "unit": "index",
+        "frequency": "M",
+        "seasonal_adjustment": "NSA",
+        "citation": "synthetic macro 6"
+      }
+    }
+  ]
+}

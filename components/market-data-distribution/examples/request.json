@@ -1,0 +1,18 @@
+{
+  "id": "reset",
+  "action": "reset",
+  "epoch": "synthetic-1",
+  "sequence": 0,
+  "changes": [
+    {
+      "side": "bids",
+      "price_ticks": 99,
+      "quantity_lots": 5
+    },
+    {
+      "side": "asks",
+      "price_ticks": 100,
+      "quantity_lots": 3
+    }
+  ]
+}

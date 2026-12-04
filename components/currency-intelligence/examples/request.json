@@ -1,0 +1,35 @@
+{
+  "reference_currency": "EUR",
+  "target_currency": "USD",
+  "quotes": [
+    {
+      "currency": "USD",
+      "units_per_reference": "1.2",
+      "observed_at": "2026-01-01T00:00:00Z",
+      "available_at": "2026-01-01T00:00:00Z",
+      "citation": "synthetic FX"
+    },
+    {
+      "currency": "JPY",
+      "units_per_reference": "120",
+      "observed_at": "2026-01-01T00:00:00Z",
+      "available_at": "2026-01-01T00:00:00Z",
+      "citation": "synthetic FX"
+    }
+  ],
+  "positions": [
+    {
+      "id": "cash-eur",
+      "currency": "EUR",
+      "amount": "10"
+    },
+    {
+      "id": "cash-jpy",
+      "currency": "JPY",
+      "amount": "1000"
+    }
+  ],
+  "known_at": "2026-01-01T00:01:00Z",
+  "max_age_seconds": 3600,
+  "minor_units": 2
+}

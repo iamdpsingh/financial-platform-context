@@ -1,0 +1,8 @@
+# Gate declaration consumed by the root consolidated verifier; nested workflows do not trigger.
+name: component-79-gates
+on: workflow_dispatch
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: uv run pytest -q --cov=platform_market_maker --cov-report=term-missing --cov-fail-under=90

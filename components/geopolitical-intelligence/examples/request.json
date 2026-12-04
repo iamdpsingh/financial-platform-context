@@ -1,0 +1,24 @@
+{
+  "action": "ingest",
+  "records": [
+    {
+      "id": "g1",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "event_id": "e1",
+        "kind": "election",
+        "occurred_at": "2026-01-01T00:00:00Z",
+        "countries": [
+          "AA"
+        ],
+        "actors": [
+          "party1"
+        ],
+        "assertion": "Synthetic election reported",
+        "stance": "supports",
+        "source_group": "agency1",
+        "citation": "synthetic election"
+      }
+    }
+  ]
+}

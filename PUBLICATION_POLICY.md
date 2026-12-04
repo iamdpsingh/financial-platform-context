@@ -1,10 +1,16 @@
 # Repository publication and licensing policy
 
-Confirmed by the user on 2026-12-03. Applies to all 83 scoped component repositories (including additions 79–83, 2026-12-04) and this central context repository.
+Updated by explicit user instruction on 2026-12-04. The current arrangement supersedes the earlier private-context/separate-component-repository policy.
 
-## Visibility
+## Visibility and repository structure
 
-Create all component repositories as **public**, and keep them public. The central `iamdpsingh/financial-platform-context` repository must remain **private**. This is the explicit exception; only the 83 scoped component repositories are to be public, when created. Repository publication does not authorize deploying a running service or publishing runtime credentials or private datasets. Do not change unrelated repositories.
+- `iamdpsingh/financial-platform-context` is **public** and owns canonical code for components 01–80 in `components/<slug>/`, alongside shared context.
+- Components 81–83 have separate **public** repositories and full standalone-project scope.
+- Registry links for 01–80 must open their canonical GitHub folders; links for 81–83 open their project repositories.
+- Keep the 78 original repositories public as **archived historical repositories**, with histories preserved. Archive only after the migrated component gates/integrations pass; do not delete the repositories.
+- Existing private-context and one-repository-per-component statements in historical evidence describe the earlier arrangement. They do not override this explicit instruction.
+
+No runtime credentials/private datasets may be published. Repository publication does not authorize a public running service or live trading. Do not change unrelated repositories.
 
 ## Owner attribution
 
@@ -23,9 +29,10 @@ Include an owner/license section in every README. Where packaging supports it, d
 
 ## Publication workflow
 
-1. Keep runtime credentials, databases, encryption keys, and private data out of committed content and history.
-2. Add LICENSE and owner attribution before publishing a new component.
-3. Create component repositories with public visibility, push their source and documentation, and verify visibility and license recognition. Keep the central context repository private.
-4. Record its verified URL in COMPONENT_REGISTRY.md, and completion/test evidence when it is completed.
+1. Keep credentials, runtime databases, encryption keys and private data out of committed content/history.
+2. Preserve the MIT license and owner attribution in component folders and standalone projects.
+3. Verify canonical folder/project links and repository visibility/license. Publish the consolidated repository and three standalone projects as authorized.
+4. Record exact source/commands/results and preserve legacy provenance before closing migration or component milestones.
+5. Archive the old 78 repositories after successful migration checks, retaining source histories and links to current folders.
 
-The user has authorized public publication for the 83 scoped component repositories only; the central context repository is private. Do not repeatedly request visibility approval for these repositories.
+The user has explicitly authorized this consolidation, public visibility and conditional legacy archival; do not ask for the same authorization again.

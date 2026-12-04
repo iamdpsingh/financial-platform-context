@@ -1,0 +1,11 @@
+{
+  "action": "register",
+  "id": "plan-1",
+  "plan_id": "demo",
+  "strategy_sha256": "a2f19dce010c9a954fe745c18168b6b20e0cf360cb51c42507983ddd39c66fb1",
+  "holdout_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "holdout_available_at": "2099-01-01T00:00:00Z",
+  "training_end": "2026-01-01",
+  "family_size": 1,
+  "alpha": "0.05"
+}

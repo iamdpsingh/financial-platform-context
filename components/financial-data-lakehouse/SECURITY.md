@@ -1,0 +1,11 @@
+# Security and recovery boundaries
+
+Version 0.1 is a local trusted-host component. Public source publication does not authorize public service deployment or publishing real financial data.
+
+This is a local snapshot protocol, not Apache Iceberg/Delta compliance or distributed lakehouse storage. The catalog/host owner is trusted; digests detect accidental changes but are not signer authentication. Process-failure publication safety is tested, not arbitrary power-loss/filesystem guarantees. No S3, distributed writer coordination, destructive vacuum, external SQL execution or streaming broker is included.
+
+Keep local runtime paths private (0700 directories and 0600 database/key/object files where created). The host administrator, source/configuration operator and local filesystem are trusted. Digests are consistency checks, not access control or cryptographic provenance. Source data and outputs can be plaintext; do not submit production credentials, private datasets or sensitive content to the examples. Validation failures intentionally omit raw submitted values.
+
+Use a consistent SQLite backup or stop writers before copying runtime state. Preserve immutable source/Parquet objects together with their catalog where applicable; restoring only the catalog may reference missing data. Validate known synthetic queries and integrity checks before resuming. Retry exact fact IDs/inputs rather than overwriting state after an ambiguous completion. No automatic destructive repair or retention cleanup is performed.
+
+Real tests use temporary synthetic data and loopback HTTP only. Remote URLs are operator-controlled capabilities, not inputs accepted from a public user interface. There is no unauthenticated remote write API. No production security certification, disaster recovery guarantee or regulatory compliance is asserted.

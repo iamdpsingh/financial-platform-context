@@ -1,0 +1,27 @@
+{
+  "internal": [
+    {
+      "execution_id": "e1",
+      "symbol": "SYN",
+      "currency": "USD",
+      "side": "buy",
+      "quantity": "5",
+      "price": "100",
+      "fee": "1",
+      "order_id": "o1"
+    }
+  ],
+  "external": [
+    {
+      "execution_id": "e1",
+      "symbol": "SYN",
+      "currency": "USD",
+      "side": "buy",
+      "quantity": "5",
+      "price": "100",
+      "fee": "1",
+      "order_id": "o1"
+    }
+  ],
+  "tolerance": "0"
+}

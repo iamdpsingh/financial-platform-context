@@ -1,0 +1,11 @@
+{
+  "action": "ingest",
+  "meta": {
+    "accession": "synthetic-a",
+    "entity": "1",
+    "period": "2025-12-31",
+    "available_at": "2026-01-06T00:00:00Z",
+    "source_url": "https://example.invalid/synthetic/source"
+  },
+  "xml": "<xbrli:xbrl xmlns:xbrli=\"http://www.xbrl.org/2003/instance\" xmlns:gaap=\"urn:synthetic:gaap\" xmlns:iso4217=\"http://www.xbrl.org/2003/iso4217\"><xbrli:context id=\"annual\"><xbrli:entity><xbrli:identifier scheme=\"urn:synthetic\">0001</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2025-01-01</xbrli:startDate><xbrli:endDate>2025-12-31</xbrli:endDate></xbrli:period></xbrli:context><xbrli:unit id=\"usd\"><xbrli:measure>iso4217:USD</xbrli:measure></xbrli:unit><gaap:Revenue contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">1000</gaap:Revenue><gaap:CostOfRevenue contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">600</gaap:CostOfRevenue><gaap:OperatingIncome contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">200</gaap:OperatingIncome><gaap:NetIncome contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">100</gaap:NetIncome><gaap:Assets contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">2000</gaap:Assets><gaap:Liabilities contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">800</gaap:Liabilities><gaap:Equity contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">1200</gaap:Equity><gaap:Cash contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">200</gaap:Cash><gaap:Debt contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">400</gaap:Debt><gaap:CurrentAssets contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">800</gaap:CurrentAssets><gaap:CurrentLiabilities contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">400</gaap:CurrentLiabilities><gaap:OperatingCashFlow contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">180</gaap:OperatingCashFlow><gaap:Capex contextRef=\"annual\" unitRef=\"usd\" decimals=\"0\">50</gaap:Capex></xbrli:xbrl>"
+}

@@ -1,0 +1,19 @@
+{
+  "action": "ingest",
+  "records": [
+    {
+      "id": "r1",
+      "available_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "rule_id": "rule1",
+        "jurisdiction": "AA",
+        "revision": "v1",
+        "published_at": "2026-01-01T00:00:00Z",
+        "effective_at": "2026-02-01T00:00:00Z",
+        "status": "adopted",
+        "text": "Synthetic threshold is 10.",
+        "citation": "synthetic regulator"
+      }
+    }
+  ]
+}

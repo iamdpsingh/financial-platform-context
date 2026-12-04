@@ -1,0 +1,38 @@
+{
+  "nav": "100",
+  "confidence": ".75",
+  "positions": [
+    {
+      "id": "A",
+      "weight": "1",
+      "counterparty": "C",
+      "liquidation_days": "2"
+    }
+  ],
+  "return_scenarios": [
+    {
+      "date": "2026-01-01",
+      "returns": {
+        "A": ".1"
+      }
+    },
+    {
+      "date": "2026-01-02",
+      "returns": {
+        "A": "0"
+      }
+    },
+    {
+      "date": "2026-01-03",
+      "returns": {
+        "A": "-.1"
+      }
+    },
+    {
+      "date": "2026-01-04",
+      "returns": {
+        "A": "-.4"
+      }
+    }
+  ]
+}

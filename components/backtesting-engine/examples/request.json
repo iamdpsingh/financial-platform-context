@@ -1,0 +1,56 @@
+{
+  "currency": "USD",
+  "initial_cash": "1000",
+  "bars": [
+    {
+      "open_at": "2026-01-01T09:00:00Z",
+      "close_at": "2026-01-01T16:00:00Z",
+      "available_at": "2026-01-01T16:01:00Z",
+      "open": "100",
+      "close": "100",
+      "volume": "100",
+      "split_factor": "1",
+      "dividend_per_share": "0",
+      "tradable": true,
+      "terminal_cash_per_share": null,
+      "citation": "synthetic bar"
+    },
+    {
+      "open_at": "2026-01-02T09:00:00Z",
+      "close_at": "2026-01-02T16:00:00Z",
+      "available_at": "2026-01-02T16:01:00Z",
+      "open": "110",
+      "close": "110",
+      "volume": "100",
+      "split_factor": "1",
+      "dividend_per_share": "0",
+      "tradable": true,
+      "terminal_cash_per_share": null,
+      "citation": "synthetic bar"
+    },
+    {
+      "open_at": "2026-01-03T09:00:00Z",
+      "close_at": "2026-01-03T16:00:00Z",
+      "available_at": "2026-01-03T16:01:00Z",
+      "open": "120",
+      "close": "120",
+      "volume": "100",
+      "split_factor": "1",
+      "dividend_per_share": "0",
+      "tradable": true,
+      "terminal_cash_per_share": null,
+      "citation": "synthetic bar"
+    }
+  ],
+  "signals": [
+    {
+      "id": "s1",
+      "decided_at": "2026-01-01T16:00:00Z",
+      "available_at": "2026-01-01T16:01:00Z",
+      "target_quantity": 5
+    }
+  ],
+  "fee_per_share": "1",
+  "slippage_bps": "0",
+  "max_participation": "1"
+}

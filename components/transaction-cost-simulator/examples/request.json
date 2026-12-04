@@ -1,0 +1,13 @@
+{
+  "side": "buy",
+  "quantity": "10",
+  "reference_price": "100",
+  "half_spread": "1",
+  "slippage_bps": "10",
+  "impact_bps": "0",
+  "volume": "1000",
+  "commission_bps": "0",
+  "commission_per_unit": ".01",
+  "minimum_commission": "0",
+  "quote_basis": "mid"
+}

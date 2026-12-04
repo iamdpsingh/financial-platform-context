@@ -1,0 +1,14 @@
+{
+  "settlement": "2026-01-01",
+  "previous_coupon": "2026-01-01",
+  "coupon_dates": [
+    "2026-07-01",
+    "2027-01-01"
+  ],
+  "frequency": 2,
+  "face": "100",
+  "coupon_rate": "0.05",
+  "currency": "USD",
+  "day_count": "ACT/ACT_regular",
+  "yield": "0.05"
+}

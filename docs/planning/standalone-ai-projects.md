@@ -1,6 +1,6 @@
 # Full standalone AI project components — 81–83
 
-Added by the user on 2026-12-04. Each entry is both a platform component and a full independently usable industrial project, with its own public MIT repository and Dhruv Pratap Singh attribution. All three are **not started**. Names, objectives, applications and the standalone/full-project requirement are confirmed; the detailed engineering breakdown below is a proposed planning baseline. Stack, model/provider choices, supported domains, datasets, budgets, topology and quantitative acceptance thresholds must be established before implementation.
+Added by the user on 2026-12-04. Each entry is both a platform component and a full independently usable industrial project, with its own public MIT repository and Dhruv Pratap Singh attribution. Their separate public repositories now contain requirements and licensing; all three implementations are **not started**. Names, objectives, applications and the standalone/full-project requirement are confirmed; the detailed engineering breakdown below is a proposed planning baseline. Stack, model/provider choices, supported domains, datasets, budgets, topology and quantitative acceptance thresholds must be established before implementation.
 
 | ID | Project/component | Primary objective | User-stated potential applications |
 | --- | --- | --- | --- |
@@ -59,4 +59,4 @@ The [supplied quantitative ML/AI notes](../research/quantitative-ml-reference-20
 
 Select appropriate techniques/examples during each project's design, validate their claims and compatibility, and check upstream terms before reuse. No upstream code is imported by this planning update.
 
-Current count: **83 components; 78 completed documented local v0.1 scopes; 5 not started (79–83)**. The five pending builds are RL-Based Market Maker, Deep Hedging for Options and these three full standalone projects. All earlier 1,020-test suites and 78-component integration/CI evidence exclude the additions. Broader full-feature/production milestones for the existing components remain separate and are not counted as five newly completed or production-ready systems.
+Current count: **83 components; 78 completed documented local v0.1 scopes; 79 in progress; 4 not started (80–83)**. The five incomplete builds are RL-Based Market Maker, Deep Hedging for Options and these three full standalone projects. All earlier 1,020-test suites and 78-component integration/CI evidence exclude the additions. Broader full-feature/production milestones for the existing components remain separate and are not counted as five newly completed or production-ready systems.

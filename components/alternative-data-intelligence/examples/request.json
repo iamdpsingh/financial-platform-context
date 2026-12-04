@@ -1,0 +1,17 @@
+{
+  "kind": "shipping",
+  "source": "synthetic aggregate",
+  "license": "original synthetic data CC0 fixture assertion",
+  "allowed_use": "research",
+  "definition": "daily aggregate port calls",
+  "unit": "count",
+  "csv": "region,period,value,observed_units,eligible_units,available_at\nAA,2026-01-01,10,5,10,2026-01-02T00:00:00Z\n",
+  "regions": [
+    "AA",
+    "BB"
+  ],
+  "periods": [
+    "2026-01-01"
+  ],
+  "known_at": "2026-06-01T00:00:00Z"
+}

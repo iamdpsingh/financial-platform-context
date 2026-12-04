@@ -1,52 +1,82 @@
-# Financial Platform Context
+# Financial Platform Context and Components
 
-Shared context for the Global Financial Intelligence & Quantitative Trading Platform.
+Shared context and canonical code for the **Global Financial Intelligence & Quantitative Trading Platform**. This repository is **public** by the user's explicit instruction on 2026-12-04.
 
-## Confirmed repository arrangement
+## Repository structure
 
-The parent `Fintech - Components/` folder is the local workspace. Each of the 83 components will have its own separate repository. This repository holds shared documentation, not the component implementations.
+```text
+financial-platform-context/
+  components/               # Components 01–80, one folder per component
+  tools/                    # Consolidated test and integration commands
+  docs/                     # Research, plans, provenance and verification
+  MASTER_SCOPE.md
+  COMPONENT_REGISTRY.md
+  ROADMAP.md
+```
 
-Canonical remote: https://github.com/iamdpsingh/financial-platform-context.git
+[Open the 80 component folders](components/) · [Full component registry](COMPONENT_REGISTRY.md)
 
-## Context documents
+Each component remains independently runnable with its own package, tests, configuration and MIT license. There are no nested Git repositories or submodules. The original 78 public repositories retain historical source/test evidence and are archived after successful consolidated verification; their histories are not deleted. Earlier documentation/evidence describing a private context or separate 01–80 repositories records the previous arrangement.
 
-- [Master scope](MASTER_SCOPE.md): authoritative component IDs, names, functionality, domains, and inspiration.
-- [Additional source repositories](MASTER_SCOPE.md#additional-source-repositories): FinceptTerminal, Machine Learning for Trading, and Awesome Quant for inspiration and research.
-- [Supplied quantitative ML/AI notes](docs/research/quantitative-ml-reference-2026-12-04.md): retained guidance for relevant future component/project development, including additions 79/80.
-- [Platform vision](PLATFORM_VISION.md): purpose and scope boundaries.
-- [Standalone AI project requirements](docs/planning/standalone-ai-projects.md): full-project scope and acceptance for 81–83.
-- [Component registry](COMPONENT_REGISTRY.md): repository mappings, dependencies, and status.
-- [Architecture](ARCHITECTURE.md): confirmed boundaries and open design questions.
-- [Engineering standards](ENGINEERING_STANDARDS.md) and [security standards](SECURITY_STANDARDS.md): proposed baselines.
-- [Integration standards](INTEGRATION_STANDARDS.md): proposed contract practices and context distribution options.
-- [Roadmap](ROADMAP.md): all 83 components with a proposed build order and individual build-and-test checklists.
-- [Decisions](DECISIONS.md): confirmed decisions and pending proposals.
-- [Progress](PROGRESS.md): evidence-based development status.
-- [Agent instructions](AGENTS.md): guidance for work in this repository.
-- [Publication policy](PUBLICATION_POLICY.md): public repository visibility, MIT licensing, and owner attribution for all components.
+The following full standalone projects remain in separate public repositories:
 
-Only the component list and inspiration were retained from the pasted master document. Other design details in that document or the shared chat are not automatically accepted decisions. New recommendations here are explicitly marked as proposals.
+| ID | Project repository | Actual status |
+| --- | --- | --- |
+| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Requirements/licensing prepared; implementation not started |
+| 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system) | Requirements/licensing prepared; implementation not started |
+| 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system) | Requirements/licensing prepared; implementation not started |
 
-## Strict workspace purpose
+Their [full-project acceptance requirements](docs/planning/standalone-ai-projects.md) cover independently usable functionality, evaluation, security, recovery, operations and documentation. A skeleton or bounded CLI demo does not close these projects.
 
-This workspace is strictly for developing and testing the 83 components listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
+## Current development status
 
-Component implementation and tests belong in their respective repositories. Shared documentation in this repository supports that development and testing.
+**83 components: 78 completed documented local v0.1 scopes, 79 in progress, and 4 not started (80–83). Five remain incomplete.** This distinguishes local release scopes from full master-feature coverage, empirical validity and production readiness.
 
-## Current implementation status
+Component [79 — RL-Based Market Maker](components/rl-based-market-maker/) now implements actual seeded tabular Q-learning, synthetic quoting/ledger/risk mechanics, frozen-policy held-out evaluation, baseline/stress comparisons, 62 passing software tests and an actual risk/paper/reconciliation handoff. The current candidate underperforms the inventory-skew baseline, so full component acceptance remains open. [80 — Deep Hedging for Options](components/deep-hedging-for-options/) has its planning folder but no implementation yet.
 
-**78/83 local v0.1 releases completed; 5 not started:** IDs 79–83 have no repositories or test evidence yet. The three newest additions—Self-Improving AI Trading Agent (81), Advanced RAG System (82), and Autonomous Research AI System (83)—must also be full standalone industrial projects under [their project requirements](docs/planning/standalone-ai-projects.md). Prior all-component verification covers original IDs 01–78 only. All original component IDs now have separate public MIT repositories, documented contracts and tested source/evidence commits in the [registry](COMPONENT_REGISTRY.md). [Final batch](docs/verification/final-fifteen-components/REPORT.md) adds 123 tests, actual all-component research/paper/scenario/command-centre verification and desktop/mobile browser checks. [Current hardening verification](docs/verification/all-component-hardening-2026-12-04/REPORT.md) freshly reruns every repository: 1,020 tests per Python version (3.12/3.13), 2,040 executions, six regressions and four repaired defects, with full component gates and actual integration/browser checks. Full master-feature coverage, externally validated model skill/calibration, broader service integration and production deployment remain separate milestones. The shared context repository remains private.
+The original 78 suites retain 1,020 tests; component 79 adds 62 (1,082 tests across implemented folders). [Current migration/development evidence](docs/migrations/components-consolidation/REPORT.md) records the exact source, consolidated gates and limitations. [Earlier hardening evidence](docs/verification/all-component-hardening-2026-12-04/REPORT.md) remains historical; it does not validate later additions or imply industrial readiness.
+
+## Development and verification
+
+Python 3.12/3.13 and `uv` are required for these independently packaged Python projects. Run a component from its own directory, for example:
+
+```sh
+cd components/rl-based-market-maker
+uv sync --locked --python 3.12
+uv run python scripts/demo.py
+uv run rl-based-market-maker run --file .local/evaluation-request.json
+```
+
+From this repository root, run all implemented component gates with isolated environments and coverage databases:
+
+```sh
+python tools/verify_components.py --python 3.12 --output /tmp/platform-gates-3.12 --jobs 3
+python tools/verify_components.py --python 3.13 --output /tmp/platform-gates-3.13 --jobs 3
+```
+
+A clean Git checkout is required by default. `--allow-dirty` permits a development preview only. The summaries explicitly list pending IDs; successful implemented-folder checks do not mark unfinished components complete. Each implemented folder runs locked lint/format, its declared test/coverage gate, actual CLI smoke, available benchmark, resolved dependency audit and package build. `components.json` is the canonical folder catalog; legacy provenance is retained separately.
+
+For actual cross-component workflows on the supported Linux/macOS command layout:
+
+```sh
+python tools/prepare_integrations.py --python 3.12
+components/intelligence-command-centre/.venv/bin/python components/intelligence-command-centre/scripts/integration_platform.py --workspace components
+python tools/integration_market_maker.py
+```
+
+Root GitHub CI repeats both suite matrices, actual CLI integration and browser/accessibility checks. Nested component workflow files retain gate declarations and historical provenance; GitHub runs the root workflows. No live trades or running public service deployment is included.
+
+## Shared context and research
+
+- [Master scope](MASTER_SCOPE.md), [registry](COMPONENT_REGISTRY.md), [roadmap](ROADMAP.md), [progress](PROGRESS.md) and [decisions](DECISIONS.md).
+- [Architecture](ARCHITECTURE.md), [engineering](ENGINEERING_STANDARDS.md), [integration](INTEGRATION_STANDARDS.md), [security](SECURITY_STANDARDS.md) and [publication policy](PUBLICATION_POLICY.md).
+- [Supplied quantitative ML/AI notes](docs/research/quantitative-ml-reference-2026-12-04.md): retained for relevant future development, with rankings/research claims distinguished from evidence.
+- [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal), [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading), and [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant): shared inspiration/research references, with reuse terms checked before importing external code/data.
+
+TRĀYAK and separate financial-crime products remain outside this workspace. Potential downstream reuse does not rename this platform or authorize development of those external products here.
 
 ## Owner and license
 
-Owned and maintained by **Dhruv Pratap Singh**.
+Owned and maintained by **Dhruv Pratap Singh**. [GitHub](https://github.com/iamdpsingh) · [LinkedIn](https://in.linkedin.com/in/dhruvpratapsingh30) · [Portfolio](https://iamdpsingh.vercel.app/).
 
-- [GitHub](https://github.com/iamdpsingh)
-- [LinkedIn](https://in.linkedin.com/in/dhruvpratapsingh30)
-- [Portfolio](https://iamdpsingh.vercel.app/)
-
-Licensed under the [MIT License](LICENSE). Owner and profile details are informational attribution, not extra license conditions. Third-party dependencies retain their own licenses.
-
-## Repository visibility
-
-This central context repository is **private**. The 78 existing component repositories are **public**; the five planned additions must also be public when created. See PUBLICATION_POLICY.md for the standing rule.
+[MIT License](LICENSE). Owner/profile attribution is informational, not an extra license condition. Component folders and standalone projects preserve their own copies; third-party dependencies, datasets and examples retain their own terms.

@@ -1,0 +1,15 @@
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.coverage*
+**/coverage.xml
+**/dist/
+**/node_modules/
+**/.local/
+**/.integration/
+.verification/
+.env
+*.db
+*.db-*
+*.key

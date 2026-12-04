@@ -1,0 +1,46 @@
+{
+  "statements": [
+    {
+      "entity": "1",
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "currency": "USD",
+      "available_at": "2026-01-06T00:00:00Z",
+      "captured_at": "2026-01-07T00:00:00Z",
+      "revision": "original",
+      "values": {
+        "revenue": "1000",
+        "cost_of_revenue": "600",
+        "operating_income": "200",
+        "net_income": "100",
+        "assets": "2000",
+        "liabilities": "800",
+        "equity": "1200",
+        "cash": "200",
+        "debt": "400",
+        "current_assets": "800",
+        "current_liabilities": "400",
+        "operating_cash_flow": "180",
+        "capex": "50",
+        "shares": "100"
+      },
+      "citations": {
+        "revenue": "synthetic annotated statement #revenue",
+        "cost_of_revenue": "synthetic annotated statement #cost_of_revenue",
+        "operating_income": "synthetic annotated statement #operating_income",
+        "net_income": "synthetic annotated statement #net_income",
+        "assets": "synthetic annotated statement #assets",
+        "liabilities": "synthetic annotated statement #liabilities",
+        "equity": "synthetic annotated statement #equity",
+        "cash": "synthetic annotated statement #cash",
+        "debt": "synthetic annotated statement #debt",
+        "current_assets": "synthetic annotated statement #current_assets",
+        "current_liabilities": "synthetic annotated statement #current_liabilities",
+        "operating_cash_flow": "synthetic annotated statement #operating_cash_flow",
+        "capex": "synthetic annotated statement #capex",
+        "shares": "synthetic annotated statement #shares"
+      }
+    }
+  ],
+  "known_at": "2099-01-01T00:00:00Z"
+}

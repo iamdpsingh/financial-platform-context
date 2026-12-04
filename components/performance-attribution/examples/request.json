@@ -1,0 +1,54 @@
+{
+  "periods": [
+    {
+      "date": "2026-01-01",
+      "fee_return": ".001",
+      "cash_flow": "0",
+      "sectors": [
+        {
+          "id": "A",
+          "portfolio_weight": ".6",
+          "benchmark_weight": ".5",
+          "portfolio_local_return": ".1",
+          "benchmark_local_return": ".08",
+          "portfolio_fx_return": "0",
+          "benchmark_fx_return": "0"
+        },
+        {
+          "id": "B",
+          "portfolio_weight": ".4",
+          "benchmark_weight": ".5",
+          "portfolio_local_return": ".02",
+          "benchmark_local_return": ".04",
+          "portfolio_fx_return": "0",
+          "benchmark_fx_return": "0"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-02",
+      "fee_return": ".001",
+      "cash_flow": "0",
+      "sectors": [
+        {
+          "id": "A",
+          "portfolio_weight": ".6",
+          "benchmark_weight": ".5",
+          "portfolio_local_return": ".1",
+          "benchmark_local_return": ".08",
+          "portfolio_fx_return": "0",
+          "benchmark_fx_return": "0"
+        },
+        {
+          "id": "B",
+          "portfolio_weight": ".4",
+          "benchmark_weight": ".5",
+          "portfolio_local_return": ".02",
+          "benchmark_local_return": ".04",
+          "portfolio_fx_return": "0",
+          "benchmark_fx_return": "0"
+        }
+      ]
+    }
+  ]
+}

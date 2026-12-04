@@ -1,0 +1,47 @@
+{
+  "claims": [
+    {
+      "id": "c1",
+      "entity": "SYN",
+      "metric": "revenue",
+      "period": "2025",
+      "unit": "USD",
+      "value": "10"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "origin": "origin1",
+      "url": "https://example.invalid/1",
+      "body": "Synthetic revenue was 10 USD.",
+      "available_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "s2",
+      "origin": "origin2",
+      "url": "https://example.invalid/2",
+      "body": "Synthetic revenue was 10 USD.",
+      "available_at": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "c1",
+      "source_id": "s1",
+      "start": 0,
+      "end": 29,
+      "quote": "Synthetic revenue was 10 USD.",
+      "value": "10"
+    },
+    {
+      "claim_id": "c1",
+      "source_id": "s2",
+      "start": 0,
+      "end": 29,
+      "quote": "Synthetic revenue was 10 USD.",
+      "value": "10"
+    }
+  ],
+  "known_at": "2026-06-01T00:00:00Z"
+}

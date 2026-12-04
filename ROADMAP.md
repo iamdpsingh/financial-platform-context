@@ -1,14 +1,14 @@
 # Roadmap — Build and Test All 83 Components
 
-Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Scope: develop all 83 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
+Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Scope: develop all 83 components from scratch and test each in its canonical component folder (01–80) or separate project repository (81–83) inside the `Fintech - Components/` workspace.
 
-Status: 78/83 components completed for documented local v0.1 scope; 5 not started (79–83). Components 81–83 require full standalone-project acceptance, not just the original bounded local-release gates. Existing verification covers the original 78 only. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
+Status: 78/83 components completed for documented local v0.1 scope; 79 in progress, 4 not started (80–83). Components 81–83 require full standalone-project acceptance, not just the original bounded local-release gates. Existing verification covers the original 78 only. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
 
 ## How to use this list
 
 The build sequence below is a proposed engineering order, not a researched or approved dependency graph. Keep the original component IDs unchanged. Sequence numbers indicate when to start; component IDs identify what to build. Validate dependencies during each component's research and record confirmed relationships in COMPONENT_REGISTRY.md.
 
-Each component remains a separate repository and independently runnable system. Use contract fixtures or test doubles for unavailable dependencies; replace them with real integration tests when both sides exist. An entire earlier phase need not be deployed to start an independent component. Technology stacks, repository names, data vendors, numerical tolerances, performance budgets, and evaluation thresholds must be selected for each component before implementing it.
+Each component remains independently runnable. Components 01–80 share this repository in separate folders; projects 81–83 keep separate repositories. Use contract fixtures or test doubles for unavailable dependencies; replace them with real integration tests when both sides exist. An entire earlier phase need not be deployed to start an independent component. Technology stacks, repository names, data vendors, numerical tolerances, performance budgets, and evaluation thresholds must be selected for each component before implementing it.
 
 “From scratch” means a new component codebase with its own requirements, implementation, and tests. Established libraries may be used with documented purpose and licensing; rewriting databases, cryptography, or standard numerical algorithms is not a requirement.
 
@@ -17,7 +17,7 @@ Each component remains a separate repository and independently runnable system. 
 1. Identify the real problem, users, inputs, outputs, scope boundaries, and non-goals.
 2. Research primary sources and comparable systems; establish data availability, rights, cost, and limitations.
 3. Write requirements, measurable acceptance criteria, interfaces, and failure behavior.
-4. Create its separate repository with README.md, AGENTS.md, source, tests, configuration examples, and decision records.
+4. Create its canonical folder (01–80) or separate repository (81–83) with README.md, AGENTS.md, source, tests, configuration examples, and decision records.
 5. Implement a runnable end-to-end capability from input through output, followed by the remaining agreed scope.
 6. Document operation, configuration, dependencies, integration contracts, limitations, and reproducible demonstration steps.
 
@@ -613,6 +613,8 @@ Evidence: 14 passing tests, 94.64% statement coverage, actual CLI smoke, benchma
 Added by the user on 2026-12-04. Component names and inclusion are confirmed; the build/test boundaries below are proposed acceptance criteria. The [supplied ML/AI notes](docs/research/quantitative-ml-reference-2026-12-04.md) inform research without selecting an algorithm or promising performance. Candidate dependencies in the registry are unverified. Use the shared research, validation, risk, paper-trading and audit contracts where compatible rather than duplicating those systems.
 
 #### 79. Component 79 — RL-Based Market Maker
+
+Progress: actual seeded Q-learning/synthetic environment, frozen evaluation and actual risk/paper/reconciliation adapter are implemented and tested. Full component boxes remain open: the recorded candidate is below the inventory-skew baseline and further validation/full-scope acceptance is pending. See [current acceptance](components/rl-based-market-maker/docs/ACCEPTANCE.md).
 
 - [ ] **Build:** Implement a reproducible training/evaluation environment and an actual learned inventory-aware quoting policy, with declared observations/actions, reward, spread/fees, queue/fill assumptions, latency, inventory and cash accounting, versioned model artifacts and independent risk limits. Compare with a non-learned quoting baseline. A fixed rule or untrained network alone does not complete this component.
 - [ ] **Test:** Verify causal observations, separated training/validation/untouched evaluation periods, seeded reproducibility, independent fill/cash/inventory calculations, transaction costs, inventory limits, kill/rejection behavior and adverse-selection/regime stress. Report learned-policy versus baseline results across multiple seeds with uncertainty and all selection trials recorded. Validate replay/simulation and paper adapters using actual compatible components before claiming integration; no live routing or profitability claim.

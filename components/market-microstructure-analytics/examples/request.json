@@ -1,0 +1,26 @@
+{
+  "bids": [
+    {
+      "price_ticks": 99,
+      "quantity_lots": 5
+    }
+  ],
+  "asks": [
+    {
+      "price_ticks": 101,
+      "quantity_lots": 3
+    }
+  ],
+  "tick_size": "1",
+  "lot_size": "1",
+  "depth_levels": 1,
+  "executions": [
+    {
+      "id": "e1",
+      "side": "buy",
+      "price": "101",
+      "quantity": "2",
+      "arrival_mid": "100"
+    }
+  ]
+}

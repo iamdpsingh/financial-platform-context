@@ -1,0 +1,14 @@
+{
+  "id": "rules",
+  "action": "configure",
+  "rules": {
+    "version": "synthetic-v1",
+    "max_order_notional": "1000",
+    "max_gross_notional": "1500",
+    "max_symbol_units": "20",
+    "max_open_orders": 2,
+    "max_drawdown": ".1",
+    "max_age_seconds": 60,
+    "route": "simulation"
+  }
+}

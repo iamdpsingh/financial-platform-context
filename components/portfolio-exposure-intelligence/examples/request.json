@@ -1,0 +1,38 @@
+{
+  "nav": "1000",
+  "positions": [
+    {
+      "id": "fund",
+      "kind": "fund",
+      "base_value": "800",
+      "base_delta_exposure": "800",
+      "country": null,
+      "sector": null,
+      "currency": "USD",
+      "lookthrough": [
+        {
+          "weight": ".5",
+          "country": "US",
+          "sector": "tech",
+          "currency": "USD"
+        },
+        {
+          "weight": ".5",
+          "country": "GB",
+          "sector": "energy",
+          "currency": "GBP"
+        }
+      ]
+    },
+    {
+      "id": "cash",
+      "kind": "cash",
+      "base_value": "200",
+      "base_delta_exposure": "200",
+      "country": "US",
+      "sector": "cash",
+      "currency": "USD",
+      "lookthrough": []
+    }
+  ]
+}

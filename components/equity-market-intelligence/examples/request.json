@@ -1,0 +1,43 @@
+{
+  "symbol": "SYN",
+  "sector": "synthetic",
+  "currency": "USD",
+  "timezone": "America/New_York",
+  "price_basis": "raw",
+  "known_at": "2099-01-01T00:00:00Z",
+  "expected_sessions": [
+    "2026-01-02",
+    "2026-01-05"
+  ],
+  "bars": [
+    {
+      "timestamp": "2026-01-02T21:00:00Z",
+      "available_at": "2026-01-02T21:01:00Z",
+      "open": "100",
+      "high": "102",
+      "low": "98",
+      "close": "100",
+      "volume": 100,
+      "citation": "synthetic daily bar 2026-01-02"
+    },
+    {
+      "timestamp": "2026-01-05T21:00:00Z",
+      "available_at": "2026-01-05T21:01:00Z",
+      "open": "50",
+      "high": "52",
+      "low": "48",
+      "close": "50",
+      "volume": 100,
+      "citation": "synthetic daily bar 2026-01-05"
+    }
+  ],
+  "actions": [
+    {
+      "date": "2026-01-05",
+      "split_factor": "2",
+      "dividend": "1",
+      "available_at": "2026-01-04T00:00:00Z",
+      "citation": "synthetic action"
+    }
+  ]
+}

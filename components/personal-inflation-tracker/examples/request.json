@@ -1,0 +1,25 @@
+{
+  "base_receipt": {
+    "id": "base",
+    "date": "2025-01-01",
+    "currency": "USD",
+    "csv": "sku,quantity,pack_size,unit,unit_price\nmilk,2,1,liter,2\nbread,1,1,loaf,1\n"
+  },
+  "current_receipt": {
+    "id": "current",
+    "date": "2026-01-01",
+    "currency": "USD",
+    "csv": "sku,quantity,pack_size,unit,unit_price\nmilk,1,0.5,liter,1.2\nbread,5,1,loaf,1.2\n"
+  },
+  "item_map": {
+    "milk": "milk",
+    "bread": "bread"
+  },
+  "cpi": {
+    "base": "100",
+    "current": "110",
+    "from_date": "2025-01-01",
+    "to_date": "2026-01-01",
+    "citation": "synthetic CPI"
+  }
+}

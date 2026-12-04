@@ -1,0 +1,33 @@
+{
+  "companies": [
+    "A",
+    "B",
+    "C"
+  ],
+  "links": [
+    {
+      "id": "ab",
+      "supplier": "A",
+      "customer": "B",
+      "input_share": ".5",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_to": null,
+      "available_at": "2026-01-01T00:00:00Z",
+      "citation": "synthetic supply"
+    },
+    {
+      "id": "bc",
+      "supplier": "B",
+      "customer": "C",
+      "input_share": ".4",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "valid_to": null,
+      "available_at": "2026-01-01T00:00:00Z",
+      "citation": "synthetic supply"
+    }
+  ],
+  "source": "A",
+  "known_at": "2026-06-01T00:00:00Z",
+  "effective_at": "2026-06-01T00:00:00Z",
+  "max_depth": 3
+}

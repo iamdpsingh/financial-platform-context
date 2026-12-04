@@ -1,0 +1,2195 @@
+{
+  "python": "3.12.12",
+  "training_steps": 40000,
+  "training_seed_range": [
+    10,
+    409
+  ],
+  "validation_seeds": [
+    100000,
+    100001,
+    100002,
+    100003,
+    100004,
+    100005,
+    100006,
+    100007,
+    100008,
+    100009
+  ],
+  "artifact_sha256": "9b6834c71bdd9daf2d57cc02b2023ca852a308ef781983b65322647d1d401d2f",
+  "normal": {
+    "episodes": {
+      "learned": [
+        {
+          "pnl_ticks": 94,
+          "objective": 85.96,
+          "fills": 73,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 87,
+          "objective": 81.92999999999999,
+          "fills": 74,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 89,
+          "objective": 83.93,
+          "fills": 74,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 55,
+          "objective": 44.32000000000001,
+          "fills": 67,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 13,
+          "objective": 4.959999999999994,
+          "fills": 69,
+          "cost_ticks": 3,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 31,
+          "objective": 23.07999999999999,
+          "fills": 60,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 28,
+          "objective": 15.490000000000023,
+          "fills": 72,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 54,
+          "objective": 48.989999999999995,
+          "fills": 58,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 30,
+          "objective": 20.940000000000012,
+          "fills": 61,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 88,
+          "objective": 80.82999999999998,
+          "fills": 69,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 74,
+          "objective": 66.02,
+          "fills": 74,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 118,
+          "objective": 109.80999999999999,
+          "fills": 77,
+          "cost_ticks": 3,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 75,
+          "objective": 68.66999999999999,
+          "fills": 74,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 62,
+          "objective": 57.35,
+          "fills": 78,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 29,
+          "objective": 11.690000000000015,
+          "fills": 66,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 92,
+          "objective": 83.9,
+          "fills": 70,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 35,
+          "objective": 26.05999999999999,
+          "fills": 68,
+          "cost_ticks": 4,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 80,
+          "objective": 71.89999999999999,
+          "fills": 71,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 71,
+          "objective": 62.69,
+          "fills": 65,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 92,
+          "objective": 77.42000000000002,
+          "fills": 67,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        }
+      ],
+      "inventory_skew": [
+        {
+          "pnl_ticks": 96,
+          "objective": 92.07000000000001,
+          "fills": 64,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 90,
+          "objective": 85.53,
+          "fills": 75,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 70,
+          "objective": 68.2,
+          "fills": 61,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 80,
+          "objective": 74.36,
+          "fills": 60,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 76,
+          "objective": 73.39,
+          "fills": 54,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 67,
+          "objective": 62.05,
+          "fills": 62,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 94,
+          "objective": 86.35,
+          "fills": 74,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 72,
+          "objective": 70.14,
+          "fills": 62,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 70,
+          "objective": 65.8,
+          "fills": 62,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 100,
+          "objective": 97.45,
+          "fills": 64,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 99,
+          "objective": 97.02,
+          "fills": 72,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 104,
+          "objective": 100.58000000000001,
+          "fills": 70,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 94,
+          "objective": 88.57,
+          "fills": 63,
+          "cost_ticks": 3,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 96,
+          "objective": 93.81,
+          "fills": 77,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 73,
+          "objective": 67.84,
+          "fills": 62,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 129,
+          "objective": 127.28999999999999,
+          "fills": 72,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 75,
+          "objective": 72.6,
+          "fills": 56,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 121,
+          "objective": 116.41,
+          "fills": 70,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 90,
+          "objective": 86.85,
+          "fills": 66,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 92,
+          "objective": 90.35,
+          "fills": 61,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        }
+      ],
+      "symmetric": [
+        {
+          "pnl_ticks": 81,
+          "objective": 69.21,
+          "fills": 56,
+          "cost_ticks": 4,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 96,
+          "objective": 81.96000000000004,
+          "fills": 69,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 63,
+          "objective": 47.730000000000004,
+          "fills": 59,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 80,
+          "objective": 63.83,
+          "fills": 47,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 42,
+          "objective": 27.659999999999993,
+          "fills": 50,
+          "cost_ticks": 4,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 77,
+          "objective": 56.960000000000015,
+          "fills": 58,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 124,
+          "objective": 109.72000000000001,
+          "fills": 68,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 91,
+          "objective": 84.82000000000001,
+          "fills": 56,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 99,
+          "objective": 84.15000000000003,
+          "fills": 63,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 140,
+          "objective": 132.14,
+          "fills": 59,
+          "cost_ticks": 3,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 96,
+          "objective": 83.46000000000001,
+          "fills": 60,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 110,
+          "objective": 89.08999999999999,
+          "fills": 71,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 125,
+          "objective": 103.79,
+          "fills": 54,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 103,
+          "objective": 81.03999999999998,
+          "fills": 64,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 53,
+          "objective": 17.92999999999998,
+          "fills": 49,
+          "cost_ticks": 3,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 133,
+          "objective": 129.13,
+          "fills": 68,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 72,
+          "objective": 61.290000000000006,
+          "fills": 54,
+          "cost_ticks": 2,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 145,
+          "objective": 132.28,
+          "fills": 61,
+          "cost_ticks": 1,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 114,
+          "objective": 91.74,
+          "fills": 58,
+          "cost_ticks": 4,
+          "inventory": 0,
+          "risk_stopped": false
+        },
+        {
+          "pnl_ticks": 137,
+          "objective": 122.93,
+          "fills": 50,
+          "cost_ticks": 0,
+          "inventory": 0,
+          "risk_stopped": false
+        }
+      ]
+    },
+    "mean_objective": {
+      "learned": 56.297,
+      "inventory_skew": 85.833,
+      "symmetric": 83.543
+    },
+    "paired_difference_mean": -29.536,
+    "paired_difference_stderr": 5.235532416498871,
+    "approximate_normal_95_interval": [
+      -39.79764353633779,
+      -19.274356463662215
+    ],
+    "limitations": "Synthetic paired seed scenarios; interval is descriptive normal approximation, not empirical trading skill or guaranteed superiority.",
+    "artifact_sha256": "9b6834c71bdd9daf2d57cc02b2023ca852a308ef781983b65322647d1d401d2f",
+    "evaluation_seeds": [
+      500000,
+      500001,
+      500002,
+      500003,
+      500004,
+      500005,
+      500006,
+      500007,
+      500008,
+      500009,
+      500010,
+      500011,
+      500012,
+      500013,
+      500014,
+      500015,
+      500016,
+      500017,
+      500018,
+      500019
+    ],
+    "scenario": null,
+    "config": {
+      "horizon": 100,
+      "inventory_limit": 4,
+      "initial_mid": 1000,
+      "initial_cash": 100000,
+      "fee_ticks": 0,
+      "liquidation_cost_ticks": 1,
+      "max_notional": 10000,
+      "stop_loss_ticks": 100,
+      "inventory_penalty": 0.03,
+      "liquidity": 0.7,
+      "toxicity": 0.4,
+      "drift": 0
+    },
+    "training_disabled": true
+  },
+  "stresses": [
+    {
+      "episodes": {
+        "learned": [
+          {
+            "pnl_ticks": -251,
+            "objective": -269.39,
+            "fills": 57,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -199,
+            "objective": -220.48,
+            "fills": 47,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -309,
+            "objective": -345.99,
+            "fills": 36,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -13,
+            "objective": -21.130000000000003,
+            "fills": 82,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -83,
+            "objective": -93.71,
+            "fills": 86,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -50,
+            "objective": -62.02999999999999,
+            "fills": 87,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -70,
+            "objective": -84.21999999999998,
+            "fills": 78,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -49,
+            "objective": -63.06999999999998,
+            "fills": 74,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 18,
+            "objective": 13.319999999999999,
+            "fills": 90,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -36,
+            "objective": -47.639999999999986,
+            "fills": 91,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 55,
+            "objective": 46.660000000000004,
+            "fills": 82,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -113,
+            "objective": -132.04999999999998,
+            "fills": 70,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -50,
+            "objective": -61.879999999999995,
+            "fills": 80,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -48,
+            "objective": -60.98999999999998,
+            "fills": 82,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -142,
+            "objective": -156.36999999999998,
+            "fills": 60,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -248,
+            "objective": -280.43,
+            "fills": 44,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -184,
+            "objective": -208.35999999999999,
+            "fills": 51,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -89,
+            "objective": -103.99999999999997,
+            "fills": 74,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -165,
+            "objective": -180.74999999999997,
+            "fills": 52,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -205,
+            "objective": -225.36999999999998,
+            "fills": 51,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          }
+        ],
+        "inventory_skew": [
+          {
+            "pnl_ticks": -22,
+            "objective": -29.650000000000002,
+            "fills": 93,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 21,
+            "objective": 17.220000000000002,
+            "fills": 74,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -69,
+            "objective": -80.12999999999998,
+            "fills": 81,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 74,
+            "objective": 70.07000000000001,
+            "fills": 89,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -57,
+            "objective": -69.11999999999999,
+            "fills": 86,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 19,
+            "objective": 12.370000000000005,
+            "fills": 88,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 21,
+            "objective": 13.229999999999993,
+            "fills": 85,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 66,
+            "objective": 61.8,
+            "fills": 81,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 63,
+            "objective": 60.150000000000006,
+            "fills": 91,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 13,
+            "objective": 2.7100000000000097,
+            "fills": 85,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 71,
+            "objective": 66.80000000000001,
+            "fills": 85,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 10,
+            "objective": 1.329999999999993,
+            "fills": 77,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -248,
+            "objective": -275.72,
+            "fills": 46,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": 28,
+            "objective": 21.999999999999996,
+            "fills": 79,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -32,
+            "objective": -43.06999999999999,
+            "fills": 78,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 52,
+            "objective": 44.29,
+            "fills": 92,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -20,
+            "objective": -33.349999999999994,
+            "fills": 81,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 10,
+            "objective": 1.75,
+            "fills": 66,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -3,
+            "objective": -10.770000000000005,
+            "fills": 74,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 10,
+            "objective": 4.3900000000000015,
+            "fills": 86,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          }
+        ],
+        "symmetric": [
+          {
+            "pnl_ticks": -468,
+            "objective": -512.04,
+            "fills": 24,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -279,
+            "objective": -311.94,
+            "fills": 40,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -375,
+            "objective": -416.4,
+            "fills": 18,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -75,
+            "objective": -98.79,
+            "fills": 72,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -235,
+            "objective": -259.81,
+            "fills": 53,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -282,
+            "objective": -319.44,
+            "fills": 34,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -233,
+            "objective": -267.53,
+            "fills": 52,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -127,
+            "objective": -157.42000000000002,
+            "fills": 50,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -63,
+            "objective": -84.75,
+            "fills": 74,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -273,
+            "objective": -303.45,
+            "fills": 25,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -235,
+            "objective": -271.29999999999995,
+            "fills": 42,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -245,
+            "objective": -275.12,
+            "fills": 23,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -386,
+            "objective": -427.99999999999994,
+            "fills": 20,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -295,
+            "objective": -333.64,
+            "fills": 24,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -296,
+            "objective": -335.33,
+            "fills": 28,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -268,
+            "objective": -305.65,
+            "fills": 36,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -146,
+            "objective": -172.70000000000002,
+            "fills": 56,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -300,
+            "objective": -339.17999999999995,
+            "fills": 22,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -290,
+            "objective": -316.25,
+            "fills": 23,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -400,
+            "objective": -445.44999999999993,
+            "fills": 12,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          }
+        ]
+      },
+      "mean_objective": {
+        "learned": -127.89399999999999,
+        "inventory_skew": -8.184999999999999,
+        "symmetric": -297.7095
+      },
+      "paired_difference_mean": -119.70899999999999,
+      "paired_difference_stderr": 25.900263216504392,
+      "approximate_normal_95_interval": [
+        -170.4735159043486,
+        -68.94448409565138
+      ],
+      "limitations": "Synthetic paired seed scenarios; interval is descriptive normal approximation, not empirical trading skill or guaranteed superiority.",
+      "artifact_sha256": "9b6834c71bdd9daf2d57cc02b2023ca852a308ef781983b65322647d1d401d2f",
+      "evaluation_seeds": [
+        800000,
+        800001,
+        800002,
+        800003,
+        800004,
+        800005,
+        800006,
+        800007,
+        800008,
+        800009,
+        800010,
+        800011,
+        800012,
+        800013,
+        800014,
+        800015,
+        800016,
+        800017,
+        800018,
+        800019
+      ],
+      "scenario": {
+        "drift": -1,
+        "toxicity": 1
+      },
+      "config": {
+        "horizon": 100,
+        "inventory_limit": 4,
+        "initial_mid": 1000,
+        "initial_cash": 100000,
+        "fee_ticks": 0,
+        "liquidation_cost_ticks": 1,
+        "max_notional": 10000,
+        "stop_loss_ticks": 100,
+        "inventory_penalty": 0.03,
+        "liquidity": 0.7,
+        "toxicity": 1,
+        "drift": -1
+      },
+      "training_disabled": true
+    },
+    {
+      "episodes": {
+        "learned": [
+          {
+            "pnl_ticks": -16,
+            "objective": -30.42999999999998,
+            "fills": 74,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -231,
+            "objective": -260.73,
+            "fills": 58,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -75,
+            "objective": -91.38,
+            "fills": 87,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -216,
+            "objective": -246.51,
+            "fills": 52,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -262,
+            "objective": -294.13,
+            "fills": 60,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -146,
+            "objective": -170.78,
+            "fills": 82,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -431,
+            "objective": -473.0899999999999,
+            "fills": 34,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -215,
+            "objective": -239.95999999999998,
+            "fills": 43,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -247,
+            "objective": -274.51,
+            "fills": 35,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -60,
+            "objective": -77.00999999999998,
+            "fills": 80,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -191,
+            "objective": -214.24999999999997,
+            "fills": 53,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -360,
+            "objective": -399.23999999999995,
+            "fills": 28,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -234,
+            "objective": -267.3,
+            "fills": 52,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -164,
+            "objective": -185.0,
+            "fills": 71,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -83,
+            "objective": -99.10999999999999,
+            "fills": 83,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -175,
+            "objective": -201.60999999999999,
+            "fills": 70,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -186,
+            "objective": -217.26,
+            "fills": 52,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -78,
+            "objective": -95.57999999999998,
+            "fills": 92,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -362,
+            "objective": -401.98999999999995,
+            "fills": 28,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -161,
+            "objective": -183.88999999999996,
+            "fills": 65,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          }
+        ],
+        "inventory_skew": [
+          {
+            "pnl_ticks": 49,
+            "objective": 43.11999999999999,
+            "fills": 82,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 61,
+            "objective": 56.23,
+            "fills": 79,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 42,
+            "objective": 37.29,
+            "fills": 85,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -39,
+            "objective": -50.639999999999986,
+            "fills": 82,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -100,
+            "objective": -114.21999999999998,
+            "fills": 88,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -40,
+            "objective": -52.0,
+            "fills": 90,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -130,
+            "objective": -144.07,
+            "fills": 78,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": 2,
+            "objective": -4.210000000000009,
+            "fills": 72,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 30,
+            "objective": 20.43000000000002,
+            "fills": 84,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -36,
+            "objective": -48.65999999999998,
+            "fills": 86,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 17,
+            "objective": 10.190000000000001,
+            "fills": 90,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -21,
+            "objective": -26.760000000000005,
+            "fills": 78,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 40,
+            "objective": 34.09,
+            "fills": 86,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 44,
+            "objective": 40.67,
+            "fills": 80,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 41,
+            "objective": 36.77,
+            "fills": 79,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 18,
+            "objective": 13.560000000000002,
+            "fills": 74,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 34,
+            "objective": 28.689999999999994,
+            "fills": 80,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 46,
+            "objective": 40.21000000000001,
+            "fills": 91,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -219,
+            "objective": -247.17000000000002,
+            "fills": 52,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": 53,
+            "objective": 49.43,
+            "fills": 84,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          }
+        ],
+        "symmetric": [
+          {
+            "pnl_ticks": -28,
+            "objective": -45.400000000000006,
+            "fills": 79,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -306,
+            "objective": -341.34000000000003,
+            "fills": 34,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -360,
+            "objective": -400.38,
+            "fills": 30,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -302,
+            "objective": -342.22999999999996,
+            "fills": 28,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -392,
+            "objective": -433.03999999999996,
+            "fills": 26,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -101,
+            "objective": -124.37,
+            "fills": 70,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -433,
+            "objective": -475.71999999999997,
+            "fills": 26,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -256,
+            "objective": -283.78,
+            "fills": 31,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -309,
+            "objective": -351.8999999999999,
+            "fills": 30,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -289,
+            "objective": -330.01,
+            "fills": 30,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -310,
+            "objective": -351.18999999999994,
+            "fills": 40,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -403,
+            "objective": -446.55999999999995,
+            "fills": 16,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -290,
+            "objective": -327.65,
+            "fills": 30,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -240,
+            "objective": -272.52,
+            "fills": 48,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -133,
+            "objective": -160.15,
+            "fills": 66,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -303,
+            "objective": -345.56999999999994,
+            "fills": 26,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -252,
+            "objective": -291.57,
+            "fills": 38,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -195,
+            "objective": -227.01000000000002,
+            "fills": 64,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -388,
+            "objective": -431.97999999999996,
+            "fills": 20,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          },
+          {
+            "pnl_ticks": -273,
+            "objective": -314.36999999999995,
+            "fills": 30,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": true
+          }
+        ]
+      },
+      "mean_objective": {
+        "learned": -221.188,
+        "inventory_skew": -13.852499999999997,
+        "symmetric": -314.837
+      },
+      "paired_difference_mean": -207.3355,
+      "paired_difference_stderr": 20.007416644242596,
+      "approximate_normal_95_interval": [
+        -246.55003662271548,
+        -168.1209633772845
+      ],
+      "limitations": "Synthetic paired seed scenarios; interval is descriptive normal approximation, not empirical trading skill or guaranteed superiority.",
+      "artifact_sha256": "9b6834c71bdd9daf2d57cc02b2023ca852a308ef781983b65322647d1d401d2f",
+      "evaluation_seeds": [
+        800100,
+        800101,
+        800102,
+        800103,
+        800104,
+        800105,
+        800106,
+        800107,
+        800108,
+        800109,
+        800110,
+        800111,
+        800112,
+        800113,
+        800114,
+        800115,
+        800116,
+        800117,
+        800118,
+        800119
+      ],
+      "scenario": {
+        "drift": 1,
+        "toxicity": 1
+      },
+      "config": {
+        "horizon": 100,
+        "inventory_limit": 4,
+        "initial_mid": 1000,
+        "initial_cash": 100000,
+        "fee_ticks": 0,
+        "liquidation_cost_ticks": 1,
+        "max_notional": 10000,
+        "stop_loss_ticks": 100,
+        "inventory_penalty": 0.03,
+        "liquidity": 0.7,
+        "toxicity": 1,
+        "drift": 1
+      },
+      "training_disabled": true
+    },
+    {
+      "episodes": {
+        "learned": [
+          {
+            "pnl_ticks": 13,
+            "objective": 3.280000000000028,
+            "fills": 13,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -16,
+            "objective": -27.12999999999999,
+            "fills": 8,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -12,
+            "objective": -39.0,
+            "fills": 8,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 42,
+            "objective": 29.249999999999993,
+            "fills": 8,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 20,
+            "objective": 18.98,
+            "fills": 12,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 2,
+            "objective": 0.3799999999999988,
+            "fills": 6,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 32,
+            "objective": 9.740000000000006,
+            "fills": 7,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 71,
+            "objective": 51.650000000000034,
+            "fills": 9,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 2,
+            "objective": -4.270000000000005,
+            "fills": 11,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -18,
+            "objective": -43.83000000000001,
+            "fills": 7,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 28,
+            "objective": 23.68,
+            "fills": 7,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 15,
+            "objective": 13.35,
+            "fills": 12,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -9,
+            "objective": -15.180000000000007,
+            "fills": 7,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 15,
+            "objective": 1.140000000000006,
+            "fills": 14,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -8,
+            "objective": -39.32000000000003,
+            "fills": 11,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 14,
+            "objective": 0.8000000000000327,
+            "fills": 7,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 31,
+            "objective": 22.92999999999999,
+            "fills": 14,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 4,
+            "objective": 2.1099999999999985,
+            "fills": 7,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 39,
+            "objective": 22.799999999999994,
+            "fills": 16,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 18,
+            "objective": 16.11,
+            "fills": 9,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          }
+        ],
+        "inventory_skew": [
+          {
+            "pnl_ticks": 13,
+            "objective": 11.83,
+            "fills": 12,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -16,
+            "objective": -26.679999999999986,
+            "fills": 8,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 3,
+            "objective": -9.929999999999975,
+            "fills": 8,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 8,
+            "objective": 5.869999999999998,
+            "fills": 6,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 13,
+            "objective": 11.29,
+            "fills": 12,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 1,
+            "objective": 0.3099999999999996,
+            "fills": 5,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 13,
+            "objective": 11.889999999999999,
+            "fills": 8,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 79,
+            "objective": 59.800000000000026,
+            "fills": 13,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 5,
+            "objective": -1.3000000000000043,
+            "fills": 11,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -10,
+            "objective": -30.550000000000004,
+            "fills": 8,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 36,
+            "objective": 27.840000000000003,
+            "fills": 8,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 15,
+            "objective": 13.35,
+            "fills": 12,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 5,
+            "objective": 0.40999999999999925,
+            "fills": 6,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 35,
+            "objective": 32.9,
+            "fills": 16,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 17,
+            "objective": 15.829999999999998,
+            "fills": 13,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 30,
+            "objective": 28.32,
+            "fills": 10,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 51,
+            "objective": 41.400000000000006,
+            "fills": 14,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 1,
+            "objective": -1.1600000000000006,
+            "fills": 7,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 24,
+            "objective": 21.18,
+            "fills": 14,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 29,
+            "objective": 25.07,
+            "fills": 11,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          }
+        ],
+        "symmetric": [
+          {
+            "pnl_ticks": -2,
+            "objective": -20.449999999999996,
+            "fills": 7,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -1,
+            "objective": -10.929999999999993,
+            "fills": 7,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -3,
+            "objective": -21.809999999999988,
+            "fills": 9,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 10,
+            "objective": 3.909999999999995,
+            "fills": 9,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 19,
+            "objective": 16.51,
+            "fills": 11,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 3,
+            "objective": 2.3099999999999996,
+            "fills": 5,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 35,
+            "objective": 26.33000000000001,
+            "fills": 8,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 88,
+            "objective": 61.780000000000015,
+            "fills": 12,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -5,
+            "objective": -19.07,
+            "fills": 9,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -13,
+            "objective": -36.64000000000001,
+            "fills": 8,
+            "cost_ticks": 4,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 23,
+            "objective": 18.379999999999995,
+            "fills": 6,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -3,
+            "objective": -5.399999999999999,
+            "fills": 8,
+            "cost_ticks": 0,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": -3,
+            "objective": -8.100000000000005,
+            "fills": 5,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 25,
+            "objective": 12.760000000000009,
+            "fills": 15,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 17,
+            "objective": 8.930000000000005,
+            "fills": 13,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 28,
+            "objective": 23.139999999999993,
+            "fills": 9,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 56,
+            "objective": 40.73000000000002,
+            "fills": 11,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 0,
+            "objective": -3.929999999999994,
+            "fills": 5,
+            "cost_ticks": 1,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 28,
+            "objective": 20.41000000000001,
+            "fills": 15,
+            "cost_ticks": 3,
+            "inventory": 0,
+            "risk_stopped": false
+          },
+          {
+            "pnl_ticks": 23,
+            "objective": 16.490000000000002,
+            "fills": 10,
+            "cost_ticks": 2,
+            "inventory": 0,
+            "risk_stopped": false
+          }
+        ]
+      },
+      "mean_objective": {
+        "learned": 2.3735000000000017,
+        "inventory_skew": 11.883500000000003,
+        "symmetric": 6.267500000000004
+      },
+      "paired_difference_mean": -9.510000000000002,
+      "paired_difference_stderr": 3.7955034337739013,
+      "approximate_normal_95_interval": [
+        -16.94918673019685,
+        -2.070813269803155
+      ],
+      "limitations": "Synthetic paired seed scenarios; interval is descriptive normal approximation, not empirical trading skill or guaranteed superiority.",
+      "artifact_sha256": "9b6834c71bdd9daf2d57cc02b2023ca852a308ef781983b65322647d1d401d2f",
+      "evaluation_seeds": [
+        800200,
+        800201,
+        800202,
+        800203,
+        800204,
+        800205,
+        800206,
+        800207,
+        800208,
+        800209,
+        800210,
+        800211,
+        800212,
+        800213,
+        800214,
+        800215,
+        800216,
+        800217,
+        800218,
+        800219
+      ],
+      "scenario": {
+        "liquidity": 0.1
+      },
+      "config": {
+        "horizon": 100,
+        "inventory_limit": 4,
+        "initial_mid": 1000,
+        "initial_cash": 100000,
+        "fee_ticks": 0,
+        "liquidation_cost_ticks": 1,
+        "max_notional": 10000,
+        "stop_loss_ticks": 100,
+        "inventory_penalty": 0.03,
+        "liquidity": 0.1,
+        "toxicity": 0.4,
+        "drift": 0
+      },
+      "training_disabled": true
+    }
+  ]
+}

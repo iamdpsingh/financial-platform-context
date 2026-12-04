@@ -1,0 +1,23 @@
+{
+  "action": "register",
+  "id": "register-1",
+  "name": "demo",
+  "version": 1,
+  "artifact": {
+    "schema": "safe-strategy-v1",
+    "spec": {
+      "schema": "strategy-v1",
+      "name": "synthetic-trend",
+      "symbol": "SYN",
+      "mode": "trend",
+      "window": 2,
+      "threshold": "0.01",
+      "max_units": 2,
+      "max_order_units": 2,
+      "cost_bps": "10",
+      "timing": "close_to_next_event",
+      "route": "simulation"
+    },
+    "spec_sha256": "bec9488f6e8470607fa34ddc46e2544c0e67e454fbd590af228fc89f8229c833"
+  }
+}
