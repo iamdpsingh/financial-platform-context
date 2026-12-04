@@ -32,7 +32,7 @@ Component implementation and tests belong in their respective repositories. Shar
 
 ## Current implementation status
 
-**63/78 local v0.1 releases completed:** the prior sixty plus Economic Scenario Simulator (62), Stress Testing Engine (63) and Systemic Risk Intelligence (55). The other 15 are not started. [Registry](COMPONENT_REGISTRY.md) records public URLs, tested sources and evidence. [Latest batch](docs/verification/stress-three-components/REPORT.md) records 64 new tests and actual sixty-three-component local/pinned-CI scenarios. Recorded suites total 891 tests; full master functionality, empirical validity and production deployment remain separate. Next: 67 — Model and Strategy Experimentation Lab.
+**78/78 local v0.1 releases completed:** all original component IDs now have separate public MIT repositories, documented contracts and tested source/evidence commits in the [registry](COMPONENT_REGISTRY.md). [Final batch](docs/verification/final-fifteen-components/REPORT.md) adds 123 tests, actual all-component research/paper/scenario/command-centre verification and desktop/mobile browser checks. Recorded suites total 1,014 tests; only the latest fifteen full suites were rerun in this batch. Full master-feature coverage, externally validated model skill/calibration, broader service integration and production deployment remain separate milestones. The shared context repository remains private.
 
 ## Owner and license
 

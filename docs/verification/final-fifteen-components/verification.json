@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-04",
+  "new_tests": 123,
+  "recorded_suite_total": 1014,
+  "context_visibility": "PRIVATE",
+  "components": [
+    {
+      "id": 67,
+      "id_label": "67",
+      "name": "Model and Strategy Experimentation Lab",
+      "domain": "Financial Research and Simulation Laboratory",
+      "slug": "model-and-strategy-experimentation-lab",
+      "tests": 10,
+      "coverage": "98.93",
+      "repository": "https://github.com/iamdpsingh/model-and-strategy-experimentation-lab",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "be35b4f96238ded4c1a4e1c1eeea49a4ae6adeb0",
+      "tested_source": "1e64f92703ecfe1b0370883b6af471c6342c5776",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269677573,
+        "headSha": "be35b4f96238ded4c1a4e1c1eeea49a4ae6adeb0",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/model-and-strategy-experimentation-lab/actions/runs/47269677573"
+      },
+      "dependencies": "Standalone safe interpreter and private content-addressed experiment journal; actual 36 artifact/dataset pin/reproduction verified",
+      "benchmark": {
+        "component_id": 67,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 40.046,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "id_label": "39",
+      "name": "Strategy Registry",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "strategy-registry",
+      "tests": 10,
+      "coverage": "99.38",
+      "repository": "https://github.com/iamdpsingh/strategy-registry",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "f994381a0c9529df1ebf08a89d2e90cfdf841a72",
+      "tested_source": "8c1b4a08fc933ffad7fc25aeb6a7cc2daf401ab1",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269692598,
+        "headSha": "f994381a0c9529df1ebf08a89d2e90cfdf841a72",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/strategy-registry/actions/runs/47269692598"
+      },
+      "dependencies": "Standalone host-authorized immutable strategy versions; actual 36 artifact, 37 verification, 38 validation and 48 paper evidence adapters verified",
+      "benchmark": {
+        "component_id": 39,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 47.1,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 33,
+      "id_label": "33",
+      "name": "Strategy Scout",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "strategy-scout",
+      "tests": 6,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/strategy-scout",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "6505f9aa1621799b30de6b0362bd603db78bc65b",
+      "tested_source": "cb05940cb23c9e45ca88e671ee45faa5518fa79c",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269711108,
+        "headSha": "6505f9aa1621799b30de6b0362bd603db78bc65b",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/strategy-scout/actions/runs/47269711108"
+      },
+      "dependencies": "Standalone supplied known-time price/evidence template discovery; actual 33\u219234 handoff verified",
+      "benchmark": {
+        "component_id": 33,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 4.362,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 34,
+      "id_label": "34",
+      "name": "Strategy Designer",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "strategy-designer",
+      "tests": 5,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/strategy-designer",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "65f73a57fa71c970281a08867dfa9ba42c27036f",
+      "tested_source": "f0ab3a6e55c957559ba0f46e45f84629c7a1f762",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269726572,
+        "headSha": "65f73a57fa71c970281a08867dfa9ba42c27036f",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/strategy-designer/actions/runs/47269726572"
+      },
+      "dependencies": "Standalone strict strategy-v1 formalization; actual 33 hypotheses and 35/36 spec handoffs verified",
+      "benchmark": {
+        "component_id": 34,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 1.099,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 35,
+      "id_label": "35",
+      "name": "Strategy Analyst",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "strategy-analyst",
+      "tests": 6,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/strategy-analyst",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "fdffe517dd4dd57a0cb671ffe8a495056c45f621",
+      "tested_source": "52937f67f14a728ee0441b7356511a289d1c5d77",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269744242,
+        "headSha": "fdffe517dd4dd57a0cb671ffe8a495056c45f621",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/strategy-analyst/actions/runs/47269744242"
+      },
+      "dependencies": "Standalone structured sample/time/cost hygiene review; actual 34 spec and deliberate flawed hypothesis verified",
+      "benchmark": {
+        "component_id": 35,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 1.818,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 36,
+      "id_label": "36",
+      "name": "Strategy Builder",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "strategy-builder",
+      "tests": 5,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/strategy-builder",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "2e21ec4acd854ed9123bcc74e800a7f9329202dc",
+      "tested_source": "747ba46d3e28b0a14587622f0f549b6cca85626d",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269762267,
+        "headSha": "2e21ec4acd854ed9123bcc74e800a7f9329202dc",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/strategy-builder/actions/runs/47269762267"
+      },
+      "dependencies": "Standalone safe data-only strategy artifact/interpreter; actual 67 experiments, 37 independent oracle and 46 paper intent adapters verified",
+      "benchmark": {
+        "component_id": 36,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 1.134,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 37,
+      "id_label": "37",
+      "name": "Strategy Verifier",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "strategy-verifier",
+      "tests": 6,
+      "coverage": "100.00",
+      "repository": "https://github.com/iamdpsingh/strategy-verifier",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "9e22bac9c90ffc3df3580c70eef1e26bf3aedc1e",
+      "tested_source": "b6c7dcb429d4778b30f7f9daffa04a188dbb1d94",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269780081,
+        "headSha": "9e22bac9c90ffc3df3580c70eef1e26bf3aedc1e",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/strategy-verifier/actions/runs/47269780081"
+      },
+      "dependencies": "Standalone independent safe-rule/fill/cash audit; actual 36 intents, 48 executions and 51 cash reconciliation verified",
+      "benchmark": {
+        "component_id": 37,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 1.47,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 38,
+      "id_label": "38",
+      "name": "Quantitative Validator",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "quantitative-validator",
+      "tests": 13,
+      "coverage": "98.79",
+      "repository": "https://github.com/iamdpsingh/quantitative-validator",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "9adb5e70f034fd21b12e71174b1e622f2d88a11d",
+      "tested_source": "49f287c40f17736fd8d4d74a02c3147d8f37e84b",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269795872,
+        "headSha": "9adb5e70f034fd21b12e71174b1e622f2d88a11d",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/quantitative-validator/actions/runs/47269795872"
+      },
+      "dependencies": "Standalone local holdout preregistration/immutable evaluation; actual SciPy paired IID t test, Bonferroni family and 39/65 gates verified",
+      "benchmark": {
+        "component_id": 38,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 39.534,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 45,
+      "id_label": "45",
+      "name": "Execution Management System",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "execution-management-system",
+      "tests": 8,
+      "coverage": "99.62",
+      "repository": "https://github.com/iamdpsingh/execution-management-system",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "5ee3ca25aa28d7d34a81aa2440242ad2be4d8e2d",
+      "tested_source": "f078f45e271fb5512f9a8d1b7f5f4b1a71aacdd2",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269811397,
+        "headSha": "5ee3ca25aa28d7d34a81aa2440242ad2be4d8e2d",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/execution-management-system/actions/runs/47269811397"
+      },
+      "dependencies": "Standalone scheduled simulation-intent journal; actual 59 bound risk adapter, 48 partial fills and acknowledgements verified",
+      "benchmark": {
+        "component_id": 45,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 51.142,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 48,
+      "id_label": "48",
+      "name": "Paper Trading Engine",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "paper-trading-engine",
+      "tests": 8,
+      "coverage": "99.30",
+      "repository": "https://github.com/iamdpsingh/paper-trading-engine",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "3b187f7a02ed179de6cdcea5620e3845b519b4d1",
+      "tested_source": "5898242f1ad4935d2ffcb49590b40cff388d56f2",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269827010,
+        "headSha": "3b187f7a02ed179de6cdcea5620e3845b519b4d1",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/paper-trading-engine/actions/runs/47269827010"
+      },
+      "dependencies": "Standalone simulated broker/ledger; actual 45/46 intents, 44 OMS, 51 ledger, 50 reconciliation and 59 atomic settlement adapters verified",
+      "benchmark": {
+        "component_id": 48,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 38.167,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "id_label": "46",
+      "name": "Algorithmic Trading Engine",
+      "domain": "Trading and Exchange Infrastructure",
+      "slug": "algorithmic-trading-engine",
+      "tests": 10,
+      "coverage": "99.05",
+      "repository": "https://github.com/iamdpsingh/algorithmic-trading-engine",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "898dff4847704fdab207d53be11b12ab195e3b52",
+      "tested_source": "65c99e89d950dd9b16b6be72407a1ac037346fb2",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269849269,
+        "headSha": "898dff4847704fdab207d53be11b12ab195e3b52",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/algorithmic-trading-engine/actions/runs/47269849269"
+      },
+      "dependencies": "Standalone validated safe-artifact scheduler/outbox; actual 38 validation, 59 reservation and isolated 48 paper fills/kill verified",
+      "benchmark": {
+        "component_id": 46,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 36.636,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 65,
+      "id_label": "65",
+      "name": "Strategy Incubation System",
+      "domain": "Financial Research and Simulation Laboratory",
+      "slug": "strategy-incubation-system",
+      "tests": 9,
+      "coverage": "99.66",
+      "repository": "https://github.com/iamdpsingh/strategy-incubation-system",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "ae6b332bf7d7204720a189c1cdf2e7efaf898698",
+      "tested_source": "76cbc4b84c5e58d63ae5c445206fef24dee3aae9",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269863838,
+        "headSha": "ae6b332bf7d7204720a189c1cdf2e7efaf898698",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/strategy-incubation-system/actions/runs/47269863838"
+      },
+      "dependencies": "Standalone evidence-gated research-to-paper journal; actual 37/38/48-bound evidence and live-stage denial verified",
+      "benchmark": {
+        "component_id": 65,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 40.068,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 40,
+      "id_label": "40",
+      "name": "Head of Desk",
+      "domain": "Autonomous Quantitative Research Desk",
+      "slug": "head-of-desk",
+      "tests": 8,
+      "coverage": "96.43",
+      "repository": "https://github.com/iamdpsingh/head-of-desk",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "6fa563c69d37e5416f8bbff89ab61741b8dabc17",
+      "tested_source": "7d6ea2c3593e172ae220b9e96c3dc9ae88f43da9",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269880586,
+        "headSha": "6fa563c69d37e5416f8bbff89ab61741b8dabc17",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/head-of-desk/actions/runs/47269880586"
+      },
+      "dependencies": "Standalone host-authorized fenced DAG handoffs/cost budgets; actual 33\u201338 research and independent review evidence verified",
+      "benchmark": {
+        "component_id": 40,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 38.296,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 60,
+      "id_label": "60",
+      "name": "Financial Digital Twin",
+      "domain": "Financial Research and Simulation Laboratory",
+      "slug": "financial-digital-twin",
+      "tests": 5,
+      "coverage": "98.83",
+      "repository": "https://github.com/iamdpsingh/financial-digital-twin",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "42dbba2283e5d67cf0bff8743d34708841866cc7",
+      "tested_source": "93e3db8f8e7ac7958b3fed94f5d10a9b1f63971a",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47269894319,
+        "headSha": "42dbba2283e5d67cf0bff8743d34708841866cc7",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/financial-digital-twin/actions/runs/47269894319"
+      },
+      "dependencies": "Standalone seeded interacting value/noise limit market; cash/fee/inventory conservation and supplied-reference moment comparison only",
+      "benchmark": {
+        "component_id": 60,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 7.43,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    },
+    {
+      "id": 78,
+      "id_label": "78",
+      "name": "Intelligence Command Centre",
+      "domain": "Shared Engineering Infrastructure",
+      "slug": "intelligence-command-centre",
+      "tests": 14,
+      "coverage": "94.64",
+      "repository": "https://github.com/iamdpsingh/intelligence-command-centre",
+      "visibility": "PUBLIC",
+      "license": "MIT",
+      "commit": "6746480e3296fa7eb4e900b52206516f4de8303d",
+      "tested_source": "4af020bf62ed87a2dc47781fcd0e0b4243dec688",
+      "ci": {
+        "conclusion": "success",
+        "databaseId": 47271439368,
+        "headSha": "6746480e3296fa7eb4e900b52206516f4de8303d",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/intelligence-command-centre/actions/runs/47271439368"
+      },
+      "dependencies": "Standalone authorized snapshot CLI/loopback browser; actual 75 IAM introspection, 76 signed audit export, 78-ID views and all-component workflow host",
+      "benchmark": {
+        "component_id": 78,
+        "operations": 100,
+        "workload": "100 bounded synthetic example calls; stateful mutating requests measure exact receipt replay, snapshot examples measure local reads",
+        "elapsed_ms": 44.736,
+        "budget_ms": 15000,
+        "passed": true,
+        "environment": {
+          "python": "3.14.7",
+          "system": "Darwin",
+          "architecture": "arm64"
+        }
+      }
+    }
+  ]
+}

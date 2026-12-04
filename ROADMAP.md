@@ -2,7 +2,7 @@
 
 Created 2026-12-03. Scope: develop all 78 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-Status: 63/78 components completed for documented local v0.1 scope; 15 not started. Original IDs/names remain unchanged. Actual sixty-three-component scenarios passed locally and in pinned CI. Full master functionality, empirical validity and production deployment remain separate milestones.
+Status: 78/78 components completed for documented local v0.1 scope; 0 not started. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
 
 ## How to use this list
 
@@ -501,68 +501,94 @@ Build reproducible strategy research and independent validation, then connect ex
 
 #### 64. Component 67 — Model and Strategy Experimentation Lab
 
-- [ ] **Build:** Implement experiment configuration, dataset snapshots, artifact tracking, and reproducible runs.
-- [ ] **Test:** Verify reruns from pinned inputs, isolated experiments, failed-run capture, and artifact integrity.
+- [x] **Build:** Implement experiment configuration, dataset snapshots, artifact tracking, and reproducible runs.
+- [x] **Test:** Verify reruns from pinned inputs, isolated experiments, failed-run capture, and artifact integrity.
+
+Evidence: 10 passing tests, 98.93% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 65. Component 39 — Strategy Registry
 
-- [ ] **Build:** Implement versioned strategy specifications, artifacts, evidence, and lifecycle states.
-- [ ] **Test:** Verify immutable versions, provenance, invalid promotion rejection, rollback, and access control.
+- [x] **Build:** Implement versioned strategy specifications, artifacts, evidence, and lifecycle states.
+- [x] **Test:** Verify immutable versions, provenance, invalid promotion rejection, rollback, and access control.
+
+Evidence: 10 passing tests, 99.38% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 66. Component 33 — Strategy Scout
 
-- [ ] **Build:** Implement hypothesis discovery from available evidence with documented assumptions.
-- [ ] **Test:** Verify deduplication, evidence traceability, novelty criteria, and no future-data access.
+- [x] **Build:** Implement hypothesis discovery from available evidence with documented assumptions.
+- [x] **Test:** Verify deduplication, evidence traceability, novelty criteria, and no future-data access.
+
+Evidence: 6 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 67. Component 34 — Strategy Designer
 
-- [ ] **Build:** Implement a formal strategy specification with signals, universe, timing, costs, and risk rules.
-- [ ] **Test:** Verify ambiguity detection, executable specification checks, unsupported features, and required fields.
+- [x] **Build:** Implement a formal strategy specification with signals, universe, timing, costs, and risk rules.
+- [x] **Test:** Verify ambiguity detection, executable specification checks, unsupported features, and required fields.
+
+Evidence: 5 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 68. Component 35 — Strategy Analyst
 
-- [ ] **Build:** Implement strategy-logic review, assumption checks, and evidence assessment.
-- [ ] **Test:** Use seeded flawed hypotheses to verify leakage, data-snooping, cost, and reasoning problem detection.
+- [x] **Build:** Implement strategy-logic review, assumption checks, and evidence assessment.
+- [x] **Test:** Use seeded flawed hypotheses to verify leakage, data-snooping, cost, and reasoning problem detection.
+
+Evidence: 6 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 69. Component 36 — Strategy Builder
 
-- [ ] **Build:** Implement strategy generation or construction from the formal specification.
-- [ ] **Test:** Verify signal timing, order quantities, reproducible builds, specification conformance, and safe execution isolation.
+- [x] **Build:** Implement strategy generation or construction from the formal specification.
+- [x] **Test:** Verify signal timing, order quantities, reproducible builds, specification conformance, and safe execution isolation.
+
+Evidence: 5 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 70. Component 37 — Strategy Verifier
 
-- [ ] **Build:** Implement independent audits of strategy code, order traces, and accounting.
-- [ ] **Test:** Verify detection of seeded implementation faults, unauthorized actions, trace gaps, and mismatched execution.
+- [x] **Build:** Implement independent audits of strategy code, order traces, and accounting.
+- [x] **Test:** Verify detection of seeded implementation faults, unauthorized actions, trace gaps, and mismatched execution.
+
+Evidence: 6 passing tests, 100.00% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 71. Component 38 — Quantitative Validator
 
-- [ ] **Build:** Implement independent out-of-sample evaluation, baseline comparisons, and statistical diagnostics.
-- [ ] **Test:** Verify untouched holdouts, multiple-testing controls, uncertainty, leakage detection, and reproducible results.
+- [x] **Build:** Implement independent out-of-sample evaluation, baseline comparisons, and statistical diagnostics.
+- [x] **Test:** Verify untouched holdouts, multiple-testing controls, uncertainty, leakage detection, and reproducible results.
+
+Evidence: 13 passing tests, 98.79% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 72. Component 45 — Execution Management System
 
-- [ ] **Build:** Implement execution scheduling, venue adapters, and execution-quality tracking in simulation.
-- [ ] **Test:** Verify adapter failures, partial fills, retries, stale quotes, risk rejection, and cost measurement.
+- [x] **Build:** Implement execution scheduling, venue adapters, and execution-quality tracking in simulation.
+- [x] **Test:** Verify adapter failures, partial fills, retries, stale quotes, risk rejection, and cost measurement.
+
+Evidence: 8 passing tests, 99.62% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 73. Component 48 — Paper Trading Engine
 
-- [ ] **Build:** Implement simulated broker fills, balances, positions, and delayed market responses.
-- [ ] **Test:** Verify latency, fees, partial fills, disconnects, reconciliation, and reproducible simulation assumptions.
+- [x] **Build:** Implement simulated broker fills, balances, positions, and delayed market responses.
+- [x] **Test:** Verify latency, fees, partial fills, disconnects, reconciliation, and reproducible simulation assumptions.
+
+Evidence: 8 passing tests, 99.30% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 74. Component 46 — Algorithmic Trading Engine
 
-- [ ] **Build:** Implement validated strategy scheduling, order generation, and runtime control.
-- [ ] **Test:** Verify replayed signals, pre-trade risk enforcement, restart state, kill switches, and simulation-only routing.
+- [x] **Build:** Implement validated strategy scheduling, order generation, and runtime control.
+- [x] **Test:** Verify replayed signals, pre-trade risk enforcement, restart state, kill switches, and simulation-only routing.
+
+Evidence: 10 passing tests, 99.05% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 75. Component 65 — Strategy Incubation System
 
-- [ ] **Build:** Implement research-to-paper evaluation stages and evidence-based promotion gates.
-- [ ] **Test:** Verify failed validation blocks promotion, stale evidence expires, rollback works, and no accidental live deployment.
+- [x] **Build:** Implement research-to-paper evaluation stages and evidence-based promotion gates.
+- [x] **Test:** Verify failed validation blocks promotion, stale evidence expires, rollback works, and no accidental live deployment.
+
+Evidence: 9 passing tests, 99.66% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 76. Component 40 — Head of Desk
 
-- [ ] **Build:** Implement research coordination, task allocation, budgets, and consolidated reporting.
-- [ ] **Test:** Verify handoffs, permissions, stalled agents, conflicting results, retries, and decisions linked to evidence.
+- [x] **Build:** Implement research coordination, task allocation, budgets, and consolidated reporting.
+- [x] **Test:** Verify handoffs, permissions, stalled agents, conflicting results, retries, and decisions linked to evidence.
+
+Evidence: 8 passing tests, 96.43% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 ### Phase 7: Integrated simulation and command centre (2 components)
 
@@ -570,13 +596,17 @@ Validate broader simulation and unified workflows against the independently test
 
 #### 77. Component 60 — Financial Digital Twin
 
-- [ ] **Build:** Implement interacting simulated participants, market mechanics, and configurable scenarios.
-- [ ] **Test:** Verify deterministic seeds, accounting invariants, calibrated stylized facts, sensitivity, and explicit realism limits.
+- [x] **Build:** Implement interacting simulated participants, market mechanics, and configurable scenarios.
+- [x] **Test:** Verify deterministic seeds, accounting invariants, calibrated stylized facts, sensitivity, and explicit realism limits.
+
+Evidence: 5 passing tests, 98.83% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 #### 78. Component 78 — Intelligence Command Centre
 
-- [ ] **Build:** Implement a unified interface consuming the selected component contracts and health states.
-- [ ] **Test:** Verify permission isolation, stale data indicators, degraded services, end-to-end workflows, and usability/accessibility.
+- [x] **Build:** Implement a unified interface consuming the selected component contracts and health states.
+- [x] **Test:** Verify permission isolation, stale data indicators, degraded services, end-to-end workflows, and usability/accessibility.
+
+Evidence: 14 passing tests, 94.64% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
 
 ## Save each completed component in the central registry
 
