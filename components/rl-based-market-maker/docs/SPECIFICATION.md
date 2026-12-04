@@ -1,6 +1,6 @@
-# Implemented training milestone
+# RL-Based Market Maker — local research v0.1
 
-Status: component 79 in progress. This is an actual learned-policy research implementation with an explicitly simplified original synthetic market, not a reproduction of a high-fidelity exchange or a completed production market maker.
+Scope: actual learned-policy training/selection, immutable quality assessment, fresh quote proposals and causal supplied-event replay under explicit simulation assumptions. Final source-specific verification is recorded before local release completion; no high-fidelity exchange reproduction or production market-maker claim is made.
 
 ## Environment and accounting
 
@@ -28,3 +28,29 @@ Validation seeds are disjoint from training. Evaluation additionally rejects eve
 - [Spooner et al., Market Making via Reinforcement Learning (2018)](https://arxiv.org/abs/1804.04216): market-making/inventory-risk research context. This component uses its own simplified simulator and tabular representation, not the paper's simulator or tile-coding implementation.
 
 The root actual-CLI integration exercises a historical learned synthetic quote decision through 59 admission, 48 paper fill and 50 reconciliation under the explicit adapter convention one tick = USD 0.01 and one lot = one unit. Its forced paper quote verifies contract/unit binding and risk denial, not queue equivalence, execution realism or learned-policy profitability. No historical replay, real-data calibration, production exchange connectivity, multi-asset controller, optimal hyperparameter search or empirical market skill is claimed.
+
+## Recorded validation-only selection and final assessment
+
+`select` accepts a strict Config, 1–24 fully specified trials (episodes, seed, alpha, gamma), 2–100 validation seeds, a canonical SHA-256 commitment to the final seed list, a minimum improvement lower bound and maximum stopped fraction. Every trial is bounded at 200,000 transitions, all declared parameters/splits are checked before training, and total search work is bounded by 24 trials. All trial parameters, validation objectives and artifact hashes are retained. Select maximum validation mean learned objective, breaking ties by input order. The selected model, configuration, validation identities, quality thresholds and final commitment are bound into one integrity-checked JSON record.
+
+`assess` validates internal selection/model consistency, rejects final seeds reused by **any** search trial or validation set and requires exact commitment equality. It evaluates the frozen table on the final seeds, compares paired objective with inventory-skew, and explicitly returns approved/rejected under the stored lower-bound/stop-fraction thresholds. The criterion concerns the declared synthetic experiment only; live_routing_allowed is always false. A hash is not authentication or external proof of genuinely untouched data. Repeating deterministic reproduction is permitted; it does not establish externally notarized one-time evaluation.
+
+The predeclared 24-trial release search used alpha [0.005,0.02,0.08], gamma [0,0.5,0.95,0.99], seed bases [10,3010], 2,000 episodes/trial and validation seeds 1000100–1000131. Trial 16 (seed 3010, alpha 0.02, gamma 0) was selected on validation. Final seeds 2000000–2000099 were assessed only after selection froze. The candidate **failed**: mean objective 81.0931 versus inventory-skew 89.0326; paired improvement lower bound -12.9290913, below zero. All normal/stress results and this failure remain visible. No test-set retuning was used to report a positive result.
+
+## Supplied recorded-event replay
+
+`replay` accepts artifact, dataset, partition (train|validation|test, default test), latency_events (0–50, default 1), queue_ahead (0–1000000, default 10), quote_lifetime_events (1–100, default 5) and trace. The `market-events-v1` dataset has source={id,kind:synthetic|observed,rights,tick_value}, split={train_end,validation_end} and 8–1024 events. Source/rights text is required, and a finite positive decimal-string tick value is declared. These are operator assertions, not a license/legal/authenticity certification. The included tape is original synthetic data under MIT.
+
+Each event has contiguous sequence, aware ISO event_at/available_at, positive integer bid/ask/trade_price, nonnegative integer bid_size/ask_size/trade_quantity and aggressor buy|sell|none (none iff quantity zero). Prices are bounded at 100000000 ticks and sizes at 1000000. Books must be uncrossed; event times are nondecreasing, availability strictly increasing and never earlier than the event. Split boundaries retain at least two events per chronological partition. Replay evaluates only the chosen slice with fresh zero inventory/cash state; it does not train on a later partition or claim real historical-data training/calibration.
+
+Current aggressor volume first consumes the queue ahead of an already active same-side quote, then fills at most its one remaining unit at its limit if the trade reaches that price. One aggressor cannot fill both sides. All fills pass independent risk controls; rejected orders cancel. Mark-to-market/inventory penalties and the loss latch update after fills. Pending cancel/replace activates after latency_events+1 event indices, **after** processing that activation event's trade. Thus the activation event cannot fill the new quote; event-count latency is conservative and is not a wall-clock/venue queue model. Quotes marketable against the activation book are rejected post-only. Prior active quotes remain eligible during replacement latency.
+
+At a displayed level, the supplied displayed size is the queue estimate; inside-spread quotes have zero ahead; worse levels use the declared queue estimate. Snapshots may be pre-trade and this convention can overestimate remaining queue. Depth beyond top-of-book, hidden liquidity, partial same-unit fills, market impact and true cancellation priority are not inferred. At slice end, signed inventory liquidates at supplied bid/ask with declared extra fee/cost. Independent trace tests reconstruct cash, queue consumption and settlement, including latency, causality, post-only and kill paths.
+
+The result preserves dataset/model hashes, partition boundaries, all three policy outcomes, assumptions and optional learned trace. Actual component 61 normalizes/checkpoints/replays the supplied tape before 79 consumes its payloads in root integration; that proves the explicit adapter, not empirical execution realism.
+
+## Fresh snapshot quote proposals
+
+`quote` accepts artifact, observation and optional max_age_seconds (0.001–3600, default 5). Observation fields are bid, ask, previous_mid, inventory, cash_ticks, step, risk_stopped, observed_at, available_at and decision_at. Use bounded integer tick/position values, step within the training horizon and a boolean stop state; require observed<=available<=decision and freshness from observed time. The frozen Q table uses current inventory, prior movement sign and current time bucket only.
+
+Post-only proposals pass independent inventory/notional/cash checks and the current loss condition. Output binds model/observation hashes, action, zero/one/two simulation quotes and stop state, and always requires external quality/risk checks. Caller-owned stateless inference must carry its returned latch forward; durable order/reservation/kill state belongs in actual 59/48/44/45 integrations. A proposal is not an approval to trade, and no live route is implemented.

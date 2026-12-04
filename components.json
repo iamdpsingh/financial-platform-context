@@ -784,13 +784,13 @@
     "name": "RL-Based Market Maker",
     "slug": "rl-based-market-maker",
     "path": "components/rl-based-market-maker",
-    "status": "in_progress"
+    "status": "implemented"
   },
   {
     "id": 80,
     "name": "Deep Hedging for Options",
     "slug": "deep-hedging-for-options",
     "path": "components/deep-hedging-for-options",
-    "status": "not_started"
+    "status": "implemented"
   }
 ]

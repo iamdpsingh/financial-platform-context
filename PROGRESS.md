@@ -1,18 +1,18 @@
 # Progress
 
-As of 2026-12-04 (Asia/Kolkata): **78/83 documented local v0.1 scopes completed; 79 in progress and 4 not started (80–83).** The user added RL-Based Market Maker (79), Deep Hedging for Options (80) and three full standalone project components (81–83) on this date. All earlier all-component verification refers to original IDs 01–78 and does not cover these additions. Actual all-component verification passed locally and in pinned CI, including authenticated command-centre IAM/audit and browser/accessibility checks. Full master functionality, empirical calibration/validity, broader production topology and deployment remain separate milestones.
+As of 2026-12-04 (Asia/Kolkata): **78/83 documented local v0.1 scopes completed; 79/80 in release verification and 3 not started (81–83).** The user added RL-Based Market Maker (79), Deep Hedging for Options (80) and three full standalone project components (81–83) on this date. All earlier all-component verification refers to original IDs 01–78 and does not cover these additions. Actual all-component verification passed locally and in pinned CI, including authenticated command-centre IAM/audit and browser/accessibility checks. Full master functionality, empirical calibration/validity, broader production topology and deployment remain separate milestones.
 
 ## New development — 5 components still incomplete
 
 | ID | Component | Repository / evidence |
 | --- | --- | --- |
-| 79 | RL-Based Market Maker | In progress: actual learned synthetic core, 62 software tests, baseline/stress evaluation and risk/paper adapter; full acceptance pending |
-| 80 | Deep Hedging for Options | Planning folder created; implementation not started |
+| 79 | RL-Based Market Maker | Implementation complete; release verification pending: 109 targeted tests, recorded selection/assessment, causal queue/latency replay and fresh quotes; candidate rejected |
+| 80 | Deep Hedging for Options | Implementation complete; release verification pending: 95 targeted tests, actual neural training/inference, self-financing ledger and delta comparison; candidate rejected |
 | 81 | Self-Improving AI Trading Agent | [Repository](https://github.com/iamdpsingh/self-improving-ai-trading-agent) prepared; full-project implementation not started |
 | 82 | Advanced RAG System | [Repository](https://github.com/iamdpsingh/advanced-rag-system) prepared; full-project implementation not started |
 | 83 | Autonomous Research AI System | [Repository](https://github.com/iamdpsingh/autonomous-research-ai-system) prepared; full-project implementation not started |
 
-Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research notes are [reference only](docs/research/quantitative-ml-reference-2026-12-04.md). The original 78 suites retain 1,020 tests. The new in-progress 79 adds 62 passing software tests (1,082 across implemented folders), without establishing full component completion. [Full standalone-project acceptance](docs/planning/standalone-ai-projects.md) applies to 81–83; none of the five additions is closed by the prior release evidence.
+Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research notes are [reference only](docs/research/quantitative-ml-reference-2026-12-04.md). The original 78 suites retain 1,020 tests. The 79/80 targeted suites add 204 tests (1,224 across implemented folders), while clean-source/CI release verification remains pending. [Full standalone-project acceptance](docs/planning/standalone-ai-projects.md) applies to 81–83; none of the five additions is closed by the prior release evidence.
 
 ## Completed components
 
@@ -160,4 +160,4 @@ The consolidated financial-platform-context repository is now public by explicit
 
 ## Remaining platform milestones
 
-Five components remain incomplete: 79 is in progress, 80 has a planning folder, and 81–83 have separate planning repositories. The latter four implementations are not started. The original 78 component repositories retain their recorded local release status. Documented local v0.1 release completion remains separate from full master-feature completion, expanded strategy/model families, empirically calibrated data/market assumptions, independently attested validation, broader remote-service authorization/topology and production deployment. Those milestones require separately scoped implementation and evidence; no live trading or public deployment occurred in this batch.
+Five release scopes remain incomplete until verification is recorded: 79/80 have completed implementations awaiting final release gates; 81–83 have separate planning repositories and their implementations are not started. The original 78 component repositories retain their recorded local release status. Documented local v0.1 release completion remains separate from full master-feature completion, expanded strategy/model families, empirically calibrated data/market assumptions, independently attested validation, broader remote-service authorization/topology and production deployment. Those milestones require separately scoped implementation and evidence; no live trading or public deployment occurred in this batch.

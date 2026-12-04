@@ -1,0 +1,9 @@
+# Security and numerical trust boundary
+
+This is a local data-only research/simulation component, with no live router or public hosted service. JSON input is capped at 2 MiB; duplicate keys, nonfinite values, unknown actions/fields, excessive work, invalid shapes and nonnumeric weights reject. Models are bounded finite JSON arrays, never pickle/code/eval/plugins. CLI failures use a generic redacted response. SDK callers and acyclic local Python objects are trusted; serialized untrusted input must enter through the bounded parser.
+
+Hashes bind data/model/protocol contents; they do not authenticate operators, certify actual training, validate upstream rights or externally notarize a holdout. Host/runtime/filesystem, provider/source assertions and supplied decision clocks are trusted. Use the pinned environment and recorded runtime; do not assume arbitrary BLAS/NumPy versions produce bit-identical trained weights.
+
+Independent projection and a loss latch constrain research proposals. They do not cap gap/liability losses or secure borrowing. Proposals always require downstream quality/risk checks, and live routing is unavailable. The recorded candidate's quality gate is false. Paper adapters use explicit rounding/unit fixtures and temporary isolated accounts; they are not deployment approval. Keep credentials, personal data and runtime account state out of Git. Original examples/models are synthetic and MIT-licensed; external sources retain their own rights/terms.
+
+Fresh one-observation inference checks ordered observed/available/decision timestamps under an operator-supplied clock. The SDK is stateless: callers must carry returned loss-latch state forward, and actual persistent reservation/kill controls belong in component 59. Expiry inference emits a zero target and settlement flag, not an external account settlement. Root test adapters use synthetic isolated accounts and do not approve the rejected model.

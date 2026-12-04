@@ -1,0 +1,17 @@
+{
+  "action": "train",
+  "config": {},
+  "epochs": 200,
+  "batch_size": 256,
+  "seed": 1000,
+  "validation_seeds": [
+    900000,
+    900001,
+    900002,
+    900003
+  ],
+  "learning_rate": 0.003,
+  "final_path_count": 256,
+  "minimum_improvement_lower_bound": 0,
+  "final_seed_sha256": "ca784fca1f2402732a76aef4ec92ade0b2e262e7785f6554a48bc640c774e8ef"
+}

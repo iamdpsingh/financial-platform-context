@@ -1,0 +1,187 @@
+{
+  "action": "select",
+  "config": {},
+  "trials": [
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.005,
+      "gamma": 0
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.005,
+      "gamma": 0.5
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.005,
+      "gamma": 0.95
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.005,
+      "gamma": 0.99
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.02,
+      "gamma": 0
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.02,
+      "gamma": 0.5
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.02,
+      "gamma": 0.95
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.02,
+      "gamma": 0.99
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.08,
+      "gamma": 0
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.08,
+      "gamma": 0.5
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.08,
+      "gamma": 0.95
+    },
+    {
+      "episodes": 2000,
+      "seed": 10,
+      "alpha": 0.08,
+      "gamma": 0.99
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.005,
+      "gamma": 0
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.005,
+      "gamma": 0.5
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.005,
+      "gamma": 0.95
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.005,
+      "gamma": 0.99
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.02,
+      "gamma": 0
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.02,
+      "gamma": 0.5
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.02,
+      "gamma": 0.95
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.02,
+      "gamma": 0.99
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.08,
+      "gamma": 0
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.08,
+      "gamma": 0.5
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.08,
+      "gamma": 0.95
+    },
+    {
+      "episodes": 2000,
+      "seed": 3010,
+      "alpha": 0.08,
+      "gamma": 0.99
+    }
+  ],
+  "validation_seeds": [
+    1000100,
+    1000101,
+    1000102,
+    1000103,
+    1000104,
+    1000105,
+    1000106,
+    1000107,
+    1000108,
+    1000109,
+    1000110,
+    1000111,
+    1000112,
+    1000113,
+    1000114,
+    1000115,
+    1000116,
+    1000117,
+    1000118,
+    1000119,
+    1000120,
+    1000121,
+    1000122,
+    1000123,
+    1000124,
+    1000125,
+    1000126,
+    1000127,
+    1000128,
+    1000129,
+    1000130,
+    1000131
+  ],
+  "final_seed_sha256": "0d73d876316bde379f36c43756278598b26d7d0f9d12665f0ee804ce74709f35",
+  "min_lower_bound": 0,
+  "max_stopped_fraction": 0.1
+}

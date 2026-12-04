@@ -47,6 +47,7 @@ jobs:
       - run: components/rl-based-market-maker/.venv/bin/ruff format --check tools
       - run: components/intelligence-command-centre/.venv/bin/python components/intelligence-command-centre/scripts/integration_platform.py --workspace components
       - run: python tools/integration_market_maker.py
+      - run: python tools/integration_learned_components.py
   browser_accessibility:
     needs: component_suites
     runs-on: ubuntu-latest

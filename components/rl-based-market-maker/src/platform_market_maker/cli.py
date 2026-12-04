@@ -6,6 +6,9 @@ import sys
 from pathlib import Path
 
 from .engine import config_from, evaluate, train
+from .inference import quote
+from .protocol import assess, select
+from .replay import replay
 
 
 def pairs(items):
@@ -48,6 +51,40 @@ def run(body):
             body.get("trace", False),
             body.get("scenario"),
         )
+    if action == "select":
+        if set(body) - {
+            "action",
+            "config",
+            "trials",
+            "validation_seeds",
+            "final_seed_sha256",
+            "min_lower_bound",
+            "max_stopped_fraction",
+        }:
+            raise ValueError("Unknown selection field")
+        options = {k: v for k, v in body.items() if k not in {"action", "config"}}
+        return select(config_from(body.get("config", {})), **options)
+    if action == "assess":
+        if set(body) != {"action", "selection", "final_seeds"}:
+            raise ValueError("Invalid assessment fields")
+        return assess(body["selection"], body["final_seeds"])
+    if action == "replay":
+        if set(body) - {
+            "action",
+            "artifact",
+            "dataset",
+            "partition",
+            "latency_events",
+            "queue_ahead",
+            "quote_lifetime_events",
+            "trace",
+        }:
+            raise ValueError("Unknown replay field")
+        return replay(**{k: v for k, v in body.items() if k != "action"})
+    if action == "quote":
+        if set(body) - {"action", "artifact", "observation", "max_age_seconds"}:
+            raise ValueError("Unknown inference field")
+        return quote(**{k: v for k, v in body.items() if k != "action"})
     raise ValueError("Unsupported action")
 
 
@@ -67,7 +104,7 @@ def main():
         body = json.loads(raw, object_pairs_hook=pairs, parse_constant=invalid_constant)
         response = {"component_id": 79, "status": "ok", "result": run(body)}
         print(json.dumps(response, allow_nan=False, separators=(",", ":")))
-    except (OSError, UnicodeError, ValueError, TypeError, KeyError, OverflowError):
+    except (OSError, UnicodeError, ValueError, TypeError, KeyError, OverflowError, RecursionError):
         print(
             json.dumps(
                 {"component_id": 79, "status": "error", "error": "Invalid or unsupported request"}

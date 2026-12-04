@@ -1,0 +1,8 @@
+# Root consolidated CI consumes this gate declaration; nested workflows do not trigger.
+name: component-80-gates
+on: workflow_dispatch
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: uv run pytest -q --cov=platform_deep_hedging --cov-report=term-missing --cov-fail-under=90
