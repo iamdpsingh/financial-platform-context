@@ -14,7 +14,7 @@ Components live in separate repositories. Shared context lives in this repositor
 
 ## Context distribution — undecided
 
-Options include a pinned Git submodule, versioned snapshots, or explicit access to a sibling checkout. The shared conversation suggested a submodule; it has not been selected by the user. Do not install submodules or propagate context into 78 repositories automatically.
+Options include a pinned Git submodule, versioned snapshots, or explicit access to a sibling checkout. The shared conversation suggested a submodule; it has not been selected by the user. Do not install submodules or propagate context into component repositories automatically.
 
 A component's own AGENTS.md should point to the chosen accessible context location and identify the component ID. Record the shared context revision used for consequential design decisions.
 

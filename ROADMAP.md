@@ -1,8 +1,8 @@
-# Roadmap — Build and Test All 78 Components
+# Roadmap — Build and Test All 80 Components
 
-Created 2026-12-03. Scope: develop all 78 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
+Created 2026-12-03. Expanded 2026-12-04 with IDs 79/80. Scope: develop all 80 components from scratch and test each in its own repository inside the `Fintech - Components/` workspace.
 
-Status: 78/78 components completed for documented local v0.1 scope; 0 not started. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
+Status: 78/80 components completed for documented local v0.1 scope; 2 not started (79/80). Existing verification covers the original 78 only. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
 
 ## How to use this list
 
@@ -607,6 +607,20 @@ Evidence: 5 passing tests, 98.83% statement coverage, actual CLI smoke, benchmar
 - [x] **Test:** Verify permission isolation, stale data indicators, degraded services, end-to-end workflows, and usability/accessibility.
 
 Evidence: 14 passing tests, 94.64% statement coverage, actual CLI smoke, benchmark/audit/build, exact-HEAD Python 3.12/3.13 CI and actual all-component verification. Checkboxes close the documented local v0.1 contract only; arbitrary/LLM strategy reasoning, externally proven holdout blindness, empirical market calibration and remote/full-feature production UIs remain deferred where applicable. [Final batch scope/evidence](docs/verification/final-fifteen-components/REPORT.md).
+
+### Phase 8: Learned market making and option hedging (2 components; not started)
+
+Added by the user on 2026-12-04. Component names and inclusion are confirmed; the build/test boundaries below are proposed acceptance criteria. The [supplied ML/AI notes](docs/research/quantitative-ml-reference-2026-12-04.md) inform research without selecting an algorithm or promising performance. Candidate dependencies in the registry are unverified. Use the shared research, validation, risk, paper-trading and audit contracts where compatible rather than duplicating those systems.
+
+#### 79. Component 79 — RL-Based Market Maker
+
+- [ ] **Build:** Implement a reproducible training/evaluation environment and an actual learned inventory-aware quoting policy, with declared observations/actions, reward, spread/fees, queue/fill assumptions, latency, inventory and cash accounting, versioned model artifacts and independent risk limits. Compare with a non-learned quoting baseline. A fixed rule or untrained network alone does not complete this component.
+- [ ] **Test:** Verify causal observations, separated training/validation/untouched evaluation periods, seeded reproducibility, independent fill/cash/inventory calculations, transaction costs, inventory limits, kill/rejection behavior and adverse-selection/regime stress. Report learned-policy versus baseline results across multiple seeds with uncertainty and all selection trials recorded. Validate replay/simulation and paper adapters using actual compatible components before claiming integration; no live routing or profitability claim.
+
+#### 80. Component 80 — Deep Hedging for Options
+
+- [ ] **Build:** Implement actual trainable neural hedging policies for an explicitly scoped option liability, hedge instruments, rebalancing schedule, transaction costs, funding/financing conventions, constraints and declared risk objective. Provide versioned training artifacts and a conventional delta-hedging benchmark; distinguish assumed simulator dynamics from observed data.
+- [ ] **Test:** Verify payoff/valuation reference cases, self-financing and funding/cost accounting, causal features, expiry/settlement, positions/limits, extreme paths and deterministic seeds. Separate training/validation/untouched evaluation paths or periods and report baseline comparisons, terminal hedging-error distributions, tail risk, turnover/costs and sensitivity across seeds and misspecified market dynamics. Verify independent risk and paper adapters before claiming integration; neither calibration nor hedge superiority follows from passing software tests.
 
 ## Save each completed component in the central registry
 

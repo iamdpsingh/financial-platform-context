@@ -1,6 +1,6 @@
 # Master Scope — Global Financial Intelligence & Quantitative Trading Platform
 
-Source: user-provided master list, received 2026-12-03. This document retains only the component list, functionality, and inspiration. IDs and component names are preserved.
+Source: user-provided master list, received 2026-12-03. This document retains only the component list, functionality, and inspiration. Original IDs 01–78 and component names are preserved. On 2026-12-04 the user added 79 — RL-Based Market Maker and 80 — Deep Hedging for Options, bringing the scope to 80 components. The accompanying ML/AI notes are [reference material](docs/research/quantitative-ml-reference-2026-12-04.md), not an adopted algorithm ranking or additional component list.
 
 ## **1. Global Intelligence**
 
@@ -83,6 +83,7 @@ Inspired by the `ath-quant-desk` concept.
 | 48 | Paper Trading Engine           | Execute strategies in a simulated trading environment.           |
 | 49 | Transaction Cost Simulator     | Model commissions, slippage, spreads and market impact.          |
 | 50 | Trade Reconciliation System    | Reconcile orders, executions, positions and balances.            |
+| 79 | RL-Based Market Maker          | Learn and evaluate inventory-aware bid/ask quoting policies with execution costs and independent risk limits. |
 
 ## **7. Portfolio Management and Risk**
 
@@ -97,6 +98,7 @@ Inspired by the `ath-quant-desk` concept.
 | 57 | Performance Attribution         | Identify sources of portfolio returns and losses.                      |
 | 58 | Prop Firm Intelligence          | Analyse challenge rules, restrictions and simulated expected outcomes. |
 | 59 | Automated Risk Enforcement      | Deterministic risk limits, trading circuit breakers and kill switches. |
+| 80 | Deep Hedging for Options        | Train and evaluate neural hedging policies for option liabilities under transaction costs and declared risk objectives. |
 
 ## **8. Financial Research and Simulation Laboratory**
 

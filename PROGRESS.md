@@ -1,6 +1,15 @@
 # Progress
 
-As of 2026-12-04 (Asia/Kolkata): **78/78 documented local v0.1 scopes completed; 0 not started.** Actual all-component verification passed locally and in pinned CI, including authenticated command-centre IAM/audit and browser/accessibility checks. Full master functionality, empirical calibration/validity, broader production topology and deployment remain separate milestones.
+As of 2026-12-04 (Asia/Kolkata): **78/80 documented local v0.1 scopes completed; 2 not started (79/80).** The user added RL-Based Market Maker and Deep Hedging for Options on this date. All earlier all-component verification refers to original IDs 01–78 and does not cover these additions. Actual all-component verification passed locally and in pinned CI, including authenticated command-centre IAM/audit and browser/accessibility checks. Full master functionality, empirical calibration/validity, broader production topology and deployment remain separate milestones.
+
+## Newly added — not started
+
+| ID | Component | Repository / evidence |
+| --- | --- | --- |
+| 79 | RL-Based Market Maker | Not created; no implementation or test evidence |
+| 80 | Deep Hedging for Options | Not created; no implementation or test evidence |
+
+Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research notes are [reference only](docs/research/quantitative-ml-reference-2026-12-04.md). Existing 1,020-test counts remain unchanged.
 
 ## Completed components
 
@@ -148,4 +157,4 @@ All 78 completed component repositories are public, MIT licensed and include Dhr
 
 ## Remaining platform milestones
 
-There are no unstarted component repositories. Documented local v0.1 release completion remains separate from full master-feature completion, expanded strategy/model families, empirically calibrated data/market assumptions, independently attested validation, broader remote-service authorization/topology and production deployment. Those milestones require separately scoped implementation and evidence; no live trading or public deployment occurred in this batch.
+Components 79/80 are not started; their separate public MIT repositories and test evidence remain to be created. The original 78 component repositories retain their recorded local release status. Documented local v0.1 release completion remains separate from full master-feature completion, expanded strategy/model families, empirically calibrated data/market assumptions, independently attested validation, broader remote-service authorization/topology and production deployment. Those milestones require separately scoped implementation and evidence; no live trading or public deployment occurred in this batch.

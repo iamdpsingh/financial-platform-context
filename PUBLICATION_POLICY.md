@@ -1,10 +1,10 @@
 # Repository publication and licensing policy
 
-Confirmed by the user on 2026-12-03. Applies to all 78 component repositories and this central context repository.
+Confirmed by the user on 2026-12-03. Applies to all 80 scoped component repositories (including additions 79/80, 2026-12-04) and this central context repository.
 
 ## Visibility
 
-Create all component repositories as **public**, and keep them public. The central `iamdpsingh/financial-platform-context` repository must remain **private**. This is the explicit exception; only the 78 component repositories are public. Repository publication does not authorize deploying a running service or publishing runtime credentials or private datasets. Do not change unrelated repositories.
+Create all component repositories as **public**, and keep them public. The central `iamdpsingh/financial-platform-context` repository must remain **private**. This is the explicit exception; only the 80 scoped component repositories are to be public, when created. Repository publication does not authorize deploying a running service or publishing runtime credentials or private datasets. Do not change unrelated repositories.
 
 ## Owner attribution
 
@@ -28,4 +28,4 @@ Include an owner/license section in every README. Where packaging supports it, d
 3. Create component repositories with public visibility, push their source and documentation, and verify visibility and license recognition. Keep the central context repository private.
 4. Record its verified URL in COMPONENT_REGISTRY.md, and completion/test evidence when it is completed.
 
-The user has authorized public publication for the 78 component repositories only; the central context repository is private. Do not repeatedly request visibility approval for these repositories.
+The user has authorized public publication for the 80 scoped component repositories only; the central context repository is private. Do not repeatedly request visibility approval for these repositories.

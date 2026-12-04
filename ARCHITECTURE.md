@@ -3,7 +3,7 @@
 ## Confirmed boundaries
 
 - One central context repository: `iamdpsingh/financial-platform-context`.
-- One separate repository per component, using IDs 01–78 from MASTER_SCOPE.md.
+- One separate repository per component, using IDs 01–80 from MASTER_SCOPE.md. Original IDs 01–78 are retained; 79/80 are planned additions.
 - Component code belongs in its respective repository, with local checkouts alongside this repository in the parent workspace.
 - Repository separation does not determine process, service, database, or deployment boundaries.
 
@@ -15,7 +15,7 @@ Runtime topology, data ownership, synchronous versus asynchronous interfaces, ev
 
 For the selected component, establish its requirements and boundaries, data sources and rights, upstream and downstream contracts, failure behavior, and validation criteria. Describe integration options and their tradeoffs before selecting a stack.
 
-The full 78-component dependency graph remains unvalidated. Only the local component boundaries and tested workflow edges documented below have been verified.
+The full 80-component dependency graph remains unvalidated. Components 79/80 have no implemented or tested edges yet; existing all-component workflows still cover only original IDs 01–78. Only the local component boundaries and tested workflow edges documented below have been verified.
 
 ## Implemented component boundary — 75
 
@@ -82,3 +82,9 @@ Component 78 CI pins all other 77 public revisions and runs actual installed CLI
 Component 39's snapshot `effective_active` represents current eligibility after rechecking fresh passed evidence; `state.active` preserves historical activation when evidence expires. Consumers deciding current eligibility must use `effective_active`. Newly failed evidence clears the historical active selection transactionally. Component 38 uses one lock-admission timestamp per transition. Components 45/48 retain short readable generated IDs and use deterministic bounded digest IDs for long parents/orders, keeping original references separate; actual 59/45/48/50 maximum-ID handoffs passed.
 
 Component 78 now runs all 78 declared full repository gates on both Python 3.12/3.13 in isolated environments and coverage databases, in addition to existing integration/browser checks. [Current hardening evidence](docs/verification/all-component-hardening-2026-12-04/REPORT.md) records exact pinned sources, raw gate outputs, six regression cases and the scoped empirical/production limits.
+
+## Planned learned-policy extensions — 79/80
+
+The user added RL-Based Market Maker (79) under Trading and Exchange Infrastructure and Deep Hedging for Options (80) under Portfolio Management and Risk. Both are not started. Proposed boundaries keep learned quoting/hedging policy training and evaluation in their own repositories while reusing compatible simulator, replay, cost, risk, experimentation and model-serving contracts. Candidate edges in the registry require contract validation; existing 78-ID command-centre views, manifests, scripts and CI have not been expanded or represented as 80-component verification.
+
+Algorithms, observation/action spaces, option/venue scope, simulation dynamics, data rights, objectives and evaluation thresholds remain design decisions. The supplied reference notes do not select PPO/SAC or another stack and do not establish an optimal technique or empirical trading skill.
