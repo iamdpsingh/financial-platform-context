@@ -4,10 +4,35 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from .common import day, integer, num, obj, precision, rows, stamp, text
+from .connectors import alpha_vantage_to_request, fetch_market_json, yahoo_chart_to_request
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("action") == "fetch-and-analyze":
+        provider = request["provider"]
+        raw = request.get("payload") or fetch_market_json(
+            request["url"],
+            replay_path=request.get("replay_path"),
+            secret_env=request.get("secret_env"),
+        )
+        if provider == "yahoo_finance":
+            request = yahoo_chart_to_request(
+                raw,
+                sector=request.get("sector", "Unknown"),
+                timezone=request.get("timezone", "America/New_York"),
+                known_at=request["known_at"],
+            )
+        elif provider == "alpha_vantage":
+            request = alpha_vantage_to_request(
+                raw,
+                sector=request.get("sector", "Unknown"),
+                currency=request.get("currency", "USD"),
+                timezone=request.get("timezone", "America/New_York"),
+                known_at=request["known_at"],
+            )
+        else:
+            raise ValueError("Unsupported equity connector provider")
     obj(
         request,
         [

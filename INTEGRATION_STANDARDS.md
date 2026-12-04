@@ -18,4 +18,4 @@ Options include a pinned Git submodule, versioned snapshots, or explicit access 
 
 A component's own AGENTS.md should point to the chosen accessible context location and identify the component ID. Record the shared context revision used for consequential design decisions.
 
-No API, event transport, schema format, shared SDK, or integration protocol has been selected.
+No API, event transport, schema format, shared SDK, or integration protocol has been selected globally; however, components adopting v0.2 upgrades follow the additive `connector-source-v2` and `finplatform-model-v2` contracts documented in [the v0.2 platform plan](docs/planning/v02-advanced-platform-plan.md), preserving backwards compatibility with `captured-fact-v1` and `local-analysis-v1`.

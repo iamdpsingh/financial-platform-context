@@ -5,6 +5,7 @@ import re
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from .common import digest, obj, precision, rows, stamp, text
+from .connectors import fetch_feed_bytes, normalize_gdelt_json, normalize_rss_or_atom
 from .journal import Journal
 
 TAGS = {
@@ -71,8 +72,43 @@ def validate(record):
 
 @precision
 def analyze(request):
-    obj(request, ["action"], ["records", "known_at", "entity"])
+    obj(
+        request,
+        ["action"],
+        [
+            "records",
+            "known_at",
+            "entity",
+            "url",
+            "replay_path",
+            "feed_format",
+            "origin",
+            "entities",
+            "captured_at",
+        ],
+    )
     journal = Journal(os.environ.get("NEWS_ROOT", ".local/news"), 1)
+    if request["action"] == "fetch-feed":
+        raw_bytes = fetch_feed_bytes(request["url"], replay_path=request.get("replay_path"))
+        fmt = request.get("feed_format", "rss")
+        if fmt in {"rss", "atom"}:
+            recs = normalize_rss_or_atom(
+                raw_bytes,
+                origin=request.get("origin", "rss-feed"),
+                captured_at=request.get("captured_at"),
+                entities=request.get("entities"),
+            )
+        elif fmt == "gdelt":
+            recs = normalize_gdelt_json(
+                raw_bytes,
+                captured_at=request.get("captured_at"),
+                entities=request.get("entities"),
+            )
+        else:
+            raise ValueError("Unsupported feed_format")
+        for record in rows(recs, maximum=1000):
+            validate(record)
+        return {"ingested": len(recs), "receipts": journal.append(recs)}
     if request["action"] == "ingest":
         for record in rows(request["records"], maximum=1000):
             validate(record)

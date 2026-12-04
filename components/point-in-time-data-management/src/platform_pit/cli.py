@@ -3,12 +3,15 @@ import os
 import sqlite3
 
 from .common import canonical, read_json
+from .features import audit_no_leakage, build_pit_panel
 from .store import PointInTime
 
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("command", choices=["put", "as-of", "history", "replay"])
+    p.add_argument(
+        "command", choices=["put", "as-of", "history", "replay", "panel", "audit-leakage"]
+    )
     p.add_argument("--file")
     p.add_argument("--known-at")
     p.add_argument("--valid-at")
@@ -32,8 +35,16 @@ def main():
             result = store.history(
                 source=a.source, source_record_id=a.source_record_id, limit=a.limit
             )
+        elif a.command == "panel":
+            result = build_pit_panel(store, **read_json(a.file))
+        elif a.command == "audit-leakage":
+            result = audit_no_leakage(store, **read_json(a.file))
         else:
             result = store.replay(read_json(a.file), source=a.source)
         print(canonical(result))
     except (ValueError, TypeError, KeyError, OSError, sqlite3.Error):
         p.exit(2, '{"error":"Invalid temporal input or revision storage unavailable"}\n')
+
+
+if __name__ == "__main__":
+    main()

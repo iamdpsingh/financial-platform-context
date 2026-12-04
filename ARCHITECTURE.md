@@ -106,3 +106,11 @@ Component 79 now has an actual tabular Q-learning synthetic quoting environment,
 All 80 implemented-folder gates pass on Python 3.12/3.13. New actual edges are 61→79 recorded-event replay, 79 quote inference with 59/48/50 paper/risk/reconciliation, and 80 neural hedge inference/28 price reference with 59/48/50 under an explicit centi-share adapter. Each component remains independently packaged with strict data-only interfaces and source/protocol hashes. These are tested contracts, not a validated universal 83-component dependency graph or industrial deployment. The original command-centre browser still has its previously scoped snapshot behavior; no new 80-ID control UI is asserted.
 
 Both release candidates fail their frozen benchmark-improvement gates; component software completion is not model promotion. See docs/verification/components79-80/REPORT.md for exact source, raw matrices, full outcomes and empirical/production limits.
+
+## v0.2 Advanced Platform Architecture (in progress — 2026-12-04)
+
+Per [D060](DECISIONS.md) and [the v0.2 upgrade plan](docs/planning/v02-advanced-platform-plan.md), components 01–80 are being upgraded in phases beyond v0.1 local/tabular baselines while maintaining backwards compatibility with `captured-fact-v1` and `local-analysis-v1`:
+
+- **Live-ready connector layer (`connector-source-v2`):** Ingestion (`68`), streaming (`69`), filings (`17`), news (`01`), and market/macro loaders (`25`–`28`) support HTTP/WebSocket connectors with host allowlists, rate limiting, cursor/ETag checkpoints, Component 75 secret aliases, and deterministic offline replay cassettes for reproducible testing.
+- **Analytical Lakehouse & PIT Feature Store (`70`, `71`, `72`):** Partitioned Parquet (`pyarrow`/`polars`) + `duckdb` SQL/feature queries enforcing strict publication-and-capture point-in-time boundaries and multi-source reconciliation.
+- **Model & Quantitative Layer (`finplatform-model-v2`):** Upgrades domain engines (`01`–`32`), quant research (`33`–`40`, `67`), model serving (`73`), portfolio/risk/execution (`41`–`66`), and learned policies (`79`, `80`) to modern econometric, NLP, GBDT, convex optimization, and PyTorch/ONNX stacks with artifact SHA-256 verification and drift/calibration tracking.

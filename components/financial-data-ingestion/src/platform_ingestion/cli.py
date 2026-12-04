@@ -4,12 +4,13 @@ import sqlite3
 from pathlib import Path
 
 from .common import canonical, read_json
+from .connectors import run_connector
 from .ingest import MAX_BYTES, Ingestor
 
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("command", choices=["ingest", "records", "quarantine"])
+    p.add_argument("command", choices=["ingest", "connect", "records", "quarantine"])
     p.add_argument("--config")
     p.add_argument("--file")
     p.add_argument("--url")
@@ -18,7 +19,11 @@ def main():
     a = p.parse_args()
     try:
         store = Ingestor(os.environ.get("INGESTION_ROOT", ".local/ingestion"))
-        if a.command == "ingest":
+        if a.command == "connect":
+            if not a.config:
+                raise ValueError
+            result = run_connector(store, read_json(a.config))
+        elif a.command == "ingest":
             if bool(a.file) == bool(a.url):
                 raise ValueError
             if a.url:
@@ -34,3 +39,7 @@ def main():
         print(canonical(result))
     except (ValueError, TypeError, KeyError, OSError, sqlite3.Error):
         p.exit(2, '{"error":"Invalid source or ingestion unavailable"}\n')
+
+
+if __name__ == "__main__":
+    main()

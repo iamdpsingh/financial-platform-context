@@ -6,6 +6,11 @@ from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
 from .common import day, num, obj, precision, rows, stamp, text
+from .connectors import (
+    extract_exchange_disclosure,
+    extract_sec_companyfacts,
+    fetch_and_parse_json,
+)
 from .ledger import Ledger, local, value, xml
 
 
@@ -122,7 +127,22 @@ def acquire(url, user_agent):
 
 @precision
 def analyze(request):
-    obj(request, ["action"], ["meta", "xml", "known_at", "url", "user_agent"])
+    obj(
+        request,
+        ["action"],
+        [
+            "meta",
+            "xml",
+            "known_at",
+            "url",
+            "user_agent",
+            "replay_path",
+            "concepts",
+            "payload",
+            "exchange",
+            "symbol",
+        ],
+    )
     action = request["action"]
     if action == "fetch":
         return acquire(request["url"], request["user_agent"])
@@ -131,6 +151,37 @@ def analyze(request):
         meta = request["meta"]
         facts = extract(request["xml"], meta)
         result = ledger.ingest(meta, {"xml": request["xml"], "facts": facts})
+        return {**result, "facts": len(facts)}
+    if action == "ingest-sec-facts":
+        payload = request.get("payload") or fetch_and_parse_json(
+            request["url"],
+            exchange="sec",
+            user_agent=request.get(
+                "user_agent", "financial-platform-filings/0.2 contact@example.org"
+            ),
+            replay_path=request.get("replay_path"),
+        )
+        meta, facts = extract_sec_companyfacts(
+            payload,
+            source_url=request.get("url", "https://data.sec.gov/api/xbrl/companyfacts/"),
+            concepts=request.get("concepts"),
+        )
+        result = ledger.ingest(meta, {"companyfacts": True, "facts": facts})
+        return {**result, "facts": len(facts)}
+    if action == "ingest-exchange":
+        payload = request.get("payload") or fetch_and_parse_json(
+            request["url"],
+            exchange=request["exchange"].lower(),
+            user_agent=request.get("user_agent", "financial-platform-filings/0.2"),
+            replay_path=request.get("replay_path"),
+        )
+        meta, facts = extract_exchange_disclosure(
+            payload,
+            exchange=request["exchange"],
+            symbol=request["symbol"],
+            source_url=request.get("url", "https://www.nseindia.com/api/corporate-disclosures"),
+        )
+        result = ledger.ingest(meta, {"exchange_disclosure": True, "facts": facts})
         return {**result, "facts": len(facts)}
     if action != "as-of":
         raise ValueError("Unknown action")

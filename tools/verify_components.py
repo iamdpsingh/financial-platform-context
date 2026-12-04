@@ -113,11 +113,29 @@ def main():
         action="store_true",
         help="Explicit local preview; never a clean-source release assertion",
     )
+    parser.add_argument(
+        "--ids",
+        type=str,
+        default="",
+        help="Optional comma-separated component IDs to verify (e.g. 68,69,70)",
+    )
+    parser.add_argument(
+        "--slugs",
+        type=str,
+        default="",
+        help="Optional comma-separated component slugs to verify",
+    )
     args = parser.parse_args()
     own = Path(__file__).resolve().parents[1]
     catalog = json.loads((own / "components.json").read_text())
     if len(catalog) != 80 or {r["id"] for r in catalog} != set(range(1, 81)):
         raise SystemExit("Exactly component IDs 01–80 required")
+    selected_ids = (
+        {int(part.strip()) for part in args.ids.split(",") if part.strip()} if args.ids else None
+    )
+    selected_slugs = (
+        {part.strip() for part in args.slugs.split(",") if part.strip()} if args.slugs else None
+    )
     status = execute(["git", "status", "--porcelain"], own)
     if status.returncode or status.stdout.strip() and not args.allow_dirty:
         raise SystemExit("Clean consolidated checkout required; --allow-dirty is a preview only")
@@ -126,6 +144,10 @@ def main():
     projects = []
     for row in catalog:
         if row["id"] in pending:
+            continue
+        if selected_ids is not None and row["id"] not in selected_ids:
+            continue
+        if selected_slugs is not None and row["slug"] not in selected_slugs:
             continue
         slug = row["slug"]
         if (

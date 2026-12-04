@@ -36,3 +36,7 @@ def main():
         SyntaxError,
     ):
         parser.exit(2, '{"error":"Invalid or unavailable input; operation rejected"}\n')
+
+
+if __name__ == "__main__":
+    main()
