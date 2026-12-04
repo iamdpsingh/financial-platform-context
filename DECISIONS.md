@@ -69,6 +69,8 @@
 
 - D049 (2026-12-04): Include the user-supplied Fincept-Corporation/FinceptTerminal, stefan-jansen/machine-learning-for-trading and wilsonfreitas/awesome-quant URLs as shared inspiration/research references. Record suggested investigation areas without adopting their architecture, algorithms, dependencies or license terms. Scope remains 80 components: 78 completed local releases and 79/80 not started; no upstream code is imported in this documentation update.
 
+- D050 (2026-12-04): The user asks to retain the supplied ML/AI notes and repository references in the context for use in relevant future component/project development. Record this future-use intent without mandating all techniques, selecting algorithms, starting implementation or changing existing component completion claims. Scope and status remain 80 components: 78 completed local v0.1 releases and 79/80 not started.
+
 ## Pending proposals
 
 - P001: Review the engineering, security, and integration baselines in this repository as component work starts.

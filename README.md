@@ -12,7 +12,7 @@ Canonical remote: https://github.com/iamdpsingh/financial-platform-context.git
 
 - [Master scope](MASTER_SCOPE.md): authoritative component IDs, names, functionality, domains, and inspiration.
 - [Additional source repositories](MASTER_SCOPE.md#additional-source-repositories): FinceptTerminal, Machine Learning for Trading, and Awesome Quant for inspiration and research.
-- [Supplied quantitative ML/AI notes](docs/research/quantitative-ml-reference-2026-12-04.md): reference material and proposed evaluation considerations for additions 79/80.
+- [Supplied quantitative ML/AI notes](docs/research/quantitative-ml-reference-2026-12-04.md): retained guidance for relevant future component/project development, including additions 79/80.
 - [Platform vision](PLATFORM_VISION.md): purpose and scope boundaries.
 - [Component registry](COMPONENT_REGISTRY.md): repository mappings, dependencies, and status.
 - [Architecture](ARCHITECTURE.md): confirmed boundaries and open design questions.

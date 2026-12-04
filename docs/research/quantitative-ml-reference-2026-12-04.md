@@ -4,6 +4,10 @@ Source: the user's attachment beginning “For quantitative trading, the best ap
 
 The source advocates combining specialized prediction, strategy discovery, portfolio optimization, risk and execution techniques, rather than selecting a single AI approach for every task. The two confirmed additions are **79 — RL-Based Market Maker** and **80 — Deep Hedging for Options**. Their proposed acceptance gates are in [the roadmap](../../ROADMAP.md).
 
+## Intended use — future development
+
+On 2026-12-04 the user confirmed that these notes and the linked source repositories should be kept in the shared context for use in relevant future component or project development. Consult them when choosing suitable techniques and implementation references; decide applicability, algorithms and evaluation within the future task's agreed scope. This is retained development guidance, not an instruction to modify existing components now or use every technique in every project. It does not establish that the listed methods are already implemented or that their rankings and research claims are verified.
+
 ## Supplied technique ranking
 
 Order and priorities reproduce the source's suggestions, not an adopted implementation order.
