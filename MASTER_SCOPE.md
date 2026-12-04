@@ -142,3 +142,15 @@ Inspired by the `ath-quant-desk` concept.
 The Autonomous Quantitative Research Desk (33–40) is also inspired by the `ath-quant-desk` concept. Its repository or source URL has not been supplied.
 
 These are inspiration references, not claims of feature parity, integrations, licenses, or verified technical architecture. The source image links are omitted because they do not define components or requirements.
+
+## Additional source repositories
+
+Added by the user on 2026-12-04. Repository landing pages were checked on that date. These extend the shared inspiration/research references; component IDs and completion status are unchanged. The suggested uses below guide future investigation, rather than claim compatibility or adopted design.
+
+| Repository | Suggested use in this platform |
+| --- | --- |
+| [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Study financial-terminal workflows, market analytics and research interfaces, particularly for the Intelligence Command Centre (78). |
+| [Machine Learning for Trading — Stefan Jansen](https://github.com/stefan-jansen/machine-learning-for-trading) | Study ML trading research, data/model evaluation and workflow examples; investigate relevance to the research desk (33–40), experimentation (67) and planned learned-policy components (79/80). |
+| [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) | Discover quantitative-finance libraries and research resources for component-specific evaluation. |
+
+These references are not runtime dependencies, verified integrations, performance endorsements or additional components. No source code was imported. Before reusing any code, data or assets, check the selected revision's license, attribution and data terms; the platform's MIT license does not replace upstream terms.
