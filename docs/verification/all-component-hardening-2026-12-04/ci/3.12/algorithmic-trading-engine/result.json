@@ -1,0 +1,108 @@
+{
+  "slug": "algorithmic-trading-engine",
+  "source": "898dff4847704fdab207d53be11b12ab195e3b52",
+  "python": "3.12",
+  "dirty_preview": false,
+  "checks": [
+    {
+      "name": "sync",
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--python",
+        "3.12"
+      ],
+      "exit_code": 0,
+      "seconds": 0.264
+    },
+    {
+      "name": "lint",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.051
+    },
+    {
+      "name": "format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.015
+    },
+    {
+      "name": "tests",
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q",
+        "--cov=platform_algo",
+        "--cov-report=term-missing",
+        "--cov-fail-under=90"
+      ],
+      "exit_code": 0,
+      "seconds": 0.628,
+      "passed_tests": 10,
+      "coverage": "99.05"
+    },
+    {
+      "name": "smoke",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/smoke.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.114
+    },
+    {
+      "name": "benchmark",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/benchmark.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.095
+    },
+    {
+      "name": "audit",
+      "command": [
+        "uv",
+        "run",
+        "pip-audit",
+        "--skip-editable",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.899
+    },
+    {
+      "name": "build",
+      "command": [
+        "uv",
+        "build",
+        "--out-dir",
+        "/home/runner/work/_temp/workspace-gates-3.12/algorithmic-trading-engine/build"
+      ],
+      "exit_code": 0,
+      "seconds": 0.425
+    }
+  ],
+  "passed": true
+}

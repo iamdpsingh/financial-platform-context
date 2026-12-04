@@ -1,0 +1,14 @@
+.........                                                                [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                                  Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------
+src/platform_montecarlo/__init__.py       0      0   100%
+src/platform_montecarlo/cli.py           15      0   100%
+src/platform_montecarlo/common.py        70      0   100%
+src/platform_montecarlo/engine.py        52      1    98%   42
+-------------------------------------------------------------------
+TOTAL                                   137      1    99%
+Required test coverage of 90% reached. Total coverage: 99.27%
+9 passed in 0.10s

@@ -1,0 +1,17 @@
+..............                                                           [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                               Stmts   Miss  Cover   Missing
+----------------------------------------------------------------
+src/platform_command/__init__.py       0      0   100%
+src/platform_command/cli.py           15      0   100%
+src/platform_command/common.py        70      0   100%
+src/platform_command/engine.py        76      2    97%   64, 80
+src/platform_command/runtime.py       28      0   100%
+src/platform_command/store.py         71      1    99%   81
+src/platform_command/web.py          132     18    86%   138, 145, 192-207, 211
+----------------------------------------------------------------
+TOTAL                                392     21    95%
+Required test coverage of 90% reached. Total coverage: 94.64%
+14 passed in 1.89s

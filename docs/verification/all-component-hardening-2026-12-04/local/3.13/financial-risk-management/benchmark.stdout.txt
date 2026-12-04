@@ -1,0 +1,13 @@
+{
+  "component_id": 54,
+  "operations": 100,
+  "workload": "100 deterministic synthetic example operations; stateful commands use exact idempotent replay",
+  "elapsed_ms": 3.622,
+  "budget_ms": 15000,
+  "passed": true,
+  "environment": {
+    "python": "3.13.4",
+    "system": "Darwin",
+    "architecture": "arm64"
+  }
+}

@@ -1,0 +1,17 @@
+.........                                                                [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------
+src/platform_incubator/__init__.py       0      0   100%
+src/platform_incubator/cli.py           15      0   100%
+src/platform_incubator/common.py        70      0   100%
+src/platform_incubator/engine.py        58      0   100%
+src/platform_incubator/protocol.py      51      0   100%
+src/platform_incubator/runtime.py       28      0   100%
+src/platform_incubator/store.py         71      1    99%   81
+------------------------------------------------------------------
+TOTAL                                  293      1    99%
+Required test coverage of 90% reached. Total coverage: 99.66%
+9 passed in 0.29s

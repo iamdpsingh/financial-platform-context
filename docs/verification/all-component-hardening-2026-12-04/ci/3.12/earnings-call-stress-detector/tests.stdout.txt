@@ -1,0 +1,14 @@
+.........                                                                [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------
+src/platform_acoustics/__init__.py       0      0   100%
+src/platform_acoustics/cli.py           15      0   100%
+src/platform_acoustics/common.py        70      0   100%
+src/platform_acoustics/engine.py        71      2    97%   36, 81
+------------------------------------------------------------------
+TOTAL                                  156      2    99%
+Required test coverage of 90% reached. Total coverage: 98.72%
+9 passed in 0.18s

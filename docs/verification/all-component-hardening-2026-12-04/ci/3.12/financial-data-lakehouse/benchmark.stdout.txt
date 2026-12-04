@@ -1,0 +1,13 @@
+{
+  "component_id": 70,
+  "records": 500,
+  "workload": "commit 500 facts to native Parquet and verify/read snapshot",
+  "elapsed_ms": 479.148,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "architecture": "x86_64"
+  }
+}

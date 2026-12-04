@@ -1,0 +1,54 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________ test_fill_identifier_is_bounded_for_a_maximum_length_order __________
+
+example = {'action': 'configure', 'id': 'configure-1', 'cash': '1000', 'fee_bps': '10', ...}
+tmp_path = PosixPath('/private/var/folders/z2/zm_qxq755v9c4wz2d6n3xpnw0000gn/T/pytest-of-dhruvpratapsingh/pytest-417/test_fill_identifier_is_bounde0')
+clock = ([datetime.datetime(2026, 12, 4, 12, 0, 0, 1000, tzinfo=datetime.timezone.utc)], <function clock.<locals>.<lambda> at 0x108ec6660>)
+
+    def test_fill_identifier_is_bounded_for_a_maximum_length_order(example, tmp_path, clock):
+        values, now = clock
+        service = Paper(tmp_path / "paper", now)
+        example["latency_ms"] = 0
+        service.handle(example)
+        order_id = "o" * 256
+        service.handle(
+            {
+                "action": "submit",
+                "id": "submit",
+                "order": {
+                    "id": order_id,
+                    "symbol": "SYN",
+                    "side": "buy",
+                    "quantity": 1,
+                    "limit_price": "120",
+                    "route": "simulation",
+                },
+            }
+        )
+        values[0] += timedelta(milliseconds=1)
+        receipt = service.handle(
+            {
+                "action": "tick",
+                "id": "tick",
+                "quote": {
+                    "symbol": "SYN",
+                    "bid": "100",
+                    "ask": "101",
+                    "bid_size": 1,
+                    "ask_size": 1,
+                    "timestamp": now().isoformat(),
+                    "available_at": now().isoformat(),
+                },
+            }
+        )
+        fill = receipt["result"]["fills"][0]
+        assert fill["order_id"] == order_id
+>       assert len(fill["id"]) <= 256
+E       AssertionError: assert 258 <= 256
+E        +  where 258 = len('ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo...oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo:1')
+
+tests/test_identifiers.py:44: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_identifiers.py::test_fill_identifier_is_bounded_for_a_maximum_length_order
+1 failed in 0.02s

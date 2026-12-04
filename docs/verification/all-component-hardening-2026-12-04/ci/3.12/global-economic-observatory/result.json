@@ -1,0 +1,108 @@
+{
+  "slug": "global-economic-observatory",
+  "source": "2ca3e1dcf10adc2dbb939bce00c12c0556478acd",
+  "python": "3.12",
+  "dirty_preview": false,
+  "checks": [
+    {
+      "name": "sync",
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--python",
+        "3.12"
+      ],
+      "exit_code": 0,
+      "seconds": 0.229
+    },
+    {
+      "name": "lint",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.053
+    },
+    {
+      "name": "format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.02
+    },
+    {
+      "name": "tests",
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q",
+        "--cov=platform_observatory",
+        "--cov-report=term-missing",
+        "--cov-fail-under=90"
+      ],
+      "exit_code": 0,
+      "seconds": 0.55,
+      "passed_tests": 10,
+      "coverage": "100.00"
+    },
+    {
+      "name": "smoke",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/smoke.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.085
+    },
+    {
+      "name": "benchmark",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/benchmark.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.037
+    },
+    {
+      "name": "audit",
+      "command": [
+        "uv",
+        "run",
+        "pip-audit",
+        "--skip-editable",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.966
+    },
+    {
+      "name": "build",
+      "command": [
+        "uv",
+        "build",
+        "--out-dir",
+        "/home/runner/work/_temp/workspace-gates-3.12/global-economic-observatory/build"
+      ],
+      "exit_code": 0,
+      "seconds": 0.426
+    }
+  ],
+  "passed": true
+}

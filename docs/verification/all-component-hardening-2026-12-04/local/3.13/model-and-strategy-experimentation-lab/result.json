@@ -1,0 +1,108 @@
+{
+  "slug": "model-and-strategy-experimentation-lab",
+  "source": "be35b4f96238ded4c1a4e1c1eeea49a4ae6adeb0",
+  "python": "3.13",
+  "dirty_preview": false,
+  "checks": [
+    {
+      "name": "sync",
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--python",
+        "3.13"
+      ],
+      "exit_code": 0,
+      "seconds": 0.086
+    },
+    {
+      "name": "lint",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.343
+    },
+    {
+      "name": "format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.034
+    },
+    {
+      "name": "tests",
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q",
+        "--cov=platform_lab",
+        "--cov-report=term-missing",
+        "--cov-fail-under=90"
+      ],
+      "exit_code": 0,
+      "seconds": 1.037,
+      "passed_tests": 10,
+      "coverage": "98.93"
+    },
+    {
+      "name": "smoke",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/smoke.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.465
+    },
+    {
+      "name": "benchmark",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/benchmark.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.115
+    },
+    {
+      "name": "audit",
+      "command": [
+        "uv",
+        "run",
+        "pip-audit",
+        "--skip-editable",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0,
+      "seconds": 1.885
+    },
+    {
+      "name": "build",
+      "command": [
+        "uv",
+        "build",
+        "--out-dir",
+        "/private/tmp/hardening78/workspace-final-3.13/model-and-strategy-experimentation-lab/build"
+      ],
+      "exit_code": 0,
+      "seconds": 0.597
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,2 @@
+warning: `VIRTUAL_ENV=/home/runner/work/intelligence-command-centre/intelligence-command-centre/.venv` does not match the project environment path `/home/runner/work/_temp/workspace-gates-3.12/environments/fixed-income-intelligence` and will be ignored; use `--active` to target the active environment instead
+No known vulnerabilities found

@@ -1,0 +1,108 @@
+{
+  "slug": "portfolio-management-system",
+  "source": "2bb927947976fe88e31eae28dd8de72fa12326c1",
+  "python": "3.12",
+  "dirty_preview": false,
+  "checks": [
+    {
+      "name": "sync",
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--python",
+        "3.12"
+      ],
+      "exit_code": 0,
+      "seconds": 0.053
+    },
+    {
+      "name": "lint",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.334
+    },
+    {
+      "name": "format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.026
+    },
+    {
+      "name": "tests",
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q",
+        "--cov=platform_portfolio",
+        "--cov-report=term-missing",
+        "--cov-fail-under=90"
+      ],
+      "exit_code": 0,
+      "seconds": 1.072,
+      "passed_tests": 7,
+      "coverage": "99.23"
+    },
+    {
+      "name": "smoke",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/smoke.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.537
+    },
+    {
+      "name": "benchmark",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "scripts/benchmark.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.147
+    },
+    {
+      "name": "audit",
+      "command": [
+        "uv",
+        "run",
+        "pip-audit",
+        "--skip-editable",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0,
+      "seconds": 1.467
+    },
+    {
+      "name": "build",
+      "command": [
+        "uv",
+        "build",
+        "--out-dir",
+        "/private/tmp/hardening78/workspace-final-3.12/portfolio-management-system/build"
+      ],
+      "exit_code": 0,
+      "seconds": 0.542
+    }
+  ],
+  "passed": true
+}

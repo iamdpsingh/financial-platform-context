@@ -1,0 +1,591 @@
+browser_accessibility	Set up job	﻿2026-12-04T05:57:55.1153448Z Current runner version: '2.338.2'
+browser_accessibility	Set up job	2026-12-04T05:57:55.1183049Z ##[group]Runner Image Provisioner
+browser_accessibility	Set up job	2026-12-04T05:57:55.1185229Z Hosted Compute Agent
+browser_accessibility	Set up job	2026-12-04T05:57:55.1186085Z Version: 20261111.635
+browser_accessibility	Set up job	2026-12-04T05:57:55.1186942Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+browser_accessibility	Set up job	2026-12-04T05:57:55.1187926Z Build Date: 2026-11-11T01:49:01Z
+browser_accessibility	Set up job	2026-12-04T05:57:55.1189023Z Worker ID: {dcfa3c98-e645-4717-b925-1ab2766507e6}
+browser_accessibility	Set up job	2026-12-04T05:57:55.1189855Z Region: eastus2
+browser_accessibility	Set up job	2026-12-04T05:57:55.1190587Z Cloud: Azure
+browser_accessibility	Set up job	2026-12-04T05:57:55.1191221Z ##[endgroup]
+browser_accessibility	Set up job	2026-12-04T05:57:55.1192897Z ##[group]Operating System
+browser_accessibility	Set up job	2026-12-04T05:57:55.1193804Z Ubuntu
+browser_accessibility	Set up job	2026-12-04T05:57:55.1194441Z 26.04.1
+browser_accessibility	Set up job	2026-12-04T05:57:55.1195117Z LTS
+browser_accessibility	Set up job	2026-12-04T05:57:55.1195749Z ##[endgroup]
+browser_accessibility	Set up job	2026-12-04T05:57:55.1196644Z ##[group]Runner Image
+browser_accessibility	Set up job	2026-12-04T05:57:55.1197460Z Image: ubuntu-26.04
+browser_accessibility	Set up job	2026-12-04T05:57:55.1198180Z Version: 20261129.15.1
+browser_accessibility	Set up job	2026-12-04T05:57:55.1199813Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+browser_accessibility	Set up job	2026-12-04T05:57:55.1202370Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+browser_accessibility	Set up job	2026-12-04T05:57:55.1203522Z ##[endgroup]
+browser_accessibility	Set up job	2026-12-04T05:57:55.1204760Z ##[group]GITHUB_TOKEN Permissions
+browser_accessibility	Set up job	2026-12-04T05:57:55.1207203Z Contents: read
+browser_accessibility	Set up job	2026-12-04T05:57:55.1208041Z Metadata: read
+browser_accessibility	Set up job	2026-12-04T05:57:55.1208951Z ##[endgroup]
+browser_accessibility	Set up job	2026-12-04T05:57:55.1211644Z Secret source: Actions
+browser_accessibility	Set up job	2026-12-04T05:57:55.1212904Z Cache mode: write
+browser_accessibility	Set up job	2026-12-04T05:57:55.1214174Z Prepare workflow directory
+browser_accessibility	Set up job	2026-12-04T05:57:55.1658625Z Prepare all required actions
+browser_accessibility	Set up job	2026-12-04T05:57:55.1739118Z Getting action download info
+browser_accessibility	Set up job	2026-12-04T05:57:55.3575663Z Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+browser_accessibility	Set up job	2026-12-04T05:57:55.5406355Z Download action repository 'astral-sh/setup-uv@v10.4.1' (SHA:2a39bcff78b189a5800d31cfcf0205c7a3e8381e)
+browser_accessibility	Set up job	2026-12-04T05:57:55.7877107Z Download action repository 'actions/setup-node@v7.2.0' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+browser_accessibility	Set up job	2026-12-04T05:57:56.0690750Z Complete job name: browser_accessibility
+browser_accessibility	Run actions/checkout@v7.0.1	﻿2026-12-04T05:57:56.1389897Z ##[group]Run actions/checkout@v7.0.1
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1390631Z with:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1391054Z   repository: iamdpsingh/intelligence-command-centre
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1394095Z   token: ***
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1394448Z   ssh-strict: true
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1394800Z   ssh-user: git
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1395154Z   persist-credentials: true
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1395541Z   clean: true
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1395905Z   sparse-checkout-cone-mode: true
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1396319Z   fetch-depth: 1
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1396672Z   fetch-tags: false
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1397031Z   show-progress: true
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1397386Z   lfs: false
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1397714Z   submodules: false
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1398067Z   set-safe-directory: true
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1398464Z   allow-unsafe-pr-checkout: false
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1399178Z env:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1399510Z   UV_PYTHON: 3.12
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.1399884Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9357251Z Syncing repository: iamdpsingh/intelligence-command-centre
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9360299Z ##[group]Getting Git version info
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9361690Z Working directory is '/home/runner/work/intelligence-command-centre/intelligence-command-centre'
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9363715Z [command]/usr/bin/git version
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9364507Z git version 2.56.1
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9380673Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9390532Z Temporarily overriding HOME='/home/runner/work/_temp/a47f8239-5d60-41b2-a1fa-3037104ffccf' before making global git config changes
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9392877Z Adding repository directory to the temporary git global config as a safe directory
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9396253Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/intelligence-command-centre/intelligence-command-centre
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9446264Z Deleting the contents of '/home/runner/work/intelligence-command-centre/intelligence-command-centre'
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9449264Z ##[group]Determining repository object format
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9450864Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9452057Z ##[group]Initializing the repository
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9454600Z [command]/usr/bin/git init /home/runner/work/intelligence-command-centre/intelligence-command-centre
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9539296Z hint: Using 'master' as the name for the initial branch. This default branch name
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9540341Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9541196Z hint: to use in all of your new repositories, which will suppress this warning,
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9541831Z hint: call:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9542192Z hint:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9542660Z hint: 	git config --global init.defaultBranch <name>
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9543198Z hint:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9543704Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9544496Z hint: 'development'. The just-created branch can be renamed via this command:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9545190Z hint:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9545557Z hint: 	git branch -m <name>
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9545981Z hint:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9546519Z hint: Disable this message with "git config set advice.defaultBranchName false"
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9555501Z Initialized empty Git repository in /home/runner/work/intelligence-command-centre/intelligence-command-centre/.git/
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:56.9566086Z [command]/usr/bin/git remote add origin https://github.com/iamdpsingh/intelligence-command-centre
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1253920Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1255268Z ##[group]Disabling automatic garbage collection
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1258523Z [command]/usr/bin/git config --local gc.auto 0
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1295245Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1296850Z ##[group]Setting up auth
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1298318Z Removing SSH command configuration
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1300123Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1329598Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1687691Z Removing HTTP extra header
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1693185Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1721979Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1949453Z Removing includeIf entries pointing to credentials config files
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1952693Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.1981743Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2215744Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2249580Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git.path /home/runner/work/_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2276484Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2305807Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2333729Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2358492Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2359655Z ##[group]Fetching the repository
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.2363762Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f1197a84d018e1b65703697ed6ee7cb9ad223b87:refs/remotes/origin/main
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5052307Z From https://github.com/iamdpsingh/intelligence-command-centre
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5053601Z  * [new ref]         f1197a84d018e1b65703697ed6ee7cb9ad223b87 -> origin/main
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5059900Z [command]/usr/bin/git branch --list --remote origin/main
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5082772Z   origin/main
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5089312Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5110678Z f1197a84d018e1b65703697ed6ee7cb9ad223b87
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5114931Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5116121Z ##[group]Determining the checkout info
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5117529Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5118528Z [command]/usr/bin/git sparse-checkout disable
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5165482Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5195073Z ##[group]Checking out the ref
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5197422Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5308954Z Switched to a new branch 'main'
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5312769Z branch 'main' set up to track 'origin/main'.
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5318045Z ##[endgroup]
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5353921Z [command]/usr/bin/git log -1 --format=%H
+browser_accessibility	Run actions/checkout@v7.0.1	2026-12-04T05:57:57.5376165Z f1197a84d018e1b65703697ed6ee7cb9ad223b87
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	﻿2026-12-04T05:57:57.5826640Z ##[group]Run astral-sh/setup-uv@v10.4.1
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5827647Z with:
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5828361Z   python-version: 3.12
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5829345Z   activate-environment: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5830247Z   no-project: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5831657Z   working-directory: /home/runner/work/intelligence-command-centre/intelligence-command-centre
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5833349Z   require-checksums: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5840789Z   github-token: ***
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5841582Z   enable-cache: auto
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5843475Z   cache-dependency-glob: **/*requirements*.txt
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	**/*requirements*.in
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	**/*constraints*.txt
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	**/*constraints*.in
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	**/pyproject.toml
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	**/uv.lock
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	**/*.py.lock
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5845580Z   restore-cache: true
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5846373Z   save-cache: auto
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5847133Z   prune-cache: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5847915Z   cache-python: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5848828Z   ignore-nothing-to-cache: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5849896Z   ignore-empty-workdir: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5850861Z   download-from-astral-mirror: true
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5852245Z   add-problem-matchers: true
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5853242Z   quiet: false
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5854013Z   resolution-strategy: highest
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5854911Z env:
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5855745Z   UV_PYTHON: 3.12
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.5856500Z ##[endgroup]
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.7230982Z Trying to find version for uv in: /home/runner/work/intelligence-command-centre/intelligence-command-centre/uv.toml
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.7235281Z Could not find file: /home/runner/work/intelligence-command-centre/intelligence-command-centre/uv.toml
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.7239951Z Trying to find version for uv in: /home/runner/work/intelligence-command-centre/intelligence-command-centre/pyproject.toml
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.7243963Z Could not determine uv version from uv.toml or pyproject.toml. Falling back to latest.
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.7248601Z Fetching manifest data from https://releases.astral.sh/github/versions/main/v1/uv.ndjson ...
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.8031318Z Downloading uv from "https://releases.astral.sh/github/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz" ...
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:57.9591077Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/a38c93f2-d59f-4619-9788-1b3c0705000e -f /home/runner/work/_temp/00f08853-bdf3-415c-b8e7-34613958bbe1
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2589888Z Added /home/runner/.local/bin to the path
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2591208Z Added /opt/hostedtoolcache/uv/0.13.12/x86_64 to the path
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2591909Z Set UV_PYTHON_INSTALL_DIR to /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2592605Z Added /home/runner/work/_temp/uv-python-dir to the path
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2593165Z Set UV_PYTHON to 3.12
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2608243Z Set UV_CACHE_DIR to /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2609155Z Successfully installed uv version 0.13.12
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.2613435Z Searching files using cache dependency glob: /home/runner/work/intelligence-command-centre/intelligence-command-centre/**/*requirements*.txt,/home/runner/work/intelligence-command-centre/intelligence-command-centre/**/*requirements*.in,/home/runner/work/intelligence-command-centre/intelligence-command-centre/**/*constraints*.txt,/home/runner/work/intelligence-command-centre/intelligence-command-centre/**/*constraints*.in,/home/runner/work/intelligence-command-centre/intelligence-command-centre/**/pyproject.toml,/home/runner/work/intelligence-command-centre/intelligence-command-centre/**/uv.lock,/home/runner/work/intelligence-command-centre/intelligence-command-centre/**/*.py.lock
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.3378455Z /home/runner/work/intelligence-command-centre/intelligence-command-centre/pyproject.toml
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.3412245Z /home/runner/work/intelligence-command-centre/intelligence-command-centre/uv.lock
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.3418880Z Found 2 files to hash.
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.3483478Z Trying to restore cache from GitHub Actions cache with key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-26.04-3.12-0e603267626932020299ebcc15570344b2f9258019ad72691e013dc7540a8b41
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.4105600Z Cache hit for: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-26.04-3.12-0e603267626932020299ebcc15570344b2f9258019ad72691e013dc7540a8b41
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.5744690Z Received 16815108 of 16815108 (100.0%), 127.3 MBs/sec
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.5745415Z Cache Size: ~16 MB (16815108 B)
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.5765430Z [command]/usr/bin/tar -xf /home/runner/work/_temp/c4d0d00e-d949-43ac-bd70-12436cdc591b/cache.tzst -P -C /home/runner/work/intelligence-command-centre/intelligence-command-centre --use-compress-program unzstd
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.6933576Z Cache restored successfully
+browser_accessibility	Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:57:58.6944747Z cache restored from GitHub Actions cache with key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-26.04-3.12-0e603267626932020299ebcc15570344b2f9258019ad72691e013dc7540a8b41
+browser_accessibility	Run actions/setup-node@v7.2.0	﻿2026-12-04T05:57:58.8159347Z ##[group]Run actions/setup-node@v7.2.0
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8159684Z with:
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8159899Z   node-version: 24
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8160131Z   check-latest: false
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8160351Z   allow-alpha: false
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8162249Z   token: ***
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8162476Z   package-manager-cache: true
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8162732Z env:
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8162929Z   UV_PYTHON: 3.12
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8163198Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8163569Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.8163874Z ##[endgroup]
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.9187750Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:58.9685086Z ##[group]Environment details
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:59.2627268Z node: v24.22.3
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:59.2627623Z npm: 11.19.1
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:59.2627906Z yarn: 1.22.22
+browser_accessibility	Run actions/setup-node@v7.2.0	2026-12-04T05:57:59.2628579Z ##[endgroup]
+browser_accessibility	Run uv sync --locked	﻿2026-12-04T05:57:59.2755385Z ##[group]Run uv sync --locked
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.2755684Z [36;1muv sync --locked[0m
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.2792274Z shell: /usr/bin/bash -e {0}
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.2792519Z env:
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.2792703Z   UV_PYTHON: 3.12
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.2792955Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.2793280Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.2793533Z ##[endgroup]
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.3786237Z Downloading cpython-3.12.16-linux-x86_64-gnu (download) (33.2MiB)
+browser_accessibility	Run uv sync --locked	2026-12-04T05:57:59.8710235Z  Downloaded cpython-3.12.16-linux-x86_64-gnu (download)
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.0248366Z Using CPython 3.12.16
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.0257807Z Creating virtual environment at: .venv
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.0263867Z Resolved 37 packages in 0.80ms
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.0892616Z    Building financial-platform-command @ file:///home/runner/work/intelligence-command-centre/intelligence-command-centre
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.7425956Z       Built financial-platform-command @ file:///home/runner/work/intelligence-command-centre/intelligence-command-centre
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.7438182Z Prepared 1 package in 715ms
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9292313Z Installed 36 packages in 185ms
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9292745Z  + boolean-py==5.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9293038Z  + cachecontrol==0.15.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9293252Z  + certifi==2026.11.20
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9307576Z  + charset-normalizer==3.5.3
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9312178Z  + coverage==7.18.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9312575Z  + cyclonedx-python-lib==11.14.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9312924Z  + defusedxml==0.7.1
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9313248Z  + filelock==4.3.2
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9313937Z  + financial-platform-command==0.1.0 (from file:///home/runner/work/intelligence-command-centre/intelligence-command-centre)
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9314401Z  + idna==3.21
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9314582Z  + iniconfig==2.3.1
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9315141Z  + license-expression==30.4.4
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9315477Z  + markdown-it-py==4.3.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9315782Z  + mdurl==0.1.2
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9316106Z  + msgpack==1.2.4
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9316426Z  + packageurl-python==0.17.6
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9316755Z  + packaging==26.4
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9317045Z  + pip==26.3
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9317314Z  + pip-api==0.0.35
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9317592Z  + pip-audit==2.10.1
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9317935Z  + pip-requirements-parser==32.0.1
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9318353Z  + platformdirs==4.14.9
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9318651Z  + pluggy==1.7.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9319206Z  + py-serializable==2.2.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9319549Z  + pygments==2.21.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9319842Z  + pyparsing==3.3.3
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9320119Z  + pytest==9.2.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9320405Z  + pytest-cov==7.1.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9320689Z  + requests==2.34.2
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9320959Z  + rich==15.0.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9321225Z  + ruff==0.17.6
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9321518Z  + sortedcontainers==2.4.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9321830Z  + tomli==2.5.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9322126Z  + tomli-w==1.2.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9322430Z  + typing-extensions==4.16.0
+browser_accessibility	Run uv sync --locked	2026-12-04T05:58:00.9322756Z  + urllib3==2.8.0
+browser_accessibility	Run npm ci	﻿2026-12-04T05:58:00.9425218Z ##[group]Run npm ci
+browser_accessibility	Run npm ci	2026-12-04T05:58:00.9425446Z [36;1mnpm ci[0m
+browser_accessibility	Run npm ci	2026-12-04T05:58:00.9455979Z shell: /usr/bin/bash -e {0}
+browser_accessibility	Run npm ci	2026-12-04T05:58:00.9456201Z env:
+browser_accessibility	Run npm ci	2026-12-04T05:58:00.9456367Z   UV_PYTHON: 3.12
+browser_accessibility	Run npm ci	2026-12-04T05:58:00.9456612Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Run npm ci	2026-12-04T05:58:00.9456933Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Run npm ci	2026-12-04T05:58:00.9457180Z ##[endgroup]
+browser_accessibility	Run npm ci	2026-12-04T05:58:01.6699323Z
+browser_accessibility	Run npm ci	2026-12-04T05:58:01.6700093Z added 4 packages, and audited 5 packages in 677ms
+browser_accessibility	Run npm ci	2026-12-04T05:58:01.6705985Z
+browser_accessibility	Run npm ci	2026-12-04T05:58:01.6706292Z found 0 vulnerabilities
+browser_accessibility	Run npm audit --audit-level=low	﻿2026-12-04T05:58:01.7059584Z ##[group]Run npm audit --audit-level=low
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:01.7059998Z [36;1mnpm audit --audit-level=low[0m
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:01.7090506Z shell: /usr/bin/bash -e {0}
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:01.7090739Z env:
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:01.7090911Z   UV_PYTHON: 3.12
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:01.7091161Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:01.7091477Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:01.7091727Z ##[endgroup]
+browser_accessibility	Run npm audit --audit-level=low	2026-12-04T05:58:02.0359361Z found 0 vulnerabilities
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	﻿2026-12-04T05:58:02.0466280Z ##[group]Run if [ -f /etc/apt/apt-mirrors.txt ]; then
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0466633Z [36;1mif [ -f /etc/apt/apt-mirrors.txt ]; then[0m
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0467139Z [36;1m  sudo sed -i 's|http://azure.archive.ubuntu.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' /etc/apt/apt-mirrors.txt[0m
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0467717Z [36;1mfi[0m
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0498483Z shell: /usr/bin/bash -e {0}
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0498948Z env:
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0499132Z   UV_PYTHON: 3.12
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0499386Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0499707Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Use Ubuntu HTTPS archive for browser dependencies	2026-12-04T05:58:02.0499954Z ##[endgroup]
+browser_accessibility	Run npx playwright install --with-deps chromium	﻿2026-12-04T05:58:02.0652938Z ##[group]Run npx playwright install --with-deps chromium
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.0653274Z [36;1mnpx playwright install --with-deps chromium[0m
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.0678445Z shell: /usr/bin/bash -e {0}
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.0678790Z env:
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.0678956Z   UV_PYTHON: 3.12
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.0679198Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.0679515Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.0679761Z ##[endgroup]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.6637776Z Installing dependencies...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.6752012Z Switching to root user to install dependencies...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.7702007Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [139 B]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.7870310Z Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.8155389Z Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [197 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.8325809Z Get:8 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [182 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.9458977Z Hit:2 https://archive.ubuntu.com/ubuntu resolute InRelease
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:02.9654757Z Get:3 https://archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.0356759Z Get:4 https://archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.0646490Z Get:5 https://archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.0930473Z Get:9 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [939 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.1582970Z Get:10 https://archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [209 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.1785963Z Get:11 https://archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [438 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.2030511Z Get:12 https://archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [141 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.2221960Z Get:13 https://archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [662 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.2492829Z Get:14 https://archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [136 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.2697426Z Get:15 https://archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [29.7 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.2882995Z Get:16 https://archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [4468 B]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.3063117Z Get:17 https://archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [780 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.3344561Z Get:18 https://archive.ubuntu.com/ubuntu resolute-security/main Translation-en [170 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.4120305Z Get:19 https://archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [250 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.4326269Z Get:20 https://archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [83.9 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.4513494Z Get:21 https://archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [647 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.4800789Z Get:22 https://archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [134 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.4989372Z Get:23 https://archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [28.7 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:03.5172401Z Get:24 https://archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [4024 B]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.1985194Z Fetched 5452 kB in 1s (7056 kB/s)
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.7379886Z Reading package lists...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.7602089Z Reading package lists...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9103707Z Building dependency tree...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9109712Z Reading state information...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9408158Z libatk-bridge2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9409044Z libatk-bridge2.0-0t64 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9409427Z libatk1.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9409760Z libatk1.0-0t64 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9410120Z libatspi2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9410997Z libatspi2.0-0t64 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9411302Z libcairo2 is already the newest version (1.18.4-3).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9411594Z libcairo2 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9411938Z libcups2t64 is already the newest version (2.4.16-1ubuntu1.3).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9412257Z libcups2t64 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9412579Z libdbus-1-3 is already the newest version (1.16.2-2ubuntu4).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9412904Z libdbus-1-3 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9413250Z libglib2.0-0t64 is already the newest version (2.88.0-1ubuntu0.1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9413576Z libglib2.0-0t64 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9413915Z libnspr4 is already the newest version (2:4.38.2-1ubuntu1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9414221Z libnspr4 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9414525Z libnss3 is already the newest version (2:3.120-1ubuntu2.2).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9414825Z libnss3 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9415128Z libpango-1.0-0 is already the newest version (1.57.0-1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9415433Z libpango-1.0-0 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9415760Z libx11-6 is already the newest version (2:1.8.13-1ubuntu0.1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9416058Z libx11-6 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9416350Z libxcb1 is already the newest version (1.17.0-2ubuntu1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9416630Z libxcb1 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9416960Z libxcomposite1 is already the newest version (1:0.4.6-1build1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9417290Z libxcomposite1 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9417601Z libxdamage1 is already the newest version (1:1.1.7-1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9417902Z libxdamage1 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9418209Z libxext6 is already the newest version (2:1.3.4-1build3).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9418493Z libxext6 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9419003Z libxfixes3 is already the newest version (1:6.0.0-2build2).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9419314Z libxfixes3 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9419614Z libxkbcommon0 is already the newest version (1.13.1-1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9419911Z libxkbcommon0 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9420220Z libxrandr2 is already the newest version (2:1.5.4-1build1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9420507Z libxrandr2 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9420816Z xvfb is already the newest version (2:21.1.22-1ubuntu1.3).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9421204Z fonts-noto-color-emoji is already the newest version (2.051-1build1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9421610Z libfontconfig1 is already the newest version (2.17.1-3ubuntu1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9421934Z libfontconfig1 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9422277Z libfreetype6 is already the newest version (2.14.2+dfsg-1ubuntu0.2).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9422606Z libfreetype6 set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9422953Z fonts-liberation is already the newest version (1:2.1.5-3build1).
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9423292Z fonts-liberation set to manually installed.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:06.9907655Z Solving dependencies...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0647987Z The following additional packages will be installed:
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0648886Z   libasound2-data libdrm-amdgpu1 libdrm-common libdrm-intel1 libgl1-mesa-dri
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0654357Z   libglx-mesa0 mesa-libgallium xfonts-encodings xfonts-utils
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0658762Z Recommended packages:
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0871340Z   fonts-ipafont-mincho fonts-tlwg-loma
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0871879Z The following NEW packages will be installed:
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0872587Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0875654Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0876123Z   xfonts-utils
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0878315Z The following packages will be upgraded:
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0879011Z   libasound2-data libasound2t64 libdrm-amdgpu1 libdrm-common libdrm-intel1
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.0882188Z   libdrm2 libgbm1 libgl1-mesa-dri libglx-mesa0 mesa-libgallium
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.1054812Z 10 upgraded, 9 newly installed, 0 to remove and 52 not upgraded.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.1055385Z Need to get 35.1 MB of archives.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.1055785Z After this operation, 84.5 MB of additional disk space will be used.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.1056186Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [139 B]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:07.6415509Z Get:2 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:08.6059379Z Get:3 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-common all 2.4.134-3~ubuntu0.26.04.1 [8438 B]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:08.7293635Z Get:4 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm2 amd64 2.4.134-3~ubuntu0.26.04.1 [41.1 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:08.8395347Z Get:5 https://archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:09.1378337Z Get:6 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:09.2447829Z Get:7 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:09.4614165Z Get:8 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:09.8091934Z Get:9 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2t64 amd64 1.2.15.3-1ubuntu1.3 [418 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:09.9197428Z Get:10 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2-data all 1.2.15.3-1ubuntu1.3 [19.9 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:10.0259517Z Get:11 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-amdgpu1 amd64 2.4.134-3~ubuntu0.26.04.1 [23.6 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:10.1324045Z Get:12 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libdrm-intel1 amd64 2.4.134-3~ubuntu0.26.04.1 [67.5 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:10.2393036Z Get:13 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgl1-mesa-dri amd64 26.2.4-1ubuntu1~26.04.1 [31.5 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:10.3454262Z Get:14 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libglx-mesa0 amd64 26.2.4-1ubuntu1~26.04.1 [127 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:10.4522700Z Get:15 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgbm1 amd64 26.2.4-1ubuntu1~26.04.1 [50.4 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:10.5585763Z Get:16 https://archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 mesa-libgallium amd64 26.2.4-1ubuntu1~26.04.1 [12.4 MB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:11.1043167Z Get:17 https://archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:11.2173643Z Get:18 https://archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:11.3241062Z Get:19 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:11.5800765Z Get:20 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:11.9831081Z Fetched 35.1 MB in 4s (7817 kB/s)
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.0217948Z Selecting previously unselected package fonts-ipafont-gothic.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1111546Z (Reading database ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1111929Z (Reading database ... 5%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1112202Z (Reading database ... 10%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1112416Z (Reading database ... 15%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1112632Z (Reading database ... 20%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1113193Z (Reading database ... 25%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1113476Z (Reading database ... 30%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1113675Z (Reading database ... 35%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1113875Z (Reading database ... 40%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1114081Z (Reading database ... 45%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1114274Z (Reading database ... 50%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1281084Z (Reading database ... 55%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1618301Z (Reading database ... 60%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.1785715Z (Reading database ... 65%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.2170672Z (Reading database ... 70%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.2477279Z (Reading database ... 75%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.4059197Z (Reading database ... 80%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.7545468Z (Reading database ... 85%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:12.9132878Z (Reading database ... 90%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.0973406Z (Reading database ... 95%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.0973826Z (Reading database ... 100%
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.0974191Z (Reading database ... 214387 files and directories currently installed.)
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.1014206Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.1150604Z Unpacking fonts-ipafont-gothic (00303-23ubuntu1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.2256535Z Preparing to unpack .../01-libdrm-common_2.4.134-3~ubuntu0.26.04.1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.2274322Z Unpacking libdrm-common (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.2722057Z Preparing to unpack .../02-libdrm2_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.2750054Z Unpacking libdrm2:amd64 (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.2947627Z Selecting previously unselected package fonts-freefont-ttf.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.3060742Z Preparing to unpack .../03-fonts-freefont-ttf_20211204+svn4273-4build1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.3067898Z Unpacking fonts-freefont-ttf (20211204+svn4273-4build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.3976077Z Selecting previously unselected package fonts-tlwg-loma-otf.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.4094165Z Preparing to unpack .../04-fonts-tlwg-loma-otf_1%3a0.7.3-1build1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.4259242Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.4445902Z Selecting previously unselected package fonts-unifont.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.4558935Z Preparing to unpack .../05-fonts-unifont_1%3a16.0.04-1build1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.6715344Z Unpacking fonts-unifont (1:16.0.04-1build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.8774474Z Selecting previously unselected package fonts-wqy-zenhei.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.8896163Z Preparing to unpack .../06-fonts-wqy-zenhei_0.9.45-8build1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:13.9016198Z Unpacking fonts-wqy-zenhei (0.9.45-8build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.0772049Z Preparing to unpack .../07-libasound2t64_1.2.15.3-1ubuntu1.3_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.0796913Z Unpacking libasound2t64:amd64 (1.2.15.3-1ubuntu1.3) over (1.2.15.3-1ubuntu1.2) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.1191304Z Preparing to unpack .../08-libasound2-data_1.2.15.3-1ubuntu1.3_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.1209564Z Unpacking libasound2-data (1.2.15.3-1ubuntu1.3) over (1.2.15.3-1ubuntu1.2) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.1708870Z Preparing to unpack .../09-libdrm-amdgpu1_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.1728352Z Unpacking libdrm-amdgpu1:amd64 (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.3726303Z Preparing to unpack .../10-libdrm-intel1_2.4.134-3~ubuntu0.26.04.1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.3748461Z Unpacking libdrm-intel1:amd64 (2.4.134-3~ubuntu0.26.04.1) over (2.4.131-1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.4095411Z Preparing to unpack .../11-libgl1-mesa-dri_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.4262345Z Unpacking libgl1-mesa-dri:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.4728033Z Preparing to unpack .../12-libglx-mesa0_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.4747288Z Unpacking libglx-mesa0:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.5281878Z Preparing to unpack .../13-libgbm1_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.5301329Z Unpacking libgbm1:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.5632581Z Preparing to unpack .../14-mesa-libgallium_26.2.4-1ubuntu1~26.04.1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:14.5732251Z Unpacking mesa-libgallium:amd64 (26.2.4-1ubuntu1~26.04.1) over (26.0.8-1ubuntu0.3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.1568267Z Selecting previously unselected package xfonts-encodings.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.1690703Z Preparing to unpack .../15-xfonts-encodings_1%3a1.0.5-0ubuntu3_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.1696950Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.1954859Z Selecting previously unselected package xfonts-utils.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2070668Z Preparing to unpack .../16-xfonts-utils_1%3a7.7+7build1_amd64v3.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2077000Z Unpacking xfonts-utils (1:7.7+7build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2353754Z Selecting previously unselected package xfonts-cyrillic.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2468581Z Preparing to unpack .../17-xfonts-cyrillic_1%3a1.0.5+nmu1build1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2475186Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2744429Z Selecting previously unselected package xfonts-scalable.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2858526Z Preparing to unpack .../18-xfonts-scalable_1%3a1.0.3-1.3build1_all.deb ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.2865619Z Unpacking xfonts-scalable (1:1.0.3-1.3build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3567852Z Setting up fonts-wqy-zenhei (0.9.45-8build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3702772Z Setting up fonts-freefont-ttf (20211204+svn4273-4build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3719328Z Setting up libasound2-data (1.2.15.3-1ubuntu1.3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3736678Z Setting up libasound2t64:amd64 (1.2.15.3-1ubuntu1.3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3754187Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3771566Z Setting up xfonts-encodings (1:1.0.5-0ubuntu3) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3788455Z Setting up fonts-ipafont-gothic (00303-23ubuntu1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3843779Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3857300Z Setting up libdrm-common (2.4.134-3~ubuntu0.26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3873336Z Setting up fonts-unifont (1:16.0.04-1build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3890424Z Setting up xfonts-utils (1:7.7+7build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3940280Z Setting up libdrm2:amd64 (2.4.134-3~ubuntu0.26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.3958526Z Setting up xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.4326583Z Setting up xfonts-scalable (1:1.0.3-1.3build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.4834996Z Setting up libdrm-amdgpu1:amd64 (2.4.134-3~ubuntu0.26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.4852987Z Setting up libdrm-intel1:amd64 (2.4.134-3~ubuntu0.26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.4868914Z Setting up mesa-libgallium:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.4885891Z Setting up libgbm1:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.4902344Z Setting up libgl1-mesa-dri:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.4978458Z Setting up libglx-mesa0:amd64 (26.2.4-1ubuntu1~26.04.1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.5006489Z Processing triggers for man-db (2.13.1-1build1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.5025432Z Not building database; man-db/auto-update is not 'true'.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.5037062Z Processing triggers for fontconfig (2.17.1-3ubuntu1) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:15.5655812Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4045507Z
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4046180Z Running kernel seems to be up-to-date.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4046502Z
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4127852Z Restarting services...
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4128109Z
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4128428Z Service restarts being deferred:
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4129854Z  systemctl restart hosted-compute-agent.service
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4130141Z
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4131177Z No containers need to be restarted.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4131413Z
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4131626Z No user sessions are running outdated binaries.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4132220Z
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:16.4132560Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.1489870Z Downloading Chrome for Testing 159.0.8154.6 (playwright chromium v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-linux64.zip
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.4550592Z |                                                                                |   0% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.5729709Z |■■■■■■■■                                                                        |  10% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.6536454Z |■■■■■■■■■■■■■■■■                                                                |  20% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.7021429Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.7571263Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.8379804Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.8900659Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:17.9553608Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:18.0352915Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:18.0898873Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:18.1609500Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 199.3 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.5444696Z Chrome for Testing 159.0.8154.6 (playwright chromium v1255) downloaded to /home/runner/.cache/ms-playwright/chromium-1255
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.5448626Z Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8291784Z |                                                                                |   0% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8392249Z |■■■■■■■■                                                                        |  10% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8447627Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8478823Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8502706Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8520187Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8535423Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8548310Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8583958Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8608207Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.8625092Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.9070345Z FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:20.9072556Z Downloading Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) from https://cdn.playwright.dev/builds/cft/159.0.8154.6/linux64/chrome-headless-shell-linux64.zip
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.2086681Z |                                                                                |   0% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.3003507Z |■■■■■■■■                                                                        |  10% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.3584940Z |■■■■■■■■■■■■■■■■                                                                |  20% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.4160699Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.4533042Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.4954063Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.5220695Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.5516593Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.5896153Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.6155695Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:21.6555460Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 125.7 MiB
+browser_accessibility	Run npx playwright install --with-deps chromium	2026-12-04T05:58:23.4837349Z Chrome Headless Shell 159.0.8154.6 (playwright chromium-headless-shell v1255) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1255
+browser_accessibility	Run uv run python scripts/browser_qa.py	﻿2026-12-04T05:58:23.5199784Z ##[group]Run uv run python scripts/browser_qa.py
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:23.5200300Z [36;1muv run python scripts/browser_qa.py[0m
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:23.5237032Z shell: /usr/bin/bash -e {0}
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:23.5237259Z env:
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:23.5237427Z   UV_PYTHON: 3.12
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:23.5237681Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:23.5238016Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:23.5238274Z ##[endgroup]
+browser_accessibility	Run uv run python scripts/browser_qa.py	2026-12-04T05:58:27.4272198Z {"browser":"159.0.8154.6","fixtures":"Original synthetic UI data; no credentials in report","viewports":[{"label":"desktop","width":1440,"height":1000,"axe_violations":0,"axe_incomplete":0,"keyboard_skip_details_region_scroll":"passed","viewport_overflow":false,"script_errors":[]},{"label":"mobile","width":390,"height":844,"axe_violations":0,"axe_incomplete":0,"keyboard_skip_details_region_scroll":"passed","viewport_overflow":false,"script_errors":[]}],"enforced_csp_render":"passed","limitations":"Axe and keyboard/browser checks do not replace disabled-user or screen-reader testing. CSP bypass was used only to inject axe, with a separate enforced-CSP rendering check."}
+browser_accessibility	Post Run actions/setup-node@v7.2.0	﻿2026-12-04T05:58:27.9001685Z Post job cleanup.
+browser_accessibility	Post Run astral-sh/setup-uv@v10.4.1	﻿2026-12-04T05:58:28.0082695Z Post job cleanup.
+browser_accessibility	Post Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:58:28.1035590Z UV_CACHE_DIR is already set to /home/runner/work/_temp/setup-uv-cache
+browser_accessibility	Post Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:58:28.1039267Z UV_PYTHON_INSTALL_DIR is already set to /home/runner/work/_temp/uv-python-dir
+browser_accessibility	Post Run astral-sh/setup-uv@v10.4.1	2026-12-04T05:58:28.1041458Z Cache hit occurred on key setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-26.04-3.12-0e603267626932020299ebcc15570344b2f9258019ad72691e013dc7540a8b41, not saving cache.
+browser_accessibility	Post Run actions/checkout@v7.0.1	﻿2026-12-04T05:58:28.2180181Z Post job cleanup.
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.2905868Z [command]/usr/bin/git version
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.2949078Z git version 2.56.1
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.2977290Z Temporarily overriding HOME='/home/runner/work/_temp/76e2b881-27b1-4473-b87b-6713c6ba35c6' before making global git config changes
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.2978466Z Adding repository directory to the temporary git global config as a safe directory
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.2982205Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/intelligence-command-centre/intelligence-command-centre
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3014791Z Removing SSH command configuration
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3020321Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3053668Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3340201Z Removing HTTP extra header
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3345308Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3380383Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3642314Z Removing includeIf entries pointing to credentials config files
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3649306Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3672879Z includeif.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3673631Z includeif.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git/worktrees/*.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3674123Z includeif.gitdir:/github/workspace/.git.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3674462Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3680155Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3700779Z /home/runner/work/_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3709747Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-d448ab7c\-61ec\-498e\-86dc\-5f30ab397945\.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3741941Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git/worktrees/*.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3763056Z /home/runner/work/_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3772099Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/intelligence-command-centre/intelligence-command-centre/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-d448ab7c\-61ec\-498e\-86dc\-5f30ab397945\.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3802135Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3822651Z /github/runner_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3829270Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-d448ab7c\-61ec\-498e\-86dc\-5f30ab397945\.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3859311Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3879555Z /github/runner_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3886127Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-d448ab7c\-61ec\-498e\-86dc\-5f30ab397945\.config
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.3915127Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+browser_accessibility	Post Run actions/checkout@v7.0.1	2026-12-04T05:58:28.4154902Z Removing credentials config '/home/runner/work/_temp/git-credentials-d448ab7c-61ec-498e-86dc-5f30ab397945.config'
+browser_accessibility	Complete job	﻿2026-12-04T05:58:28.4300384Z Cleaning up orphan processes

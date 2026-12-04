@@ -1,0 +1,12 @@
+{
+  "id": 45,
+  "original_sha": "5ee3ca25aa28d7d34a81aa2440242ad2be4d8e2d",
+  "command": [
+    "/tmp/hardening78/venvs/3.12/execution-management-system/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_identifiers.py"
+  ],
+  "exit_code": 1
+}

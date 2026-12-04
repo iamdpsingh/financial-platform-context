@@ -1,0 +1,4 @@
+warning: `VIRTUAL_ENV=/home/runner/work/intelligence-command-centre/intelligence-command-centre/.venv` does not match the project environment path `/home/runner/work/_temp/workspace-gates-3.13/environments/automated-risk-enforcement` and will be ignored; use `--active` to target the active environment instead
+/home/runner/work/_temp/uv-python-dir/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/ast.py:50: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7e09bd977e20>
+  return compile(source, filename, mode, flags,
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

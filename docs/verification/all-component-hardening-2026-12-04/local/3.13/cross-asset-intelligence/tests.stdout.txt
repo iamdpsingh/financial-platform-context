@@ -1,0 +1,14 @@
+....                                                                     [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.4-final-0 _______________
+
+Name                                  Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------
+src/platform_crossasset/__init__.py       0      0   100%
+src/platform_crossasset/cli.py           15      0   100%
+src/platform_crossasset/common.py        70      0   100%
+src/platform_crossasset/engine.py        55      0   100%
+-------------------------------------------------------------------
+TOTAL                                   140      0   100%
+Required test coverage of 90% reached. Total coverage: 100.00%
+4 passed in 0.05s

@@ -70,22 +70,22 @@ As of 2026-12-04 (Asia/Kolkata): **78/78 documented local v0.1 scopes completed;
 | 63 | [Stress Testing Engine](https://github.com/iamdpsingh/stress-testing-engine) | 20 | 99.02% |
 | 55 | [Systemic Risk Intelligence](https://github.com/iamdpsingh/systemic-risk-intelligence) | 21 | 100.00% |
 | 67 | [Model and Strategy Experimentation Lab](https://github.com/iamdpsingh/model-and-strategy-experimentation-lab) | 10 | 98.93% |
-| 39 | [Strategy Registry](https://github.com/iamdpsingh/strategy-registry) | 10 | 99.38% |
+| 39 | [Strategy Registry](https://github.com/iamdpsingh/strategy-registry) | 13 | 99.42% |
 | 33 | [Strategy Scout](https://github.com/iamdpsingh/strategy-scout) | 6 | 100.00% |
 | 34 | [Strategy Designer](https://github.com/iamdpsingh/strategy-designer) | 5 | 100.00% |
 | 35 | [Strategy Analyst](https://github.com/iamdpsingh/strategy-analyst) | 6 | 100.00% |
 | 36 | [Strategy Builder](https://github.com/iamdpsingh/strategy-builder) | 5 | 100.00% |
 | 37 | [Strategy Verifier](https://github.com/iamdpsingh/strategy-verifier) | 6 | 100.00% |
-| 38 | [Quantitative Validator](https://github.com/iamdpsingh/quantitative-validator) | 13 | 98.79% |
-| 45 | [Execution Management System](https://github.com/iamdpsingh/execution-management-system) | 8 | 99.62% |
-| 48 | [Paper Trading Engine](https://github.com/iamdpsingh/paper-trading-engine) | 8 | 99.30% |
+| 38 | [Quantitative Validator](https://github.com/iamdpsingh/quantitative-validator) | 14 | 98.79% |
+| 45 | [Execution Management System](https://github.com/iamdpsingh/execution-management-system) | 9 | 99.62% |
+| 48 | [Paper Trading Engine](https://github.com/iamdpsingh/paper-trading-engine) | 9 | 99.30% |
 | 46 | [Algorithmic Trading Engine](https://github.com/iamdpsingh/algorithmic-trading-engine) | 10 | 99.05% |
 | 65 | [Strategy Incubation System](https://github.com/iamdpsingh/strategy-incubation-system) | 9 | 99.66% |
 | 40 | [Head of Desk](https://github.com/iamdpsingh/head-of-desk) | 8 | 96.43% |
 | 60 | [Financial Digital Twin](https://github.com/iamdpsingh/financial-digital-twin) | 5 | 98.83% |
 | 78 | [Intelligence Command Centre](https://github.com/iamdpsingh/intelligence-command-centre) | 14 | 94.64% |
 
-**1,014 tests recorded across 78 suites: the prior 891 plus 123 new passing tests.** Only the final fifteen full suites were rerun in this batch; actual integration re-exercises the previous 63 scenarios. [Final evidence](docs/verification/final-fifteen-components/REPORT.md) records exact source/evidence/CI commits, browser checks and material limits.
+**1,020 tests across 78 suites, freshly passed on Python 3.12 and 3.13 (2,040 executions).** Six regressions cover four repaired defects. All component coverage, lint/format, CLI smoke, available benchmark, audit and build gates passed on both versions. [Current hardening evidence](docs/verification/all-component-hardening-2026-12-04/REPORT.md) preserves sources, raw results and limits; [original final-batch evidence](docs/verification/final-fifteen-components/REPORT.md) remains historical.
 
 ## Verified behavior
 

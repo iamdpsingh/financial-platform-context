@@ -32,7 +32,7 @@ Component implementation and tests belong in their respective repositories. Shar
 
 ## Current implementation status
 
-**78/78 local v0.1 releases completed:** all original component IDs now have separate public MIT repositories, documented contracts and tested source/evidence commits in the [registry](COMPONENT_REGISTRY.md). [Final batch](docs/verification/final-fifteen-components/REPORT.md) adds 123 tests, actual all-component research/paper/scenario/command-centre verification and desktop/mobile browser checks. Recorded suites total 1,014 tests; only the latest fifteen full suites were rerun in this batch. Full master-feature coverage, externally validated model skill/calibration, broader service integration and production deployment remain separate milestones. The shared context repository remains private.
+**78/78 local v0.1 releases completed:** all original component IDs now have separate public MIT repositories, documented contracts and tested source/evidence commits in the [registry](COMPONENT_REGISTRY.md). [Final batch](docs/verification/final-fifteen-components/REPORT.md) adds 123 tests, actual all-component research/paper/scenario/command-centre verification and desktop/mobile browser checks. [Current hardening verification](docs/verification/all-component-hardening-2026-12-04/REPORT.md) freshly reruns every repository: 1,020 tests per Python version (3.12/3.13), 2,040 executions, six regressions and four repaired defects, with full component gates and actual integration/browser checks. Full master-feature coverage, externally validated model skill/calibration, broader service integration and production deployment remain separate milestones. The shared context repository remains private.
 
 ## Owner and license
 

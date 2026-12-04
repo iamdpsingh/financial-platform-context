@@ -1,0 +1,80 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+_____ test_expired_evidence_cannot_activate_a_previously_promoted_version ______
+
+example = {'action': 'register', 'id': 'register-1', 'name': 'demo', 'version': 1, ...}
+tmp_path = PosixPath('/private/var/folders/z2/zm_qxq755v9c4wz2d6n3xpnw0000gn/T/pytest-of-dhruvpratapsingh/pytest-415/test_expired_evidence_cannot_a0')
+clock = ([datetime.datetime(2026, 12, 6, 12, 0, tzinfo=datetime.timezone.utc)], <function clock.<locals>.<lambda> at 0x1089b39c0>)
+
+    def test_expired_evidence_cannot_activate_a_previously_promoted_version(example, tmp_path, clock):
+        service, _, values, _ = paper_ready(example, tmp_path, clock)
+        values[0] += timedelta(days=2)
+>       with pytest.raises(ValueError, match="fresh|eligible|evidence"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_activation_safety.py:43: Failed
+_________ test_new_failed_evidence_deactivates_and_blocks_reactivation _________
+
+example = {'action': 'register', 'id': 'register-1', 'name': 'demo', 'version': 1, ...}
+tmp_path = PosixPath('/private/var/folders/z2/zm_qxq755v9c4wz2d6n3xpnw0000gn/T/pytest-of-dhruvpratapsingh/pytest-415/test_new_failed_evidence_deact0')
+clock = ([datetime.datetime(2026, 12, 4, 12, 0, 1, tzinfo=datetime.timezone.utc)], <function clock.<locals>.<lambda> at 0x108a0f420>)
+
+    def test_new_failed_evidence_deactivates_and_blocks_reactivation(example, tmp_path, clock):
+        service, sha, values, now = paper_ready(example, tmp_path, clock)
+        service.handle(
+            {
+                "action": "activate",
+                "id": "active",
+                "name": "demo",
+                "version": 1,
+                "reason": "fresh paper readiness",
+            }
+        )
+        values[0] += timedelta(seconds=1)
+        service.handle(
+            {
+                "action": "evidence",
+                "id": "failed-review",
+                "name": "demo",
+                "version": 1,
+                "evidence": {
+                    "kind": "validation",
+                    "strategy_sha256": sha,
+                    "passed": False,
+                    "observed_at": now().isoformat(),
+                    "reference": "new independent failure",
+                },
+            }
+        )
+>       assert service.store.snapshot()["state"]["active"] is None
+E       AssertionError: assert 'demo:1' is None
+
+tests/test_activation_safety.py:83: AssertionError
+__________ test_snapshot_distinguishes_expired_historical_activation ___________
+
+example = {'action': 'register', 'id': 'register-1', 'name': 'demo', 'version': 1, ...}
+tmp_path = PosixPath('/private/var/folders/z2/zm_qxq755v9c4wz2d6n3xpnw0000gn/T/pytest-of-dhruvpratapsingh/pytest-415/test_snapshot_distinguishes_ex0')
+clock = ([datetime.datetime(2026, 12, 4, 12, 0, tzinfo=datetime.timezone.utc)], <function clock.<locals>.<lambda> at 0x108a0f100>)
+
+    def test_snapshot_distinguishes_expired_historical_activation(example, tmp_path, clock):
+        service, _, values, _ = paper_ready(example, tmp_path, clock)
+        service.handle(
+            {
+                "action": "activate",
+                "id": "active",
+                "name": "demo",
+                "version": 1,
+                "reason": "fresh gates",
+            }
+        )
+>       assert service.handle({"action": "snapshot"})["effective_active"] == "demo:1"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'effective_active'
+
+tests/test_activation_safety.py:107: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_activation_safety.py::test_expired_evidence_cannot_activate_a_previously_promoted_version
+FAILED tests/test_activation_safety.py::test_new_failed_evidence_deactivates_and_blocks_reactivation
+FAILED tests/test_activation_safety.py::test_snapshot_distinguishes_expired_historical_activation
+3 failed in 0.04s

@@ -1,0 +1,1 @@
+PASS: component 3 actual CLI, independent expected outputs, temporal/contract boundary and redacted errors

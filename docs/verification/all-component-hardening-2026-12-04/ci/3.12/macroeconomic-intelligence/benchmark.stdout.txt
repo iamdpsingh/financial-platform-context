@@ -1,0 +1,13 @@
+{
+  "component_id": 10,
+  "workload": "100 deterministic synthetic example operations; journal operations use exact idempotent replay",
+  "operations": 100,
+  "elapsed_ms": 65.145,
+  "budget_ms": 10000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "architecture": "x86_64"
+  }
+}

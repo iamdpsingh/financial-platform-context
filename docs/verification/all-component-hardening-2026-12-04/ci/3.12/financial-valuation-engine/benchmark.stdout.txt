@@ -1,0 +1,13 @@
+{
+  "component_id": 22,
+  "operations": 100,
+  "workload": "100 deterministic synthetic example analyses (idempotent ingest for disclosure components)",
+  "elapsed_ms": 1.269,
+  "budget_ms": 10000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "architecture": "x86_64"
+  }
+}

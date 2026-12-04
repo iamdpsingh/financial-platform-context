@@ -1,0 +1,1 @@
+warning: `VIRTUAL_ENV=/home/runner/work/intelligence-command-centre/intelligence-command-centre/.venv` does not match the project environment path `/home/runner/work/_temp/workspace-gates-3.13/environments/backtesting-engine` and will be ignored; use `--active` to target the active environment instead

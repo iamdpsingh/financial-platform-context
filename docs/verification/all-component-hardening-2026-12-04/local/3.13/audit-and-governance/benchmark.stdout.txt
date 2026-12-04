@@ -1,0 +1,14 @@
+{
+  "environment": {
+    "python": "3.13.4",
+    "system": "Darwin",
+    "architecture": "arm64"
+  },
+  "scope": "temporary local SQLite; 1000 synthetic audit events; 1 atomic append batch and 20 full-chain verifications; actual HMAC-SHA256",
+  "batch_append_ms": 36.066,
+  "batch_append_budget_ms": 5000,
+  "verify_median_ms": 30.742,
+  "verify_p95_ms": 35.69,
+  "verify_p95_budget_ms": 1000,
+  "passed": true
+}

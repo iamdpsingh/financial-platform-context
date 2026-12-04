@@ -1,0 +1,49 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____ test_generated_child_identifier_is_bounded_for_a_maximum_length_parent ____
+
+example = {'action': 'create', 'id': 'parent-1', 'parent_id': 'ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp...ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp', 'symbol': 'SYN', ...}
+tmp_path = PosixPath('/private/var/folders/z2/zm_qxq755v9c4wz2d6n3xpnw0000gn/T/pytest-of-dhruvpratapsingh/pytest-416/test_generated_child_identifie0')
+clock = ([datetime.datetime(2026, 12, 4, 12, 0, tzinfo=datetime.timezone.utc)], <function clock.<locals>.<lambda> at 0x10ab16700>)
+
+    def test_generated_child_identifier_is_bounded_for_a_maximum_length_parent(
+        example, tmp_path, clock
+    ):
+        _, now = clock
+        service = Execution(tmp_path / "execution", now)
+        parent = "p" * 256
+        example.update(parent_id=parent, quantity=1, slices=1)
+        created = service.handle(example)["result"]
+        identity = created.get("first_child_id", parent + ":0")
+        response = service.handle(
+            {
+                "action": "dispatch",
+                "id": "dispatch",
+                "parent_id": parent,
+                "quote": {
+                    "symbol": "SYN",
+                    "bid": "100",
+                    "ask": "101",
+                    "available_at": now().isoformat(),
+                },
+                "risk": {
+                    "approved": True,
+                    "order_id": identity,
+                    "symbol": "SYN",
+                    "side": "buy",
+                    "quantity": 1,
+                    "limit_price": "120",
+                    "observed_at": now().isoformat(),
+                    "expires_at": (now() + timedelta(seconds=2)).isoformat(),
+                    "reference": "synthetic approval",
+                },
+            }
+        )["result"]
+>       assert len(response["id"]) <= 256
+E       AssertionError: assert 258 <= 256
+E        +  where 258 = len('ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp...pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp:0')
+
+tests/test_identifiers.py:39: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_identifiers.py::test_generated_child_identifier_is_bounded_for_a_maximum_length_parent
+1 failed in 0.02s

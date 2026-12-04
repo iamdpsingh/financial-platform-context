@@ -1,0 +1,13 @@
+{
+  "component_id": 71,
+  "records": 500,
+  "workload": "validate hashes, schema and timing for 500 captured facts",
+  "elapsed_ms": 8.086,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.12",
+    "system": "Darwin",
+    "architecture": "arm64"
+  }
+}

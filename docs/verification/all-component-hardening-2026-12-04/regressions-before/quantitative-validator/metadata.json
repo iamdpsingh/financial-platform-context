@@ -1,0 +1,12 @@
+{
+  "id": 38,
+  "original_sha": "9adb5e70f034fd21b12e71174b1e622f2d88a11d",
+  "command": [
+    "/tmp/hardening78/venvs/3.12/quantitative-validator/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_registration_clock.py"
+  ],
+  "exit_code": 1
+}

@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "system": "Linux",
+    "release": "7.0.0-1020-azure",
+    "architecture": "x86_64"
+  },
+  "scope": "in-process TestClient; temporary local SQLite; synthetic data; Argon2id m=19456,t=2,p=1; 10 logins and 200 authorized secret reads",
+  "login": {
+    "requests": 10,
+    "median_ms": 22.841,
+    "p95_ms": 30.545,
+    "p95_budget_ms": 1000,
+    "passed": true
+  },
+  "secret_read_sequential": {
+    "requests": 100,
+    "median_ms": 2.771,
+    "p95_ms": 8.38,
+    "p95_budget_ms": 250,
+    "passed": true
+  },
+  "secret_read_concurrency_4": {
+    "requests": 100,
+    "median_ms": 5.895,
+    "p95_ms": 46.279,
+    "p95_budget_ms": 1000,
+    "passed": true
+  }
+}

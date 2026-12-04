@@ -1,0 +1,3 @@
+/private/tmp/hardening78/workspace-final-3.13/environments/historical-market-replay/lib/python3.13/site-packages/coverage/sqlitedb.py:188: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x10ad532e0>
+  return self.con.execute(sql, parameters)  # type: ignore[arg-type]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

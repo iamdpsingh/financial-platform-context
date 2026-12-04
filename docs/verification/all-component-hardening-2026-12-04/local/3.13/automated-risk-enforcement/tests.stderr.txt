@@ -1,0 +1,3 @@
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/urllib/parse.py:323: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1092472e0>
+  class DefragResult(_DefragResultBase, _ResultMixinStr):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

@@ -1,0 +1,3 @@
+/private/tmp/hardening78/workspace-final-3.13/environments/global-news-intelligence/lib/python3.13/site-packages/_pytest/unraisableexception.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x1066c6a70>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

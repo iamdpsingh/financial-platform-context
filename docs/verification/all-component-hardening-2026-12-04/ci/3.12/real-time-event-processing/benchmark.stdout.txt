@@ -1,0 +1,13 @@
+{
+  "component_id": 69,
+  "workload": "500 durable publications, leased claims and transactional exact-decimal reductions",
+  "operations": 500,
+  "elapsed_ms": 658.665,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "architecture": "x86_64"
+  }
+}

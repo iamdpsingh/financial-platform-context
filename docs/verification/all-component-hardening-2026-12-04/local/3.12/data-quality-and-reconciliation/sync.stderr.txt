@@ -1,0 +1,44 @@
+Using CPython 3.12.12 interpreter at: /opt/homebrew/opt/python@3.12/bin/python3.12
+Creating virtual environment at: /private/tmp/hardening78/workspace-final-3.12/environments/data-quality-and-reconciliation
+Resolved 41 packages in 3ms
+Installed 40 packages in 88ms
+ + annotated-types==0.8.0
+ + boolean-py==5.0
+ + cachecontrol==0.15.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + coverage==7.18.0
+ + cyclonedx-python-lib==11.14.0
+ + defusedxml==0.7.1
+ + filelock==4.3.2
+ + financial-platform-quality==0.1.0 (from file:///Volumes/Work/Data%20Engineer%20Projects/YANTRIKA/Fintech%20-%20Components/data-quality-and-reconciliation)
+ + idna==3.20
+ + iniconfig==2.3.1
+ + license-expression==30.4.4
+ + markdown-it-py==4.3.0
+ + mdurl==0.1.2
+ + msgpack==1.2.4
+ + packageurl-python==0.17.6
+ + packaging==26.4
+ + pip==26.3
+ + pip-api==0.0.35
+ + pip-audit==2.10.1
+ + pip-requirements-parser==32.0.1
+ + platformdirs==4.14.9
+ + pluggy==1.7.0
+ + py-serializable==2.2.0
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pyparsing==3.3.3
+ + pytest==9.2.0
+ + pytest-cov==7.1.0
+ + requests==2.34.2
+ + rich==15.0.0
+ + ruff==0.17.6
+ + sortedcontainers==2.4.0
+ + tomli==2.5.0
+ + tomli-w==1.2.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + urllib3==2.8.0

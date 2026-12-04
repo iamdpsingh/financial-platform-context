@@ -1,0 +1,21 @@
+...........                                                              [100%]
+=============================== warnings summary ===============================
+../../../../../../private/tmp/hardening78/workspace-final-3.13/environments/global-event-impact-engine/lib/python3.13/site-packages/_pytest/pathlib.py:123
+  /private/tmp/hardening78/workspace-final-3.13/environments/global-event-impact-engine/lib/python3.13/site-packages/_pytest/pathlib.py:123: PytestWarning: (rm_rf) error removing /private/var/folders/z2/zm_qxq755v9c4wz2d6n3xpnw0000gn/T/pytest-of-dhruvpratapsingh/garbage-fa6cfaa9-b0de-4801-8d53-84191dba268a
+  <class 'OSError'>: [Errno 66] Directory not empty: '/private/var/folders/z2/zm_qxq755v9c4wz2d6n3xpnw0000gn/T/pytest-of-dhruvpratapsingh/garbage-fa6cfaa9-b0de-4801-8d53-84191dba268a'
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.4-final-0 _______________
+
+Name                              Stmts   Miss  Cover   Missing
+---------------------------------------------------------------
+src/platform_impact/__init__.py       0      0   100%
+src/platform_impact/cli.py           15      0   100%
+src/platform_impact/common.py        70      0   100%
+src/platform_impact/engine.py        38      0   100%
+---------------------------------------------------------------
+TOTAL                               123      0   100%
+Required test coverage of 90% reached. Total coverage: 100.00%
+11 passed, 1 warning in 0.05s

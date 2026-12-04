@@ -1,0 +1,13 @@
+{
+  "component_id": 72,
+  "records": 500,
+  "workload": "persist 500 revisions and query conservative as-of snapshot",
+  "elapsed_ms": 30.687,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.13.18",
+    "system": "Linux",
+    "architecture": "x86_64"
+  }
+}

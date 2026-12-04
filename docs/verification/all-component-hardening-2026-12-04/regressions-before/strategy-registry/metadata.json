@@ -1,0 +1,12 @@
+{
+  "id": 39,
+  "original_sha": "f994381a0c9529df1ebf08a89d2e90cfdf841a72",
+  "command": [
+    "/tmp/hardening78/venvs/3.12/strategy-registry/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_activation_safety.py"
+  ],
+  "exit_code": 1
+}

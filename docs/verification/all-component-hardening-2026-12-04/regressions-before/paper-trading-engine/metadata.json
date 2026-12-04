@@ -1,0 +1,12 @@
+{
+  "id": 48,
+  "original_sha": "3b187f7a02ed179de6cdcea5620e3845b519b4d1",
+  "command": [
+    "/tmp/hardening78/venvs/3.12/paper-trading-engine/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_identifiers.py"
+  ],
+  "exit_code": 1
+}

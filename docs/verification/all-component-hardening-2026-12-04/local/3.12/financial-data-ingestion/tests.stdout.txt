@@ -1,0 +1,15 @@
+.......................                                                  [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.12-final-0 _______________
+
+Name                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------
+src/platform_ingestion/__init__.py       0      0   100%
+src/platform_ingestion/cli.py           29      2    93%   23, 25
+src/platform_ingestion/common.py        60      0   100%
+src/platform_ingestion/contract.py      35      0   100%
+src/platform_ingestion/ingest.py       157     10    94%   110, 116, 133, 139-143, 188, 210
+------------------------------------------------------------------
+TOTAL                                  281     12    96%
+Required test coverage of 90% reached. Total coverage: 95.73%
+23 passed in 0.97s

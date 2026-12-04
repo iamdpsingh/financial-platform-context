@@ -1,0 +1,13 @@
+{
+  "component_id": 71,
+  "records": 500,
+  "workload": "validate hashes, schema and timing for 500 captured facts",
+  "elapsed_ms": 11.33,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.13.18",
+    "system": "Linux",
+    "architecture": "x86_64"
+  }
+}

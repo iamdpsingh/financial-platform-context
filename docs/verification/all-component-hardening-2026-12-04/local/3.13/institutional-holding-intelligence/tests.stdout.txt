@@ -1,0 +1,23 @@
+............                                                             [100%]
+=============================== warnings summary ===============================
+tests/test_ledger.py::test_private_xml_guards
+  /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/xml/etree/ElementTree.py:1651: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x10ad8e4d0>
+    return self.target.start(tag, attrib)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.4-final-0 _______________
+
+Name                                Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------
+src/platform_holdings/__init__.py       0      0   100%
+src/platform_holdings/cli.py           15      0   100%
+src/platform_holdings/common.py        70      0   100%
+src/platform_holdings/engine.py        88      1    99%   96
+src/platform_holdings/ledger.py        98      0   100%
+-----------------------------------------------------------------
+TOTAL                                 271      1    99%
+Required test coverage of 90% reached. Total coverage: 99.63%
+12 passed, 1 warning in 0.14s

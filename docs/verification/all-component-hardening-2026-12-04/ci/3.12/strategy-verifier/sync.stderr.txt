@@ -1,0 +1,44 @@
+warning: `VIRTUAL_ENV=/home/runner/work/intelligence-command-centre/intelligence-command-centre/.venv` does not match the project environment path `/home/runner/work/_temp/workspace-gates-3.12/environments/strategy-verifier` and will be ignored; use `--active` to target the active environment instead
+Using CPython 3.12.16
+Creating virtual environment at: /home/runner/work/_temp/workspace-gates-3.12/environments/strategy-verifier
+Resolved 37 packages in 0.65ms
+   Building financial-platform-verifier @ file:///home/runner/work/intelligence-command-centre/intelligence-command-centre/.integration/strategy-verifier
+      Built financial-platform-verifier @ file:///home/runner/work/intelligence-command-centre/intelligence-command-centre/.integration/strategy-verifier
+Prepared 1 package in 196ms
+Installed 36 packages in 46ms
+ + boolean-py==5.0
+ + cachecontrol==0.15.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + coverage==7.18.0
+ + cyclonedx-python-lib==11.14.0
+ + defusedxml==0.7.1
+ + filelock==4.3.2
+ + financial-platform-verifier==0.1.0 (from file:///home/runner/work/intelligence-command-centre/intelligence-command-centre/.integration/strategy-verifier)
+ + idna==3.21
+ + iniconfig==2.3.1
+ + license-expression==30.4.4
+ + markdown-it-py==4.3.0
+ + mdurl==0.1.2
+ + msgpack==1.2.4
+ + packageurl-python==0.17.6
+ + packaging==26.4
+ + pip==26.3
+ + pip-api==0.0.35
+ + pip-audit==2.10.1
+ + pip-requirements-parser==32.0.1
+ + platformdirs==4.14.9
+ + pluggy==1.7.0
+ + py-serializable==2.2.0
+ + pygments==2.21.0
+ + pyparsing==3.3.3
+ + pytest==9.2.0
+ + pytest-cov==7.1.0
+ + requests==2.34.2
+ + rich==15.0.0
+ + ruff==0.17.6
+ + sortedcontainers==2.4.0
+ + tomli==2.5.0
+ + tomli-w==1.2.0
+ + typing-extensions==4.16.0
+ + urllib3==2.8.0

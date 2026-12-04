@@ -1,0 +1,15 @@
+.........                                                                [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.4-final-0 _______________
+
+Name                                   Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------
+src/platform_enforcement/__init__.py       0      0   100%
+src/platform_enforcement/cli.py           15      0   100%
+src/platform_enforcement/common.py        70      0   100%
+src/platform_enforcement/engine.py       142      3    98%   66, 70, 96
+src/platform_enforcement/store.py         71      1    99%   81
+--------------------------------------------------------------------
+TOTAL                                    298      4    99%
+Required test coverage of 90% reached. Total coverage: 98.66%
+9 passed in 0.19s

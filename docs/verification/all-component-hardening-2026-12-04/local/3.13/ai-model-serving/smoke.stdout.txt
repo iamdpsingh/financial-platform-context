@@ -1,0 +1,1 @@
+PASS: actual fitted synthetic models, CLI artifact registration/deployment, authenticated HTTP predictions, safe rollback and idempotent receipt pinning

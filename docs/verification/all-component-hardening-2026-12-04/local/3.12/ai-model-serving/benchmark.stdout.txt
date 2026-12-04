@@ -1,0 +1,13 @@
+{
+  "component_id": 73,
+  "workload": "100 artifact-verified, idempotent synthetic model inference requests with persisted receipts",
+  "operations": 100,
+  "elapsed_ms": 95.54,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.12.12",
+    "system": "Darwin",
+    "architecture": "arm64"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "architecture": "x86_64"
+  },
+  "scope": "temporary local SQLite; 1000 synthetic audit events; 1 atomic append batch and 20 full-chain verifications; actual HMAC-SHA256",
+  "batch_append_ms": 44.216,
+  "batch_append_budget_ms": 5000,
+  "verify_median_ms": 39.966,
+  "verify_p95_ms": 47.665,
+  "verify_p95_budget_ms": 1000,
+  "passed": true
+}

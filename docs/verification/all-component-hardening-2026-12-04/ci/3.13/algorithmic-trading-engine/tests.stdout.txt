@@ -1,0 +1,17 @@
+..........                                                               [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                            Stmts   Miss  Cover   Missing
+-------------------------------------------------------------
+src/platform_algo/__init__.py       0      0   100%
+src/platform_algo/cli.py           15      0   100%
+src/platform_algo/common.py        70      0   100%
+src/platform_algo/engine.py        82      2    98%   81, 93
+src/platform_algo/protocol.py      51      0   100%
+src/platform_algo/runtime.py       28      0   100%
+src/platform_algo/store.py         71      1    99%   81
+-------------------------------------------------------------
+TOTAL                             317      3    99%
+Required test coverage of 90% reached. Total coverage: 99.05%
+10 passed in 0.31s

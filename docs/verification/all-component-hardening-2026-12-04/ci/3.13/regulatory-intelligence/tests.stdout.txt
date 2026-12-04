@@ -1,0 +1,23 @@
+......                                                                   [100%]
+=============================== warnings summary ===============================
+tests/test_journal.py::test_private_storage_and_bounded_query
+  /home/runner/work/intelligence-command-centre/intelligence-command-centre/.integration/regulatory-intelligence/tests/test_journal.py:62: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7a641a401120>
+    [(str(i), "2026", "2026", "{}", "x") for i in range(10001)],
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                                  Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------
+src/platform_regulatory/__init__.py       0      0   100%
+src/platform_regulatory/cli.py           15      0   100%
+src/platform_regulatory/common.py        70      0   100%
+src/platform_regulatory/engine.py        49      0   100%
+src/platform_regulatory/journal.py       71      0   100%
+-------------------------------------------------------------------
+TOTAL                                   205      0   100%
+Required test coverage of 90% reached. Total coverage: 100.00%
+6 passed, 1 warning in 0.20s

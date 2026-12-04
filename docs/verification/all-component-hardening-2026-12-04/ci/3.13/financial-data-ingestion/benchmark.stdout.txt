@@ -1,0 +1,13 @@
+{
+  "component_id": 68,
+  "records": 500,
+  "workload": "capture, normalize and export 500 records",
+  "elapsed_ms": 33.543,
+  "budget_ms": 5000,
+  "passed": true,
+  "environment": {
+    "python": "3.13.18",
+    "system": "Linux",
+    "architecture": "x86_64"
+  }
+}
