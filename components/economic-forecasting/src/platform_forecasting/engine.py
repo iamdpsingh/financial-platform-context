@@ -4,6 +4,7 @@ import math
 import statistics
 
 from .common import day, integer, num, obj, precision, rows, stamp, text
+from .models import forecast_series, forecast_var
 
 
 def point(values, h, model, season):
@@ -16,6 +17,38 @@ def point(values, h, model, season):
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("model") in {
+        "sarimax",
+        "ets",
+        "ridge_lags",
+        "var",
+    }:
+        model = request["model"]
+        horizon = integer(request["horizon"], 1, 24)
+        if model == "var":
+            return forecast_var(
+                request["series"], horizon=horizon, maxlags=int(request.get("maxlags", 2))
+            )
+        known = stamp(request["known_at"])
+        obs = [
+            r
+            for r in rows(request["observations"], maximum=2000)
+            if stamp(r["available_at"]) <= known and stamp(r["captured_at"]) <= known
+        ]
+        obs.sort(key=lambda r: (day(r["period"]).isoformat(), stamp(r["available_at"])))
+        latest_by_period = {}
+        for r in obs:
+            latest_by_period[day(r["period"]).isoformat()] = float(num(r["value"]))
+        periods = sorted(latest_by_period)
+        values = [latest_by_period[p] for p in periods]
+        res = forecast_series(
+            values,
+            horizon=horizon,
+            model=model,
+            season_length=int(request.get("season_length", 12)),
+        )
+        return {"periods_used": periods, **res}
+
     obj(
         request,
         ["observations", "periods", "origins", "horizon", "model", "season_length", "known_at"],

@@ -3,6 +3,12 @@
 import math
 
 from .common import num, obj, precision
+from .models import (
+    calibrate_sabr_slice,
+    calibrate_svi_slice,
+    fit_garch_volatility,
+    heston_european_price,
+)
 
 
 def parameters(value):
@@ -56,6 +62,46 @@ def price(value):
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("action") in {
+        "garch-volatility",
+        "svi-calibrate",
+        "sabr-calibrate",
+        "heston-price",
+    }:
+        act = request["action"]
+        if act == "garch-volatility":
+            return fit_garch_volatility(
+                request["returns"],
+                vol=request.get("vol", "GARCH"),
+                p=int(request.get("p", 1)),
+                q=int(request.get("q", 1)),
+                horizon=int(request.get("horizon", 5)),
+                annualization=int(request.get("annualization", 252)),
+            )
+        if act == "svi-calibrate":
+            return calibrate_svi_slice(request["log_moneyness"], request["total_variances"])
+        if act == "sabr-calibrate":
+            return calibrate_sabr_slice(
+                float(request["forward"]),
+                float(request["years"]),
+                request["strikes"],
+                request["market_vols"],
+                beta=float(request.get("beta", 0.5)),
+            )
+        return heston_european_price(
+            float(request["spot"]),
+            float(request["strike"]),
+            float(request["years"]),
+            float(request["rate"]),
+            float(request.get("dividend_yield", 0.0)),
+            v0=float(request["v0"]),
+            kappa=float(request["kappa"]),
+            theta=float(request["theta"]),
+            sigma=float(request["sigma"]),
+            rho=float(request["rho"]),
+            kind=request.get("kind", "call"),
+        )
+
     obj(request, ["action"], ["option", "market_price", "spot", "rate", "carry", "years"])
     if request["action"] == "forward":
         s = float(num(request["spot"], minimum=0, maximum=1e12))

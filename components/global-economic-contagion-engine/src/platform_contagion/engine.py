@@ -1,10 +1,21 @@
 """Finite damped nonnegative loss-mass propagation with conservation accounting."""
 
+from .analytics import spectral_contagion_analysis
 from .common import integer, num, obj, precision, rows, text
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") == "spectral":
+        countries = [text(c) for c in rows(request["countries"], maximum=100)]
+        damping = float(num(request["damping"], minimum=0, maximum=1))
+        return spectral_contagion_analysis(
+            countries,
+            rows(request["links"], maximum=1000, empty=True),
+            request["shock"],
+            damping=damping,
+        )
+
     obj(request, ["countries", "links", "shock", "damping", "steps", "tolerance"])
     countries = [text(c) for c in rows(request["countries"], maximum=100)]
     damping = num(request["damping"], minimum=0, maximum=1)

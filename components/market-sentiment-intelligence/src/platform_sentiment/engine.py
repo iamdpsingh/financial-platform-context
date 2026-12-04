@@ -4,10 +4,27 @@ import math
 from datetime import datetime
 
 from .common import digest, integer, num, obj, precision, rows, stamp, text
+from .nlp import classify_and_aggregate, score_texts
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") in {
+        "classify_and_aggregate",
+        "score_texts",
+    }:
+        if request["mode"] == "score_texts":
+            examples = (
+                [(e["text"], int(e["label"])) for e in request["training_examples"]]
+                if "training_examples" in request
+                else None
+            )
+            return {
+                "mode": "score_texts",
+                "predictions": score_texts(request["texts"], examples=examples),
+            }
+        return classify_and_aggregate(request)
+
     obj(
         request,
         ["items", "entity", "as_of", "half_life_seconds", "max_age_seconds", "source_weights"],

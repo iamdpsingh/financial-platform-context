@@ -4,6 +4,7 @@ import os
 import unicodedata
 from collections import deque
 
+from .analytics import analyze_graph_metrics
 from .common import integer, obj, precision, rows, stamp, text
 from .journal import Journal
 
@@ -76,6 +77,7 @@ def analyze(request):
             "target",
             "max_depth",
             "relations",
+            "include_disputed",
         ],
     )
     journal = Journal(os.environ.get("GRAPH_ROOT", ".local/graph"), 9)
@@ -84,7 +86,7 @@ def analyze(request):
         obj(record, ["id", "available_at", "payload"])
         validate(record["payload"])
         return {"receipts": journal.append([record])}
-    if request["action"] != "query":
+    if request["action"] not in {"query", "analytics"}:
         raise ValueError("Unknown action")
     known = stamp(request["known_at"])
     records = journal.known(known)
@@ -111,6 +113,18 @@ def analyze(request):
         and stamp(e["valid_from"]) <= effective
         and (e["valid_to"] is None or effective < stamp(e["valid_to"]))
     ]
+    if request["action"] == "analytics":
+        return {
+            "snapshot_id": record["id"],
+            "snapshot_sha256": record["sha256"],
+            **analyze_graph_metrics(
+                entities,
+                edges,
+                include_disputed=bool(request.get("include_disputed", False)),
+                start=request.get("start"),
+                target=request.get("target"),
+            ),
+        }
     matches = []
     if "alias" in request:
         alias = normalize(request["alias"])

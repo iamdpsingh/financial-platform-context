@@ -3,6 +3,7 @@
 import math
 
 from .common import day, integer, num, obj, precision, rows, text
+from .curves import bootstrap_zero_curve, fit_nelson_siegel_svensson, key_rate_durations
 
 
 def schedule(request):
@@ -91,6 +92,27 @@ def priced(y, frequency, flows, periods):
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("action") in {
+        "fit-nss",
+        "bootstrap-curve",
+        "key-rate-duration",
+    }:
+        act = request["action"]
+        if act == "fit-nss":
+            return fit_nelson_siegel_svensson(
+                request["maturities"],
+                request["zero_rates"],
+                use_svensson=bool(request.get("use_svensson", True)),
+                eval_tenors=request.get("eval_tenors"),
+            )
+        if act == "bootstrap-curve":
+            return {"curve": bootstrap_zero_curve(request["instruments"])}
+        return key_rate_durations(
+            request["cash_flows"],
+            request["curve"],
+            bump_bps=float(request.get("bump_bps", 1.0)),
+        )
+
     frequency, accrued, flows, periods, dates, settle = schedule(request)
     yield_value = None
     if ("yield" in request) == ("clean_price" in request):

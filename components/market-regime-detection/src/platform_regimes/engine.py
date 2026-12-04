@@ -4,10 +4,53 @@ import math
 import statistics
 
 from .common import day, integer, num, obj, precision, rows, stamp, text
+from .models import bayesian_online_changepoint, fit_causal_gaussian_hmm, gmm_bic_select
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") in {"hmm", "bocpd", "gmm"}:
+        mode = request["mode"]
+        known = stamp(request["known_at"])
+        obs_rows = rows(request["observations"], maximum=10000)
+        eligible = []
+        last = ""
+        for r in obs_rows:
+            obj(r, ["date", "return", "available_at", "citation"])
+            date = day(r["date"]).isoformat()
+            value = float(num(r["return"], minimum=-1, maximum=10))
+            available = stamp(r["available_at"])
+            text(r["citation"], 2048)
+            if date <= last or available[:10] < date:
+                raise ValueError("Unique ordered dated returns required")
+            last = date
+            if available <= known:
+                eligible.append({"date": date, "return": value, "citation": r["citation"]})
+        returns = [item["return"] for item in eligible]
+        if mode == "hmm":
+            hmm = fit_causal_gaussian_hmm(
+                returns,
+                n_states=int(request.get("n_states", 3)),
+                train_end=request.get("train_end"),
+            )
+            return {
+                "mode": "hmm",
+                "dates": [item["date"] for item in eligible],
+                **hmm,
+            }
+        if mode == "bocpd":
+            bocpd = bayesian_online_changepoint(
+                returns,
+                hazard=float(request.get("hazard", 0.02)),
+            )
+            return {
+                "mode": "bocpd",
+                "dates": [item["date"] for item in eligible],
+                **bocpd,
+            }
+        gmm = gmm_bic_select(returns, max_states=int(request.get("max_states", 4)))
+        return {"mode": "gmm", "dates": [item["date"] for item in eligible], **gmm}
+
     obj(
         request,
         [

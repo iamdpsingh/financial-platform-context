@@ -1,10 +1,26 @@
 """Evidence-qualified supplier→customer exposure paths with explicit coverage."""
 
+from .analytics import analyze_supply_network
 from .common import integer, num, obj, precision, rows, stamp, text
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") == "network_analytics":
+        known = stamp(request["known_at"])
+        effective = stamp(request["effective_at"])
+        companies = [text(c) for c in rows(request["companies"], maximum=500)]
+        if len(set(companies)) != len(companies) or request["source"] not in companies:
+            raise ValueError("Unique known company IDs required")
+        active = [
+            link
+            for link in rows(request["links"], maximum=3000, empty=True)
+            if stamp(link["available_at"]) <= known
+            and stamp(link["valid_from"]) <= effective
+            and (link["valid_to"] is None or effective < stamp(link["valid_to"]))
+        ]
+        return analyze_supply_network(companies, active, source=request["source"])
+
     obj(request, ["companies", "links", "source", "known_at", "effective_at", "max_depth"])
     companies = [text(c) for c in rows(request["companies"], maximum=500)]
     if len(set(companies)) != len(companies) or request["source"] not in companies:

@@ -3,10 +3,14 @@
 import re
 
 from .common import digest, integer, num, obj, precision, rows, stamp, text
+from .nlp import semantic_verify_claims
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") == "semantic":
+        return semantic_verify_claims(request)
+
     obj(request, ["claims", "sources", "evidence", "known_at"], ["minimum_origins"])
     known = stamp(request["known_at"])
     minimum = integer(request.get("minimum_origins", 2), 2, 20)

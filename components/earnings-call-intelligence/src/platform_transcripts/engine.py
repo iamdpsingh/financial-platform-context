@@ -3,6 +3,7 @@
 import re
 
 from .common import digest, obj, precision, rows, text
+from .nlp import enrich_transcript_nlp
 
 POSITIVE = {"growth", "improved", "strong", "profitable", "resilient"}
 NEGATIVE = {"decline", "loss", "weak", "risk", "uncertain", "challenging"}
@@ -98,7 +99,7 @@ def lexical(content):
 
 @precision
 def analyze(request):
-    obj(request, ["transcript", "source_id", "language"])
+    obj(request, ["transcript", "source_id", "language"], ["include_nlp"])
     text(request["source_id"], 2048)
     if request["language"] != "en":
         raise ValueError("Only explicit English supported")
@@ -121,9 +122,12 @@ def analyze(request):
                 },
             }
         )
-    return {
+    out = {
         "turns": result,
         "sections_present": sorted({t["section"] for t in turns}),
         "missing_sections": sorted({"prepared", "qa"} - {t["section"] for t in turns}),
         "method": "small original English lexicon v1 with bounded negation; descriptive unvalidated sentiment signals, not claims or recommendations",
     }
+    if request.get("include_nlp"):
+        out["nlp_summary"] = enrich_transcript_nlp(result)
+    return out

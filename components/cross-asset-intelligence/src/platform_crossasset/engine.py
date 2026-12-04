@@ -3,10 +3,24 @@
 import statistics
 
 from .common import day, integer, num, obj, precision, rows, stamp, text
+from .models import engle_granger_cointegration, kalman_dynamic_hedge, pca_factor_model
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") in {"cointegration", "kalman", "pca"}:
+        mode = request["mode"]
+        if mode == "cointegration":
+            return engle_granger_cointegration(request["y"], request["x"])
+        if mode == "kalman":
+            return kalman_dynamic_hedge(
+                request["y"],
+                request["x"],
+                delta=float(request.get("delta", 1e-4)),
+                obs_var=float(request.get("obs_var", 1e-3)),
+            )
+        return pca_factor_model(request["series"], n_components=request.get("n_components"))
+
     obj(request, ["assets", "known_at", "base_currency", "lag", "minimum_pairs"])
     known = stamp(request["known_at"])
     text(request["base_currency"], 3)
