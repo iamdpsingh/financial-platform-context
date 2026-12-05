@@ -11,6 +11,15 @@ on:
 permissions:
   contents: read
 jobs:
+  market_data_consumer_tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+        with:
+          version: "0.12.19"
+      - run: uv run --python 3.12 --no-project --no-config python -m unittest discover -s tools -p test_market_data_contracts.py -v
   component_suites:
     runs-on: ubuntu-latest
     timeout-minutes: 35

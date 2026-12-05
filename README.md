@@ -82,3 +82,7 @@ TRĀYAK and separate financial-crime products remain outside this workspace. Pot
 Owned and maintained by **Dhruv Pratap Singh**. [GitHub](https://github.com/iamdpsingh) · [LinkedIn](https://in.linkedin.com/in/dhruvpratapsingh30) · [Portfolio](https://iamdpsingh.vercel.app/).
 
 [MIT License](LICENSE). Owner/profile attribution is informational, not an extra license condition. Component folders and standalone projects preserve their own copies; third-party dependencies, datasets and examples retain their own terms.
+
+## Supplemental independent market-data projects
+
+Eight user-authorized projects (`MDP-01`–`MDP-08`) now have independently tested offline research cores in separate local repositories directly under YANTRIKA. They also expose versioned component outputs for the combined platform. See the [project plan and remaining advanced-product gates](docs/planning/standalone-market-data-projects.md), [machine registry](standalone-market-data-projects.json) and [verification](docs/verification/market-data-projects-v01/REPORT.md). The original 83 identities and canonical source folders remain unchanged. The new repositories have local commits and no remotes; no nonexistent GitHub links or full-project completion claims are made.

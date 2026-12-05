@@ -1,0 +1,978 @@
+[
+  {
+    "id": "MDP-01",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_risk_10k_risk_language_detector",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_risk_10k_risk_language_detector",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-02",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_insider_trade_watcher",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_insider_trade_watcher",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-03",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_options_flow_scanner",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_options_flow_scanner",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-04",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_crash_replay_stress_tester",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_crash_replay_stress_tester",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-05",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_earnings_call_tone_tracker",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_earnings_call_tone_tracker",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-06",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_sector_correlation_heatmap",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_sector_correlation_heatmap",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-07",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_dividend_cashflow_forecaster",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_dividend_cashflow_forecaster",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-08",
+    "steps": [
+      {
+        "label": "format",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "lint",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "format-check",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py312",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_order_book_visualizer",
+          "--cov-report=json:.local/coverage.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "build",
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "export",
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--all-groups",
+          "--output-file",
+          ".local/audit-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "audit",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pip-audit",
+          "--disable-pip",
+          "--require-hashes",
+          "-r",
+          ".local/audit-requirements.txt",
+          "--format",
+          "json",
+          "--progress-spinner",
+          "off"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "sync313",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0
+      },
+      {
+        "label": "py313",
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=av_order_book_visualizer",
+          "--cov-report=json:.local/coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0
+      }
+    ]
+  }
+]
