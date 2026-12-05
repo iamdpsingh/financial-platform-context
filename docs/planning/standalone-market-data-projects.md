@@ -4,20 +4,20 @@
 
 Develop eight advanced independent projects from the supplied market-data PDF, each in its own repository and sibling project folder directly under YANTRIKA. Each is also a reusable component of the combined financial platform. The user explicitly requested this central repository update. This extends the earlier workspace arrangement for these supplemental projects only; existing IDs 01-83, canonical 01-80 source locations, three AI projects, TRAYAK and financial-crime boundaries remain unchanged.
 
-Use supplemental identifiers MDP-01 through MDP-08. The original 83 IDs remain traceable and required; these projects extend mapped workflows rather than create duplicate numbered responsibilities. The [machine registry](../../standalone-market-data-projects.json) records each actual local repository, tested commit, implementation-file hashes, fixture hashes, interfaces and remaining status. No GitHub repository URL is invented: the new repos currently exist locally without remotes. All eight are IN PROGRESS as full projects; offline research-core qualification is a narrower milestone.
+Use supplemental identifiers MDP-01 through MDP-08. The original 83 IDs remain traceable and required; these projects extend mapped workflows rather than create duplicate numbered responsibilities. The [machine registry](../../standalone-market-data-projects.json) records each actual local repository, tested commit, implementation-file hashes, fixture hashes, interfaces and remaining status. The canonical names are neutral standalone identities; published repository URLs and tested commit/file pins are recorded in the machine registry. All eight are IN PROGRESS as full projects; offline research-core qualification is a narrower milestone.
 
 ## Projects and owning boundaries
 
 | ID | Independent repository / YANTRIKA folder | Related original IDs | New application capability |
 | --- | --- | --- | --- |
-| MDP-01 | arthaventure-10k-risk-language-detector | 17,6,24 | Cited body Item 1A extraction and one-to-one paragraph comparison |
-| MDP-02 | arthaventure-insider-trade-watcher | 18,17,72 | Officer/common-purchase screening, revision selection and first-eligible clusters |
-| MDP-03 | arthaventure-options-flow-scanner | 28,25,68 | Snapshot activity ranking and defined same-expiry moneyness skew |
-| MDP-04 | arthaventure-crash-replay-stress-tester | 61,63,51,25 | Adjusted-price fixed-allocation paths, drawdown and observed/unobserved recovery |
-| MDP-05 | arthaventure-earnings-call-tone-tracker | 20,31,73,25 | Same-executive/section comparisons of pinned model probability receipts and pre-call returns |
-| MDP-06 | arthaventure-sector-correlation-heatmap | 29,25,54 | Consecutive observed return-pair alignment and rolling matrices with undefined cells |
-| MDP-07 | arthaventure-dividend-cashflow-forecaster | 51,25,68,72 | Revision-aware payable-month declared/estimated gross income calendars |
-| MDP-08 | arthaventure-order-book-visualizer | 32,43,42,61 | Sequence-safe absolute level replay, gaps/resync and binned displayed-depth frames |
+| MDP-01 | 10k-risk-language-detector | 17,6,24 | Cited body Item 1A extraction and one-to-one paragraph comparison |
+| MDP-02 | insider-trade-watcher | 18,17,72 | Officer/common-purchase screening, revision selection and first-eligible clusters |
+| MDP-03 | options-flow-scanner | 28,25,68 | Snapshot activity ranking and defined same-expiry moneyness skew |
+| MDP-04 | crash-replay-stress-tester | 61,63,51,25 | Adjusted-price fixed-allocation paths, drawdown and observed/unobserved recovery |
+| MDP-05 | earnings-call-tone-tracker | 20,31,73,25 | Same-executive/section comparisons of pinned model probability receipts and pre-call returns |
+| MDP-06 | sector-correlation-heatmap | 29,25,54 | Consecutive observed return-pair alignment and rolling matrices with undefined cells |
+| MDP-07 | dividend-cashflow-forecaster | 51,25,68,72 | Revision-aware payable-month declared/estimated gross income calendars |
+| MDP-08 | order-book-visualizer | 32,43,42,61 | Sequence-safe absolute level replay, gaps/resync and binned displayed-depth frames |
 
 No project owns a second canonical ledger. Portfolio forecasts cannot post cash; chain screens do not own pricing models; transcript comparisons do not claim a classifier was executed; book frames do not grant execution authority. Source records, mappings and model receipts are explicit host-trusted assertions until provider/domain qualification. Central `components.json` continues to catalog the original implemented component folders; the supplemental registry is separate so existing source verifiers and IDs remain compatible.
 
@@ -63,6 +63,6 @@ python3 -m unittest discover -s tools -p test_market_data_contracts.py -v
 python3 tools/integration_market_data_projects.py --workspace ../.. --output /tmp/mdp-bundle.json
 ```
 
-`../..` resolves to YANTRIKA from this central checkout; callers elsewhere pass their actual workspace root. The registry checks local commit identity and registered implementation-file integrity before execution. New project repos are not remotely cloneable until separately published, so this is a local integration command, not a claim that the root hosted 80-component CI runs them.
+`../..` resolves to YANTRIKA from this central checkout; callers elsewhere pass their actual workspace root. The registry checks local commit identity and registered implementation-file integrity before execution. The consumer runs installed pinned standalone checkouts; the root 80-component CI does not implicitly clone/run these eight. Their own repository CI verifies independent core gates.
 
-Evidence: [initial research cores](../verification/market-data-projects-v01/REPORT.md). Next: qualify MDP-04's provider/capture and usable research interface with point-in-time calendar/adjustment evidence, then use the same release discipline for each project. Broader combined platform workflows need explicit domain adapters, consumer migrations and independent qualification after this initial bundle.
+Historical core evidence: [initial research cores](../verification/market-data-projects-v01/REPORT.md). Current neutral-name source/publication evidence: [publication report](../verification/standalone-publication-20261205/REPORT.md). Next: qualify MDP-04's provider/capture and usable research interface with point-in-time calendar/adjustment evidence, then use the same release discipline for each project. Broader combined platform workflows need explicit domain adapters, consumer migrations and independent qualification after this initial bundle.

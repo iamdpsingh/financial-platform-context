@@ -36,3 +36,7 @@ Include an owner/license section in every README. Where packaging supports it, d
 5. Archive the old 78 repositories after successful migration checks, retaining source histories and links to current folders.
 
 The user has explicitly authorized this consolidation, public visibility and conditional legacy archival; do not ask for the same authorization again.
+
+## Additional standalone publication — 2026-12-05
+
+The user explicitly authorized GitHub publication for the eight neutral-name MDP projects and the four new quantitative projects. Publish them as separate public MIT repositories under iamdpsingh, consistent with the existing public standalone-project policy, with source/tests/owner attribution and exact status/evidence. They are independent products reusable by multiple applications; do not prefix their names with arthaventure-. Preserve Git histories and original archived repositories. The neutral twelve-project catalog is STANDALONE_PROJECTS.md; keep current remote URLs and pinned commits there and in the scoped machine registries. This authorization does not publish credentials/private state, run services or grant trading authority.

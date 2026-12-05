@@ -1,0 +1,546 @@
+[
+  {
+    "id": "MDP-01",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/10k-risk-language-detector"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/10k-risk-language-detector/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/10k-risk-language-detector/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/10k-risk-language-detector/dist/10k_risk_language_detector-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/10k-risk-language-detector/bin/10k-risk-language-detector",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/10k-risk-language-detector/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/10k-risk-language-detector/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "0373cb5d1e2f1bca6798004cf7259ffb0834b3cdcb2d0c2670795e6e82b60acd"
+  },
+  {
+    "id": "MDP-02",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/insider-trade-watcher"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/insider-trade-watcher/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/insider-trade-watcher/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/insider-trade-watcher/dist/insider_trade_watcher-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/insider-trade-watcher/bin/insider-trade-watcher",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/insider-trade-watcher/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/insider-trade-watcher/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "1a0e6ca1fbac3461f24d8500688b1273cd279d4286c58635ac399a6dfb26cdbc"
+  },
+  {
+    "id": "MDP-03",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/options-flow-scanner"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/options-flow-scanner/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/options-flow-scanner/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/options-flow-scanner/dist/options_flow_scanner-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/options-flow-scanner/bin/options-flow-scanner",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/options-flow-scanner/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/options-flow-scanner/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "533c1b678f9067e28415250d6cd17aae34aec86b01e5df0a680e3eac36ba8760"
+  },
+  {
+    "id": "MDP-04",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/crash-replay-stress-tester"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/crash-replay-stress-tester/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/crash-replay-stress-tester/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/crash-replay-stress-tester/dist/crash_replay_stress_tester-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/crash-replay-stress-tester/bin/crash-replay-stress-tester",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/crash-replay-stress-tester/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/crash-replay-stress-tester/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "666e5f9ec830a6564c9995e6805a61b0fa07ae306fa72ed0d299223c7b97bf17"
+  },
+  {
+    "id": "MDP-05",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/earnings-call-tone-tracker"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/earnings-call-tone-tracker/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/earnings-call-tone-tracker/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/earnings-call-tone-tracker/dist/earnings_call_tone_tracker-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/earnings-call-tone-tracker/bin/earnings-call-tone-tracker",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/earnings-call-tone-tracker/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/earnings-call-tone-tracker/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "eb21b4eb8a1d39c9e53a519ba20fcf53f497f4df60c4beb1ed15ce1d53d22479"
+  },
+  {
+    "id": "MDP-06",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/sector-correlation-heatmap"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/sector-correlation-heatmap/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/sector-correlation-heatmap/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/sector-correlation-heatmap/dist/sector_correlation_heatmap-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/sector-correlation-heatmap/bin/sector-correlation-heatmap",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/sector-correlation-heatmap/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/sector-correlation-heatmap/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "7e4f66596355c37bc80ce3bfb277c816ff01dbedb6f9df4ddb7f037d64837f84"
+  },
+  {
+    "id": "MDP-07",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/dividend-cashflow-forecaster"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/dividend-cashflow-forecaster/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/dividend-cashflow-forecaster/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/dividend-cashflow-forecaster/dist/dividend_cashflow_forecaster-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/dividend-cashflow-forecaster/bin/dividend-cashflow-forecaster",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/dividend-cashflow-forecaster/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/dividend-cashflow-forecaster/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "9e2e3335c803e4b23a05fd7d4961241f8ea4c9412b4bc1e2c87bad39310759c2"
+  },
+  {
+    "id": "MDP-08",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/order-book-visualizer"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/order-book-visualizer/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/neutral-runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/order-book-visualizer/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/order-book-visualizer/dist/order_book_visualizer-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/standalone-publication-20261205/wheels/order-book-visualizer/bin/order-book-visualizer",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/order-book-visualizer/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/order-book-visualizer/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "c4b9ae0c302b02ab0100fd1c5437d9726fd50dfa03a1d8b6c042063a54ce27a8"
+  }
+]

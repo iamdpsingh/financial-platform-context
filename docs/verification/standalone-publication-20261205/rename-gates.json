@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "MDP-01",
+    "repository_name": "10k-risk-language-detector",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=risk_language_detector",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "10k-risk-language-detector",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "10k-risk-language-detector",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "10k-risk-language-detector",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "10k-risk-language-detector",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "10k-risk-language-detector",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "10k-risk-language-detector",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=risk_language_detector",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-02",
+    "repository_name": "insider-trade-watcher",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=insider_trade_watcher",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "insider-trade-watcher",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "insider-trade-watcher",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "insider-trade-watcher",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "insider-trade-watcher",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "insider-trade-watcher",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "insider-trade-watcher",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=insider_trade_watcher",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-03",
+    "repository_name": "options-flow-scanner",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=options_flow_scanner",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "options-flow-scanner",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "options-flow-scanner",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "options-flow-scanner",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "options-flow-scanner",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "options-flow-scanner",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "options-flow-scanner",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=options_flow_scanner",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-04",
+    "repository_name": "crash-replay-stress-tester",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=crash_replay_stress_tester",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "crash-replay-stress-tester",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "crash-replay-stress-tester",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "crash-replay-stress-tester",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "crash-replay-stress-tester",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "crash-replay-stress-tester",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "crash-replay-stress-tester",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=crash_replay_stress_tester",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-05",
+    "repository_name": "earnings-call-tone-tracker",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=earnings_call_tone_tracker",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "earnings-call-tone-tracker",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "earnings-call-tone-tracker",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "earnings-call-tone-tracker",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "earnings-call-tone-tracker",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "earnings-call-tone-tracker",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "earnings-call-tone-tracker",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=earnings_call_tone_tracker",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-06",
+    "repository_name": "sector-correlation-heatmap",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=sector_correlation_heatmap",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "sector-correlation-heatmap",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "sector-correlation-heatmap",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "sector-correlation-heatmap",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "sector-correlation-heatmap",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "sector-correlation-heatmap",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "sector-correlation-heatmap",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=sector_correlation_heatmap",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-07",
+    "repository_name": "dividend-cashflow-forecaster",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=dividend_cashflow_forecaster",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "dividend-cashflow-forecaster",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "dividend-cashflow-forecaster",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "dividend-cashflow-forecaster",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "dividend-cashflow-forecaster",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "dividend-cashflow-forecaster",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "dividend-cashflow-forecaster",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=dividend_cashflow_forecaster",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  },
+  {
+    "id": "MDP-08",
+    "repository_name": "order-book-visualizer",
+    "third_party_lock_unchanged": true,
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "lock"
+        ],
+        "label": "lock",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--reinstall",
+          "--python",
+          "3.12"
+        ],
+        "label": "sync312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "."
+        ],
+        "label": "format",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "check",
+          "."
+        ],
+        "label": "lint",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "label": "format-check",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=order_book_visualizer",
+          "--cov-report=json:.local/rename-coverage312.json",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "label": "py312",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "build",
+          "--no-build-isolation"
+        ],
+        "label": "build",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "order-book-visualizer",
+          "schema",
+          "--kind",
+          "request"
+        ],
+        "label": "schema-request",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "order-book-visualizer",
+          "schema",
+          "--kind",
+          "result"
+        ],
+        "label": "schema-result",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "order-book-visualizer",
+          "schema",
+          "--kind",
+          "policy"
+        ],
+        "label": "schema-policy",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "order-book-visualizer",
+          "schema",
+          "--kind",
+          "payload"
+        ],
+        "label": "schema-payload",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "order-book-visualizer",
+          "schema",
+          "--kind",
+          "options"
+        ],
+        "label": "schema-options",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "order-book-visualizer",
+          "run",
+          "--file",
+          "examples/request.json",
+          "--policy",
+          "examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "label": "cli",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "label": "sync313",
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "run",
+          "--locked",
+          "pytest",
+          "--cov=order_book_visualizer",
+          "--cov-report=json:.local/rename-coverage313.json",
+          "--cov-fail-under=90"
+        ],
+        "label": "py313",
+        "exit_code": 0
+      }
+    ]
+  }
+]

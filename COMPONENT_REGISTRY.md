@@ -133,3 +133,7 @@ Roadmap entries 64–78 add fifteen public MIT local v0.1 scopes and 123 passing
 ## Supplemental standalone market-data project components
 
 The eight additional independent projects `MDP-01`–`MDP-08` are recorded in the [supplemental machine registry](standalone-market-data-projects.json), with names, local repository folders, tested commits, implementation-file hashes, related original IDs and fixture hashes. [Scope and ownership](docs/planning/standalone-market-data-projects.md) preserve the original 83 IDs. All eight full projects are IN PROGRESS; their v0.1 offline research cores and actual central CLI contract consumer are qualified by [separate evidence](docs/verification/market-data-projects-v01/REPORT.md). Provider/model/UI/operations and full domain workflow gates remain open. No remote project URLs are invented.
+
+## Standalone product identity and QSP additions
+
+Use the [standalone project catalog](STANDALONE_PROJECTS.md) for the canonical neutral names and actual public repository URLs of MDP-01–MDP-08 plus QSP-01–QSP-04. The [QSP registry](standalone-quant-projects.json) and [scope/acceptance plan](docs/planning/standalone-quant-projects.md) register four new products with implementation NOT_STARTED. They may serve multiple consumer platforms through separately verified interfaces; they are not owned/named by ArthaVenture. Original 01–83 component identities and archived historical repositories remain intact.
