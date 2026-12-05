@@ -1,0 +1,11 @@
+test_fintech_version_requires_explicit_contract_mapping (test_market_data_contracts.ConsumerTests.test_fintech_version_requires_explicit_contract_mapping) ... ok
+test_real_process_drains_both_streams (test_market_data_contracts.ConsumerTests.test_real_process_drains_both_streams) ... ok
+test_real_process_output_limit_and_deadline (test_market_data_contracts.ConsumerTests.test_real_process_output_limit_and_deadline) ... ok
+test_unknown_fields_and_invalid_registry_fail (test_market_data_contracts.ConsumerTests.test_unknown_fields_and_invalid_registry_fail) ... ok
+test_valid_versioned_provenance (test_market_data_contracts.ConsumerTests.test_valid_versioned_provenance) ... ok
+test_wrong_version_identity_policy_hash_oracle_and_time_fail (test_market_data_contracts.ConsumerTests.test_wrong_version_identity_policy_hash_oracle_and_time_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.092s
+
+OK

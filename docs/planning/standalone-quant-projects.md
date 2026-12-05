@@ -2,7 +2,7 @@
 
 User-confirmed additions on 2026-12-05. Each is an independent product with its own neutral repository name, project folder, source/test/release lifecycle and optional reusable interfaces for multiple consuming applications. ArthaVenture is one potential consumer; none is an ArthaVenture-owned subproject. Preserve original component IDs 01-83 and supplemental MDP-01–MDP-08; use QSP-01–QSP-04 for these new projects.
 
-Implementation status: **NOT STARTED**. Initial publication provides detailed scope, acceptance, roadmap, proposed contracts, MIT/owner attribution and documentation validation, not working quantitative engines or verified financial/model performance. The [machine registry](../../standalone-quant-projects.json) and [combined standalone catalog](../../STANDALONE_PROJECTS.md) record actual repo URLs and source/setup evidence.
+Implementation status: **IN_PROGRESS**. The four offline domain engines, library/CLI/contracts, private run recovery and independent reference suites are verified. Full scope/empirical/operations acceptance remains open. See [current evidence](../verification/fintech-20261206/REPORT.md) and the machine registries for exact source/tested limits.
 
 ## QSP-01
 

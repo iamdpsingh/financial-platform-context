@@ -43,6 +43,19 @@ class ConsumerTests(unittest.TestCase):
     def test_valid_versioned_provenance(self):
         validate_result(self.result, self.project, self.request, self.policy)
 
+    def test_fintech_version_requires_explicit_contract_mapping(self):
+        result = {**self.result, "schema_version": "fintech-result-v1"}
+        with self.assertRaises(ValueError):
+            validate_result(result, self.project, self.request, self.policy)
+        validate_result(
+            result,
+            {**self.project, "output_contract": "fintech-result-v1"},
+            self.request,
+            self.policy,
+        )
+        with self.assertRaises(ValueError):
+            consume(Path.cwd(), {"schema_version": "fintech-project-registry-v1", "projects": []})
+
     def test_wrong_version_identity_policy_hash_oracle_and_time_fail(self):
         for field, value in [
             ("schema_version", "v99"),

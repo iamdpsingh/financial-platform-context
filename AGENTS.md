@@ -24,7 +24,7 @@ Update the registry when repository mappings or dependencies are verified. Recor
 
 This workspace is strictly for developing and testing the 95 components/projects listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
 
-Component 01–80 implementations and tests belong in their own component folders here; 81–83 belong in their separate project repositories. Shared scope and evidence remain central.
+Component 01–80 implementations and tests belong in their own component folders here; 81–95 belong in their separate project repositories. Shared scope and evidence remain central.
 
 ## Local checkout paths and verification storage
 
@@ -50,7 +50,7 @@ The user explicitly authorized eight independent projects from the market-data g
 
 ## Neutral standalone identities and four quantitative projects — 2026-12-05
 
-The user clarified that the eight MDP projects are independent products reusable by multiple projects, required removal of the arthaventure- prefix, authorized separate GitHub publication, and added four independent quantitative projects. Read STANDALONE_PROJECTS.md, standalone-market-data-projects.json, standalone-quant-projects.json and the two plans. QSP-01–QSP-04 source stays in separate YANTRIKA folders: backtesting-engine-from-scratch, option-pricer, robust-strategy and risk-model. Their initial implementation status is NOT_STARTED. Preserve old evidence/history, all original 01–83 IDs and archived legacy repos. New public MIT repos use neutral repository/distribution/module/CLI names; ArthaVenture and other applications are optional consumers. Do not present project plans or document checks as implemented finance software.
+The user clarified that the eight MDP projects are independent products reusable by multiple projects, required removal of the arthaventure- prefix, authorized separate GitHub publication, and added four independent quantitative projects. Read STANDALONE_PROJECTS.md, standalone-market-data-projects.json, standalone-quant-projects.json and the two plans. QSP-01–QSP-04 source stays in separate YANTRIKA folders: backtesting-engine-from-scratch, option-pricer, robust-strategy and risk-model. Their initial implementation status was NOT_STARTED; current offline domain/workspace status and remaining full-product gates are in standalone-runtime-projects.json and the dated evidence. Preserve old evidence/history, all original 01–83 IDs and archived legacy repos. New public MIT repos use neutral repository/distribution/module/CLI names; ArthaVenture and other applications are optional consumers. Do not present project plans or document checks as implemented finance software.
 
 ## First-class fintech product IDs and current local-only instruction
 

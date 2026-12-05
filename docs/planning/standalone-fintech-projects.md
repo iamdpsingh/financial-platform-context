@@ -356,7 +356,7 @@ Related original responsibilities: 32, 43, 42, 61. These are candidates until ac
 
 ### Backtesting Engine from Scratch
 
-**Alias:** QSP-01 · **Independent repository:** [backtesting-engine-from-scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch) · **Full-project status:** NOT_STARTED.
+**Alias:** QSP-01 · **Independent repository:** [backtesting-engine-from-scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch) · **Full-project status:** IN_PROGRESS; verified offline domain/workspace core, full acceptance open.
 
 ### Purpose and full standalone behavior
 
@@ -397,7 +397,7 @@ Related original responsibilities: 47, 61, 49, 51, 50. These are candidates unti
 
 ### Option Pricer
 
-**Alias:** QSP-02 · **Independent repository:** [option-pricer](https://github.com/iamdpsingh/option-pricer) · **Full-project status:** NOT_STARTED.
+**Alias:** QSP-02 · **Independent repository:** [option-pricer](https://github.com/iamdpsingh/option-pricer) · **Full-project status:** IN_PROGRESS; verified offline domain/workspace core, full acceptance open.
 
 ### Purpose and full standalone behavior
 
@@ -438,7 +438,7 @@ Related original responsibilities: 28, 27, 25, 80. These are candidates until ac
 
 ### Robust Strategy
 
-**Alias:** QSP-03 · **Independent repository:** [robust-strategy](https://github.com/iamdpsingh/robust-strategy) · **Full-project status:** NOT_STARTED.
+**Alias:** QSP-03 · **Independent repository:** [robust-strategy](https://github.com/iamdpsingh/robust-strategy) · **Full-project status:** IN_PROGRESS; verified offline domain/workspace core, full acceptance open.
 
 ### Purpose and full standalone behavior
 
@@ -479,7 +479,7 @@ Related original responsibilities: 33, 34, 35, 36, 37, 38, 39, 47, 49, 65, 67. T
 
 ### Risk Model
 
-**Alias:** QSP-04 · **Independent repository:** [risk-model](https://github.com/iamdpsingh/risk-model) · **Full-project status:** NOT_STARTED.
+**Alias:** QSP-04 · **Independent repository:** [risk-model](https://github.com/iamdpsingh/risk-model) · **Full-project status:** IN_PROGRESS; verified offline domain/workspace core, full acceptance open.
 
 ### Purpose and full standalone behavior
 

@@ -1,0 +1,2385 @@
+{
+  "status": "PASS",
+  "project_count": 12,
+  "tests_each_python": 817,
+  "project81": {
+    "id": 81,
+    "repository_name": "self-improving-ai-trading-agent",
+    "path": "/Volumes/Work/Data Engineer Projects/YANTRIKA/self-improving-ai-trading-agent",
+    "branch": "codex/fintech-release-quality",
+    "commit": "5730c2621a6e03350b6a7d2b2e96ddf61ce0af06",
+    "base_commit": "93acc9539dfaa5a58c388e5b3cd6ed2b72685a84",
+    "evidence": "docs/verification/2026-12-06-fintech-boundaries/checks.json",
+    "status": "VERIFIED"
+  },
+  "projects": [
+    {
+      "id": 84,
+      "alias": "MDP-01",
+      "source": "e75d74582322827ef799b44c62249981758d5b3e",
+      "tests_each": 61,
+      "coverage312": 92.76315789473684,
+      "coverage313": 92.76315789473684,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "10k-risk-language-detector",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-01-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-01-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-01-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-01-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/10k-risk-language-detector/dist/10k_risk_language_detector-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-01-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/10k-risk-language-detector",
+            "risk_language_detector"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/10k-risk-language-detector/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=risk_language_detector",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-01-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-01-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=risk_language_detector",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "80bf40cb55429e82c8b41a23f9ab11def8d83ecb451e3a19d6db4ee11aa036cb"
+    },
+    {
+      "id": 85,
+      "alias": "MDP-02",
+      "source": "0b7c19c8c702e15169c0e131369c895181aadd70",
+      "tests_each": 64,
+      "coverage312": 93.59190556492412,
+      "coverage313": 93.59190556492412,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "insider-trade-watcher",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-02-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-02-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-02-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-02-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/insider-trade-watcher/dist/insider_trade_watcher-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-02-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/insider-trade-watcher",
+            "insider_trade_watcher"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/insider-trade-watcher/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=insider_trade_watcher",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-02-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-02-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=insider_trade_watcher",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "b027dd2a816accc2b05761e4217ce9bef4d29109d673edf8365cc7b621ba16a6"
+    },
+    {
+      "id": 86,
+      "alias": "MDP-03",
+      "source": "0928f53dd87dabf6abbe575d81b799669c47d063",
+      "tests_each": 64,
+      "coverage312": 93.4010152284264,
+      "coverage313": 93.4010152284264,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "options-flow-scanner",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-03-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-03-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-03-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-03-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/options-flow-scanner/dist/options_flow_scanner-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-03-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/options-flow-scanner",
+            "options_flow_scanner"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/options-flow-scanner/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=options_flow_scanner",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-03-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-03-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=options_flow_scanner",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "cf68f0ab951c50080b65d9452b70d148495fd16d45156925e36e52bc3fed1300"
+    },
+    {
+      "id": 87,
+      "alias": "MDP-04",
+      "source": "3ea58b8c905c9660cfbcedfd2de6c3bcdd02bbb1",
+      "tests_each": 65,
+      "coverage312": 93.5374149659864,
+      "coverage313": 93.5374149659864,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "crash-replay-stress-tester",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-04-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-04-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-04-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-04-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/crash-replay-stress-tester/dist/crash_replay_stress_tester-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-04-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/crash-replay-stress-tester",
+            "crash_replay_stress_tester"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/crash-replay-stress-tester/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=crash_replay_stress_tester",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-04-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-04-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=crash_replay_stress_tester",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "395f6c48cfd0d53fc17de7dc6e7b6f35dbe82acc32dd02e4c3aa8c93c2afc9d2"
+    },
+    {
+      "id": 88,
+      "alias": "MDP-05",
+      "source": "170f889774f3ef5b90f76df3a62a77e3aa956a60",
+      "tests_each": 63,
+      "coverage312": 93.18568994889267,
+      "coverage313": 93.18568994889267,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "earnings-call-tone-tracker",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-05-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-05-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-05-new-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-05-new-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/earnings-call-tone-tracker/dist/earnings_call_tone_tracker-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-05-new-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys;from pathlib import Path;p=Path(sys.argv[1]);m=importlib.import_module(sys.argv[2]+\".boundary\");r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\");assert r[\"data\"];print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/earnings-call-tone-tracker",
+            "earnings_call_tone_tracker"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/earnings-call-tone-tracker/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=earnings_call_tone_tracker",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-05-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-05-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=earnings_call_tone_tracker",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "d4fb3857d1ba6fb645826f5a2caf590dc7c708f26ab7866221da157af214a24f"
+    },
+    {
+      "id": 89,
+      "alias": "MDP-06",
+      "source": "bc11acc9d28e9d8b059fbcfbe1b417b6c60188e3",
+      "tests_each": 63,
+      "coverage312": 93.21739130434783,
+      "coverage313": 93.21739130434783,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "sector-correlation-heatmap",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-06-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-06-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-06-new-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-06-new-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/sector-correlation-heatmap/dist/sector_correlation_heatmap-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-06-new-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys;from pathlib import Path;p=Path(sys.argv[1]);m=importlib.import_module(sys.argv[2]+\".boundary\");r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\");assert r[\"data\"];print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/sector-correlation-heatmap",
+            "sector_correlation_heatmap"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/sector-correlation-heatmap/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=sector_correlation_heatmap",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-06-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-06-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=sector_correlation_heatmap",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "43eae0836f16f1a0ce4ffe7536fa336d5002a4218f6539c837c32e9acb53826a"
+    },
+    {
+      "id": 90,
+      "alias": "MDP-07",
+      "source": "a8d5158e43dcab95b19363689c5bcca205742d18",
+      "tests_each": 63,
+      "coverage312": 93.09791332263242,
+      "coverage313": 93.09791332263242,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "dividend-cashflow-forecaster",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-07-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-07-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-07-new-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-07-new-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/dividend-cashflow-forecaster/dist/dividend_cashflow_forecaster-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-07-new-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys;from pathlib import Path;p=Path(sys.argv[1]);m=importlib.import_module(sys.argv[2]+\".boundary\");r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\");assert r[\"data\"];print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/dividend-cashflow-forecaster",
+            "dividend_cashflow_forecaster"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/dividend-cashflow-forecaster/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=dividend_cashflow_forecaster",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-07-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-07-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=dividend_cashflow_forecaster",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "c251b2991aadccbb37a98268ad2ba2d367f4463ff0ed714b12f8104fd0ca7068"
+    },
+    {
+      "id": 91,
+      "alias": "MDP-08",
+      "source": "e49678e4a854e1f5cdb1bf1b5d7f928f8c0b32b5",
+      "tests_each": 65,
+      "coverage312": 93.20388349514563,
+      "coverage313": 93.20388349514563,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "order-book-visualizer",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-08-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-08-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-08-new-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-08-new-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/order-book-visualizer/dist/order_book_visualizer-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-08-new-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys;from pathlib import Path;p=Path(sys.argv[1]);m=importlib.import_module(sys.argv[2]+\".boundary\");r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\");assert r[\"data\"];print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/order-book-visualizer",
+            "order_book_visualizer"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/order-book-visualizer/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=order_book_visualizer",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-08-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/MDP-08-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=order_book_visualizer",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "00c19762d28f68632d6a41245f34dc10a04c88542a9fa7487b90757a83b171ca"
+    },
+    {
+      "id": 92,
+      "alias": "QSP-01",
+      "source": "b6c214096880b6fd8522fa535f8b80ce3b4f5240",
+      "tests_each": 93,
+      "coverage312": 91.48230088495575,
+      "coverage313": 91.48230088495575,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "backtesting-engine-from-scratch",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-01-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-01-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-01-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-01-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/backtesting-engine-from-scratch/dist/backtesting_engine_from_scratch-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-01-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/backtesting-engine-from-scratch",
+            "backtesting_engine_from_scratch"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/backtesting-engine-from-scratch/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=backtesting_engine_from_scratch",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-01-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-01-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=backtesting_engine_from_scratch",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "docs",
+          "command": [
+            "python3",
+            "tools/validate_docs.py"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "023cc76c8e156a01de7454ddb51bd6db0f51fcc956184351ca03da72e33a5a68"
+    },
+    {
+      "id": 93,
+      "alias": "QSP-02",
+      "source": "2a9e9b11e5be4f2937d7154d6a45932e7535c8ca",
+      "tests_each": 74,
+      "coverage312": 92.90989660265879,
+      "coverage313": 92.90989660265879,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "option-pricer",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-02-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-02-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-02-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-02-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/option-pricer/dist/option_pricer-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-02-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/option-pricer",
+            "option_pricer"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/option-pricer/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=option_pricer",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-02-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-02-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=option_pricer",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "docs",
+          "command": [
+            "python3",
+            "tools/validate_docs.py"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "dc3f464a723f75ec9e2214a2291720f20dbdd5055e5c442e74f3075af565374d"
+    },
+    {
+      "id": 94,
+      "alias": "QSP-03",
+      "source": "76c39f8d273a55db1c376d63059f05d1dc788cfd",
+      "tests_each": 71,
+      "coverage312": 95.19094766619519,
+      "coverage313": 95.19094766619519,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "robust-strategy",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-03-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-03-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-03-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-03-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/robust-strategy/dist/robust_strategy-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-03-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/robust-strategy",
+            "robust_strategy"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/robust-strategy/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=robust_strategy",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-03-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-03-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=robust_strategy",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "docs",
+          "command": [
+            "python3",
+            "tools/validate_docs.py"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "2a43e61aea890016cd5b213d8636d99fc745d46290db8f474b3634d6d057c496"
+    },
+    {
+      "id": 95,
+      "alias": "QSP-04",
+      "source": "7ea0ccb655a8904949991973277d8fc719e1a8d3",
+      "tests_each": 71,
+      "coverage312": 92.55172413793103,
+      "coverage313": 92.55172413793103,
+      "checks": [
+        {
+          "check": "cli",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "risk-model",
+            "run",
+            "--file",
+            "examples/request.json",
+            "--policy",
+            "examples/policy.json",
+            "--principal",
+            "researcher"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "export",
+          "command": [
+            "uv",
+            "export",
+            "--locked",
+            "--format",
+            "requirements.txt",
+            "--all-groups",
+            "--no-emit-project",
+            "--output-file",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-04-requirements.txt"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "audit",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "pip-audit",
+            "--disable-pip",
+            "--require-hashes",
+            "-r",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-04-requirements.txt",
+            "--progress-spinner",
+            "off"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "sync313",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.13"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-env",
+          "command": [
+            "uv",
+            "venv",
+            "--python",
+            "3.12",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-04-wheel"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-install",
+          "command": [
+            "uv",
+            "pip",
+            "install",
+            "--python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-04-wheel/bin/python",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/risk-model/dist/risk_model-0.1.0-py3-none-any.whl"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "wheel-independent",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-04-wheel/bin/python",
+            "-c",
+            "import importlib,json,sys; from pathlib import Path; p=Path(sys.argv[1]); m=importlib.import_module(sys.argv[2]+\".boundary\"); r=m.execute(json.loads((p/\"examples/request.json\").read_text()),json.loads((p/\"examples/policy.json\").read_text()),\"researcher\"); assert r[\"data\"]; print(r[\"project_id\"],r[\"output_sha256\"])",
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/risk-model",
+            "risk_model"
+          ],
+          "cwd": "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206",
+          "exit_code": 0
+        },
+        {
+          "check": "format",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests312",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/risk-model/.venv/bin/python",
+            "-m",
+            "pytest",
+            "--cov=risk_model",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage312.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "version313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-04-real313/bin/python",
+            "-c",
+            "import sys; assert sys.version_info[:2]==(3,13);print(sys.version)"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "tests313",
+          "command": [
+            "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/fintech-final-20261206/QSP-04-real313/bin/python",
+            "-m",
+            "pytest",
+            "--cov=risk_model",
+            "--cov-report=term-missing",
+            "--cov-report=json:.local/fintech-coverage313.json",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "docs",
+          "command": [
+            "python3",
+            "tools/validate_docs.py"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "lint",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "format-check",
+          "command": [
+            "uv",
+            "run",
+            "--locked",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "build",
+          "command": [
+            "uv",
+            "build",
+            "--no-build-isolation"
+          ],
+          "exit_code": 0
+        },
+        {
+          "check": "whitespace",
+          "command": [
+            "git",
+            "diff",
+            "--check"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "source_tree_sha256": "f8451f76bd1ae8897aaa5aee31b7dc985844c084552281b80b15fed72942b874"
+    }
+  ]
+}

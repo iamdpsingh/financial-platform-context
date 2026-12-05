@@ -1,8 +1,12 @@
 # Progress
 
-As of 2026-12-05 (Asia/Kolkata): **95 scoped component/projects**. Original 01–80 canonical implementations, 81–83 standalone AI projects and new formal 84–95 standalone fintech entries are tracked separately. Earlier prototype/software-completion records below are historical; they do not establish full standalone acceptance or perfection. See [full fintech plan](docs/planning/standalone-fintech-projects.md) and the main registry/roadmap.
+As of 2026-12-06 (Asia/Kolkata): **95 scoped component/projects**. Original 01–80 canonical implementations, 81–83 standalone AI projects and new formal 84–95 standalone fintech entries are tracked separately. Earlier prototype/software-completion records below are historical; they do not establish full standalone acceptance or perfection. See [full fintech plan](docs/planning/standalone-fintech-projects.md) and the main registry/roadmap.
 
-## Standalone AI projects — 81–83 (Completed v0.2)
+## Current standalone fintech verification — 2026-12-06
+
+Formal IDs 84–95 each have separate source repositories and verified offline domain engines/private run workspaces. **817 tests pass on each of Python3.12 and Python3.13**, with >=90% coverage per project. Project81's finite-input/privacy/resource fixes pass **93 tests on each version, 91.24% coverage**, plus smoke, frozen benchmark, recovery drills, package and advisory checks. Full standalone acceptance remains IN_PROGRESS. [Exact source, commands and gaps](docs/verification/fintech-20261206/REPORT.md) · [twelve-source runtime registry](standalone-runtime-projects.json).
+
+## Historical standalone AI release record — 81–83 (v0.2)
 
 | ID | Component | Repository / verified evidence |
 | --- | --- | --- |
