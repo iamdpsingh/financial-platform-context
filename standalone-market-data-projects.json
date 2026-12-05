@@ -59,7 +59,8 @@
         "repository_name": "arthaventure-10k-risk-language-detector",
         "module": "av_risk_10k_risk_language_detector",
         "tested_commit": "82ceab7ffbb8e9705beb0e2ac4c33d11d238391a"
-      }
+      },
+      "component_id": 84
     },
     {
       "id": "MDP-02",
@@ -115,7 +116,8 @@
         "repository_name": "arthaventure-insider-trade-watcher",
         "module": "av_insider_trade_watcher",
         "tested_commit": "011b048e38a56c001bbe244d64e47615d5bba999"
-      }
+      },
+      "component_id": 85
     },
     {
       "id": "MDP-03",
@@ -171,7 +173,8 @@
         "repository_name": "arthaventure-options-flow-scanner",
         "module": "av_options_flow_scanner",
         "tested_commit": "313b8b5ccca38b2177a1e53a02fb556c9abe6bae"
-      }
+      },
+      "component_id": 86
     },
     {
       "id": "MDP-04",
@@ -228,7 +231,8 @@
         "repository_name": "arthaventure-crash-replay-stress-tester",
         "module": "av_crash_replay_stress_tester",
         "tested_commit": "2f310cb9ba3d9ac3f1b4b028fa31bdf3f44e2172"
-      }
+      },
+      "component_id": 87
     },
     {
       "id": "MDP-05",
@@ -285,7 +289,8 @@
         "repository_name": "arthaventure-earnings-call-tone-tracker",
         "module": "av_earnings_call_tone_tracker",
         "tested_commit": "a68ac82d9461a1984f66cdd7b53cd20935a899fc"
-      }
+      },
+      "component_id": 88
     },
     {
       "id": "MDP-06",
@@ -341,7 +346,8 @@
         "repository_name": "arthaventure-sector-correlation-heatmap",
         "module": "av_sector_correlation_heatmap",
         "tested_commit": "748c0bc2afb7cf5f0d97382d2cb31304ad39216e"
-      }
+      },
+      "component_id": 89
     },
     {
       "id": "MDP-07",
@@ -398,7 +404,8 @@
         "repository_name": "arthaventure-dividend-cashflow-forecaster",
         "module": "av_dividend_cashflow_forecaster",
         "tested_commit": "465c4778a09ea46381727b6a6f45bdb134abff2a"
-      }
+      },
+      "component_id": 90
     },
     {
       "id": "MDP-08",
@@ -455,7 +462,8 @@
         "repository_name": "arthaventure-order-book-visualizer",
         "module": "av_order_book_visualizer",
         "tested_commit": "4d04ac8225ae2036165e605a865260826d3dc766"
-      }
+      },
+      "component_id": 91
     }
   ]
 }

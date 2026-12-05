@@ -1,6 +1,6 @@
 # Progress
 
-As of 2026-12-05 (Asia/Kolkata): **83/83 components completed across v0.1/v0.2 documented scopes (01–80 consolidated; 81–83 standalone projects).** Components 01–80 passed v0.2 platform verification (`1,286` tests per Python version), and standalone projects 81–83 now pass independent SDK/CLI/FastAPI verification, RBAC/HMAC audit checks, frozen evaluation benchmarks, `>=90%` coverage, `ruff`, `pip-audit`, and `uv build` on both Python 3.12 and 3.13. Production live-capital execution, real-money brokerage custody, and cloud multi-node deployment remain outside offline test scope.
+As of 2026-12-05 (Asia/Kolkata): **95 scoped component/projects**. Original 01–80 canonical implementations, 81–83 standalone AI projects and new formal 84–95 standalone fintech entries are tracked separately. Earlier prototype/software-completion records below are historical; they do not establish full standalone acceptance or perfection. See [full fintech plan](docs/planning/standalone-fintech-projects.md) and the main registry/roadmap.
 
 ## Standalone AI projects — 81–83 (Completed v0.2)
 

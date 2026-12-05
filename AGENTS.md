@@ -22,7 +22,7 @@ Update the registry when repository mappings or dependencies are verified. Recor
 
 ## Strict workspace purpose
 
-This workspace is strictly for developing and testing the 83 components listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
+This workspace is strictly for developing and testing the 95 components/projects listed in `financial-platform-context/MASTER_SCOPE.md`. Keep unrelated projects and work outside this folder.
 
 Component 01–80 implementations and tests belong in their own component folders here; 81–83 belong in their separate project repositories. Shared scope and evidence remain central.
 
@@ -51,3 +51,9 @@ The user explicitly authorized eight independent projects from the market-data g
 ## Neutral standalone identities and four quantitative projects — 2026-12-05
 
 The user clarified that the eight MDP projects are independent products reusable by multiple projects, required removal of the arthaventure- prefix, authorized separate GitHub publication, and added four independent quantitative projects. Read STANDALONE_PROJECTS.md, standalone-market-data-projects.json, standalone-quant-projects.json and the two plans. QSP-01–QSP-04 source stays in separate YANTRIKA folders: backtesting-engine-from-scratch, option-pricer, robust-strategy and risk-model. Their initial implementation status is NOT_STARTED. Preserve old evidence/history, all original 01–83 IDs and archived legacy repos. New public MIT repos use neutral repository/distribution/module/CLI names; ArthaVenture and other applications are optional consumers. Do not present project plans or document checks as implemented finance software.
+
+## First-class fintech product IDs and current local-only instruction
+
+User clarification on 2026-12-05 promotes the twelve neutral standalone products to formal IDs 84–95, preserving MDP/QSP aliases and 01–83. Treat them as full standalone fintech products at the same main scope/registry/roadmap level as 81–83. Read docs/planning/standalone-fintech-projects.md and standalone-fintech-projects.json. Source remains in independent sibling repos; do not copy it into the 01–80 implementation-folder catalog. Project 81 is also included in the current fintech quality work.
+
+The user explicitly prohibits pushes on 2026-12-05, Asia/Kolkata. Keep all current work local, use honest feature-based commits and actual test/source evidence, and defer publication until 2026-12-06 or later. Local pre-push guards enforce the date; never bypass them, force-push or backdate/manufacture commits. This overrides older instructions to push immediately after milestones. Tomorrow's publication must reconcile remotes and only include explicitly prepared, tested work.

@@ -36,7 +36,8 @@
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "DOCUMENTATION_VERIFIED",
       "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md",
+      "component_id": 92
     },
     {
       "id": "QSP-02",
@@ -69,7 +70,8 @@
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "DOCUMENTATION_VERIFIED",
       "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md",
+      "component_id": 93
     },
     {
       "id": "QSP-03",
@@ -109,7 +111,8 @@
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "DOCUMENTATION_VERIFIED",
       "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md",
+      "component_id": 94
     },
     {
       "id": "QSP-04",
@@ -146,7 +149,8 @@
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "DOCUMENTATION_VERIFIED",
       "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md",
+      "component_id": 95
     }
   ]
 }

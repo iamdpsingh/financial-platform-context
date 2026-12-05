@@ -1,6 +1,6 @@
 # Master Scope — Global Financial Intelligence & Quantitative Trading Platform
 
-Source: user-provided master list, received 2026-12-03. This document retains only the component list, functionality, and inspiration. Original IDs 01–78 and component names are preserved. On 2026-12-04 the user added 79 — RL-Based Market Maker and 80 — Deep Hedging for Options, bringing the scope to 80 components at that point. The user subsequently added full standalone project components 81–83 on the same date; current scope is 83 components. The accompanying ML/AI notes are [reference material](docs/research/quantitative-ml-reference-2026-12-04.md), not an adopted algorithm ranking or additional component list.
+Source: user-provided master list, received 2026-12-03. This document retains only the component list, functionality, and inspiration. Original IDs 01–78 and component names are preserved. On 2026-12-04 the user added 79 — RL-Based Market Maker and 80 — Deep Hedging for Options, bringing the scope to 80 components at that point. The user subsequently added full standalone project components 81–83 on the same date; the scope at that point was 83 components. Current scope is **95 components/projects**, including twelve full standalone fintech projects added at the same level on 2026-12-05. The accompanying ML/AI notes are [reference material](docs/research/quantitative-ml-reference-2026-12-04.md), not an adopted algorithm ranking or additional component list.
 
 ## **1. Global Intelligence**
 
@@ -172,3 +172,22 @@ Added by user direction on 2026-12-05: eight standalone projects also serve as c
 ## Four additional standalone quantitative products — 2026-12-05
 
 QSP-01 Backtesting Engine from Scratch, QSP-02 Option Pricer, QSP-03 Robust Strategy and QSP-04 Risk Model are independent projects with separate neutral-name public repositories and reusable component boundaries. Their [full scopes and acceptance plans](docs/planning/standalone-quant-projects.md) and [machine registry](standalone-quant-projects.json) distinguish planned implementation from setup/publication. The eight MDP projects likewise retain independent ownership and neutral names; the [twelve-project catalog](STANDALONE_PROJECTS.md) is the canonical navigation entry point. Original IDs 01–83 remain unchanged; new project IDs supplement rather than renumber them.
+
+## **11. Standalone Fintech Project Components — 84–95**
+
+These twelve are full standalone products and reusable components, just like 81–83, with their own repos and [full acceptance plan](docs/planning/standalone-fintech-projects.md). Preserve MDP/QSP aliases for existing traces; they are not substitutes for primary scope membership.
+
+| ID | Project/component | Alias | Required behavior |
+| --- | --- | --- | --- |
+| 84 | [10-K Risk-Language Detector](https://github.com/iamdpsingh/10k-risk-language-detector) | MDP-01 | Full standalone fintech project; versioned reusable component outputs |
+| 85 | [Insider-Trade Watcher](https://github.com/iamdpsingh/insider-trade-watcher) | MDP-02 | Full standalone fintech project; versioned reusable component outputs |
+| 86 | [Options Flow Scanner](https://github.com/iamdpsingh/options-flow-scanner) | MDP-03 | Full standalone fintech project; versioned reusable component outputs |
+| 87 | [Crash Replay Stress-Tester](https://github.com/iamdpsingh/crash-replay-stress-tester) | MDP-04 | Full standalone fintech project; versioned reusable component outputs |
+| 88 | [Earnings-Call Tone Tracker](https://github.com/iamdpsingh/earnings-call-tone-tracker) | MDP-05 | Full standalone fintech project; versioned reusable component outputs |
+| 89 | [Sector Correlation Heatmap](https://github.com/iamdpsingh/sector-correlation-heatmap) | MDP-06 | Full standalone fintech project; versioned reusable component outputs |
+| 90 | [Dividend Cashflow Forecaster](https://github.com/iamdpsingh/dividend-cashflow-forecaster) | MDP-07 | Full standalone fintech project; versioned reusable component outputs |
+| 91 | [Order-Book Visualizer](https://github.com/iamdpsingh/order-book-visualizer) | MDP-08 | Full standalone fintech project; versioned reusable component outputs |
+| 92 | [Backtesting Engine from Scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch) | QSP-01 | Full standalone fintech project; versioned reusable component outputs |
+| 93 | [Option Pricer](https://github.com/iamdpsingh/option-pricer) | QSP-02 | Full standalone fintech project; versioned reusable component outputs |
+| 94 | [Robust Strategy](https://github.com/iamdpsingh/robust-strategy) | QSP-03 | Full standalone fintech project; versioned reusable component outputs |
+| 95 | [Risk Model](https://github.com/iamdpsingh/risk-model) | QSP-04 | Full standalone fintech project; versioned reusable component outputs |
