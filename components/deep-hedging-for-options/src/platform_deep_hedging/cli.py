@@ -8,6 +8,7 @@ from pathlib import Path
 from .engine import assess, evaluate, evaluate_paths, train
 from .inference import hedge
 from .market import config_from
+from .torch_hedge import train_torch_deep_hedger
 
 
 def pairs(items):
@@ -62,6 +63,11 @@ def run(body):
         if set(body) - {"action", "artifact", "observation", "max_age_seconds"}:
             raise ValueError("Unknown inference field")
         return hedge(**{k: v for k, v in body.items() if k != "action"})
+    if action == "torch_hedge":
+        config = config_from(body.get("config", {}))
+        return train_torch_deep_hedger(
+            config, **{k: v for k, v in body.items() if k not in {"action", "config"}}
+        )
     raise ValueError("Unsupported action")
 
 

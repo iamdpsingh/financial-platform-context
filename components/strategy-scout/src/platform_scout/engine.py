@@ -1,11 +1,28 @@
 """Bounded deterministic hypothesis templates, not an LLM or alpha claim."""
 
 from .common import digest, integer, num, obj, precision, rows, stamp, text
+from .discovery import bayesian_gp_search, discover_symbolic_alphas
 from .protocol import observations, specification
 
 
 @precision
 def analyze(r):
+    if isinstance(r, dict) and r.get("mode") in {"symbolic_discovery", "bayesian_search"}:
+        if r["mode"] == "symbolic_discovery":
+            return discover_symbolic_alphas(
+                r["features"],
+                r["forward_returns"],
+                population_size=int(r.get("population_size", 16)),
+                generations=int(r.get("generations", 4)),
+                seed=int(r.get("seed", 42)),
+            )
+        return bayesian_gp_search(
+            r["observations"],
+            r["bounds"],
+            n_candidates=int(r.get("n_candidates", 3)),
+            seed=int(r.get("seed", 42)),
+        )
+
     obj(
         r, ["as_of", "symbol", "history", "evidence", "windows", "thresholds", "known_fingerprints"]
     )

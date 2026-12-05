@@ -6,6 +6,7 @@ from decimal import Decimal
 from scipy import stats
 
 from .common import day, digest, integer, num, obj, rows, stamp, text
+from .cv_metrics import combinatorial_purged_cv_pbo, deflated_sharpe_ratio, purged_kfold_splits
 from .runtime import Runtime
 
 
@@ -142,4 +143,31 @@ class Validator(Runtime):
 
 
 def analyze(request):
+    if isinstance(request, dict) and request.get("action") in {
+        "purged-kfold",
+        "deflated-sharpe",
+        "cpcv-pbo",
+    }:
+        act = request["action"]
+        if act == "purged-kfold":
+            return {
+                "splits": purged_kfold_splits(
+                    int(request["n_samples"]),
+                    n_splits=int(request.get("n_splits", 5)),
+                    purge_gap=int(request.get("purge_gap", 2)),
+                    embargo_count=int(request.get("embargo_count", 1)),
+                )
+            }
+        if act == "deflated-sharpe":
+            return deflated_sharpe_ratio(
+                request["returns"],
+                n_trials=int(request["n_trials"]),
+                periods_per_year=int(request.get("periods_per_year", 252)),
+            )
+        return combinatorial_purged_cv_pbo(
+            request["strategy_returns"],
+            n_groups=int(request.get("n_groups", 6)),
+            k_test=int(request.get("k_test", 2)),
+            purge_gap=int(request.get("purge_gap", 1)),
+        )
     return Validator().handle(request)

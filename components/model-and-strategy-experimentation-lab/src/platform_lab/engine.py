@@ -1,6 +1,7 @@
 """Immutable content-addressed local experiments over a fixed safe interpreter."""
 
 from .common import canonical, digest, integer, obj, text
+from .ml_lab import run_ml_experiment
 from .protocol import artifact, decision
 from .runtime import Runtime
 
@@ -75,4 +76,6 @@ class Lab(Runtime):
 
 
 def analyze(request):
+    if isinstance(request, dict) and request.get("action") == "ml-experiment":
+        return run_ml_experiment(request)
     return Lab().handle(request)

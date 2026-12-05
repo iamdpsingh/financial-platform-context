@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .engine import config_from, evaluate, train
 from .inference import quote
+from .ppo import train_ppo_market_maker
 from .protocol import assess, select
 from .replay import replay
 
@@ -85,6 +86,11 @@ def run(body):
         if set(body) - {"action", "artifact", "observation", "max_age_seconds"}:
             raise ValueError("Unknown inference field")
         return quote(**{k: v for k, v in body.items() if k != "action"})
+    if action == "ppo_train":
+        config = config_from(body.get("config", {}))
+        return train_ppo_market_maker(
+            config, **{k: v for k, v in body.items() if k not in {"action", "config"}}
+        )
     raise ValueError("Unsupported action")
 
 
