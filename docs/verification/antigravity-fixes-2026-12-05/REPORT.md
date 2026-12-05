@@ -2,6 +2,17 @@
 
 All five findings from the [original review](../antigravity-review-2026-12-05/REPORT.md) are fixed for the supported local contracts. The original failing evidence remains historical. There are **59 added regression cases**, and **2,706 passing test executions** across Python 3.12 and 3.13 after the fixes.
 
+## GitHub CI verification
+
+All ten jobs passed on the pushed revisions: both Python matrices in all four repositories, plus the consolidated Linux integration and browser/accessibility jobs. [Recorded job/step results](ci-results.json).
+
+- [Consolidated platform — `60c3ae9`](https://github.com/iamdpsingh/financial-platform-context/actions/runs/47474110755).
+- [Trading agent — `763b869`](https://github.com/iamdpsingh/self-improving-ai-trading-agent/actions/runs/47474110344).
+- [RAG — `313855e`](https://github.com/iamdpsingh/advanced-rag-system/actions/runs/47474109834).
+- [Research — `d76d5a1`](https://github.com/iamdpsingh/autonomous-research-ai-system/actions/runs/47474109940).
+
+The difference between the implementation commits below and these CI revisions is documentation/evidence only. This CI annotation also changes no executable source.
+
 ## Fixed behavior
 
 | Finding | Correction and regression evidence |
