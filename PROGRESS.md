@@ -6,9 +6,11 @@ As of 2026-12-05 (Asia/Kolkata): **83/83 components completed across v0.1/v0.2 d
 
 | ID | Component | Repository / verified evidence |
 | --- | --- | --- |
-| 81 | Self-Improving AI Trading Agent | [Repository](https://github.com/iamdpsingh/self-improving-ai-trading-agent) (`241e19c`) — 3 tests, 92.17% cov, smoke + 3-regime frozen benchmark (0.73s), Python 3.12 & 3.13 PASS |
+| 81 | Self-Improving AI Trading Agent | [Repository](https://github.com/iamdpsingh/self-improving-ai-trading-agent) (`a95b571`) — 3 tests, 92.17% cov, smoke + 3-regime frozen benchmark (0.73s), Python 3.12 & 3.13 PASS |
 | 82 | Advanced RAG System | [Repository](https://github.com/iamdpsingh/advanced-rag-system) (`632b6c1`) — 2 tests, 91.33% cov, smoke + frozen benchmark (0.01s, Recall@3=1.00, MRR=0.88), Python 3.12 & 3.13 PASS |
 | 83 | Autonomous Research AI System | [Repository](https://github.com/iamdpsingh/autonomous-research-ai-system) (`6e38260`) — 3 tests, 90.99% cov, smoke + 6-task frozen benchmark (0.02s), Python 3.12 & 3.13 PASS |
+
+Real end-to-end cross-project integration (`82 -> 83 -> 81`) verified via [tools/integration_standalone_projects.py](tools/integration_standalone_projects.py) (`hypothesis=H1, winner=hist_gbm, promoted=True`).
 
 Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research notes are [reference only](docs/research/quantitative-ml-reference-2026-12-04.md). The original 78 suites retain 1,020 tests. The completed 79/80 suites add 204 tests (1,224 across all 80 folders), freshly passed on Python 3.12/3.13 locally and in CI. [Full standalone-project acceptance](docs/planning/standalone-ai-projects.md) applies to 81–83; the current release evidence closes the documented 79/80 research-software scopes; 81–83 retain their full-project acceptance requirements.
 

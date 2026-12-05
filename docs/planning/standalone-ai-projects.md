@@ -1,6 +1,6 @@
 # Full standalone AI project components — 81–83
 
-Added by the user on 2026-12-04. Each entry is both a platform component and a full independently usable industrial project, with its own public MIT repository and Dhruv Pratap Singh attribution. Their separate public repositories now contain requirements and licensing; all three implementations are **not started**. Names, objectives, applications and the standalone/full-project requirement are confirmed; the detailed engineering breakdown below is a proposed planning baseline. Stack, model/provider choices, supported domains, datasets, budgets, topology and quantitative acceptance thresholds must be established before implementation.
+Added by the user on 2026-12-04. Each entry is both a platform component and a full independently usable industrial project, with its own public MIT repository and Dhruv Pratap Singh attribution. **Completed v0.2 standalone releases on 2026-12-05** (`self-improving-ai-trading-agent`, `advanced-rag-system`, `autonomous-research-ai-system`). The planning breakdown below records the agreed baseline scope and acceptance gates.
 
 | ID | Project/component | Primary objective | User-stated potential applications |
 | --- | --- | --- | --- |
@@ -59,4 +59,4 @@ The [supplied quantitative ML/AI notes](../research/quantitative-ml-reference-20
 
 Select appropriate techniques/examples during each project's design, validate their claims and compatibility, and check upstream terms before reuse. No upstream code is imported by this planning update.
 
-Current count: **83 components; 80 completed documented local/research v0.1 scopes; 3 not started (81–83)**. Only these three full standalone projects remain not started. Components 79/80 have completed research-software releases with both saved model candidates explicitly rejected. All earlier 1,020-test suites and 78-component integration/CI evidence exclude the additions. Broader full-feature/production milestones for the existing components remain separate and are not closed by the local research releases.
+Current count: **83 components: 80 completed consolidated v0.2 component folders + 3 completed standalone AI project repositories (81–83)**. Broader production topology, live-capital trading, and hosted cloud deployments remain outside offline local/CI test scope.
