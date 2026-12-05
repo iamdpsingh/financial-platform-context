@@ -22,7 +22,7 @@ The following full standalone projects remain in separate public repositories:
 
 | ID | Project repository | Actual status |
 | --- | --- | --- |
-| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Implemented v0.2; full-project acceptance pending. Tested `51c73d5`: 35 tests / 93.64% coverage on 3.12 & 3.13 |
+| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Implemented v0.3; full-project acceptance pending. Tested `0922bdc`: 70 tests / 91.21% coverage on 3.12 & 3.13; [seven backend findings fixed](https://github.com/iamdpsingh/self-improving-ai-trading-agent/blob/0922bdc9fae24ee6f84f3c7c0c2b371b4cab8b2a/docs/verification/2026-12-05-backend-fixes/REPORT.md) |
 | 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system) | Implemented v0.2; full-project acceptance pending. Tested `a1f979d`: 11 tests / 91.70% coverage on 3.12 & 3.13 |
 | 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system) | Implemented v0.2; full-project acceptance pending. Tested `00211f9`: 12 tests / 91.18% coverage on 3.12 & 3.13 |
 
