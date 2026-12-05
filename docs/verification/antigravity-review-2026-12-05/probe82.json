@@ -1,0 +1,20 @@
+{
+  "before": {
+    "valid": true,
+    "count": 2,
+    "head_hmac": "a4f2eb0544b9db4e160989e38ae68335519ede96fc3a2d1e40e2adb3e87467ab"
+  },
+  "restore_result": {
+    "valid": false,
+    "count": 1,
+    "broken_seq": 1
+  },
+  "after": {
+    "valid": false,
+    "count": 1,
+    "broken_seq": 1
+  },
+  "live_actions_after_restore": [
+    "tampered"
+  ]
+}

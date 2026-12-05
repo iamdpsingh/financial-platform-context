@@ -1,0 +1,25 @@
+{
+  "loop_status": 200,
+  "researcher_auto_promoted": true,
+  "direct_promote_status": 403,
+  "deployment_count": 1,
+  "deployment_actor": "researcher",
+  "artifact": [
+    {
+      "framework": "sklearn_hist_gbm",
+      "model_id": "hist_gbm",
+      "version": 1,
+      "weights": {
+        "max_depth": 3,
+        "n_trees": 40,
+        "seed": 42
+      }
+    }
+  ],
+  "future_availability_accepted": true,
+  "features_unchanged": true,
+  "invalid_generated_dates": [
+    "2025-02-29T16:00:00Z",
+    "2025-02-30T16:00:00Z"
+  ]
+}

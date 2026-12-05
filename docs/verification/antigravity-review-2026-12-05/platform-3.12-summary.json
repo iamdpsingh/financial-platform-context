@@ -1,0 +1,8650 @@
+{
+  "python": "3.12",
+  "projects": 80,
+  "pending_component_ids": [],
+  "dirty_preview": false,
+  "passed": true,
+  "test_count": 1286,
+  "components": [
+    {
+      "slug": "ai-model-serving",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.306
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.427
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.041
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_models",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 11.426,
+          "passed_tests": 25,
+          "coverage": "92.17"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 8.603
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.224
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.999
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/ai-model-serving/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.693
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "algorithmic-trading-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.047
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.38
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.025
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_algo",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.03,
+          "passed_tests": 10,
+          "coverage": "99.05"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.537
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.155
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 2.113
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/algorithmic-trading-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.568
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "alternative-data-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.052
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.331
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.029
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_alternative",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.014,
+          "passed_tests": 12,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.449
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.064
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.624
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/alternative-data-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.503
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "audit-and-governance",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.06
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.396
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_audit",
+            "--cov-report=term-missing",
+            "--cov-fail-under=95"
+          ],
+          "exit_code": 0,
+          "seconds": 1.676,
+          "passed_tests": 78,
+          "coverage": "99.21"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.591
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.049
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.861
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/audit-and-governance/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.574
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "automated-risk-enforcement",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.058
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.443
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.034
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_enforcement",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.196,
+          "passed_tests": 9,
+          "coverage": "98.66"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.77
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.109
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.63
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/automated-risk-enforcement/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.436
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "backtesting-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.085
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.358
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.032
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_backtest",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 3.635,
+          "passed_tests": 13,
+          "coverage": "98.53"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.728
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.26
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 2.406
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/backtesting-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.609
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "bull-vs-bear-ai-debate",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.046
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.347
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_debate",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.008,
+          "passed_tests": 11,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.454
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.091
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.926
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/bull-vs-bear-ai-debate/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.756
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "capital-and-margin-management",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.05
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.351
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.028
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_margin",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.879,
+          "passed_tests": 9,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.425
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.046
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.616
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/capital-and-margin-management/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.546
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "commodity-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.07
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.381
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_commodities",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.14,
+          "passed_tests": 16,
+          "coverage": "99.37"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.467
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.066
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.898
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/commodity-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.889
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "corporate-fundamental-analysis",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.065
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.385
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_fundamentals",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.155,
+          "passed_tests": 12,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.476
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.066
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.675
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/corporate-fundamental-analysis/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.548
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "cross-asset-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.159
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.354
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_crossasset",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 16.729,
+          "passed_tests": 6,
+          "coverage": "98.54"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 3.335
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.613
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.439
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/cross-asset-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.548
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "currency-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.051
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.339
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.025
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_fx",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.803,
+          "passed_tests": 12,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.391
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.046
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.53
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/currency-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.65
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "data-quality-and-reconciliation",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.052
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.375
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.028
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_quality",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.284,
+          "passed_tests": 31,
+          "coverage": "97.25"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.725
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.159
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.774
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/data-quality-and-reconciliation/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.641
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "deep-hedging-for-options",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.239
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.422
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.029
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_deep_hedging",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 15.366,
+          "passed_tests": 97,
+          "coverage": "98.85"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 3.501
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.163
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.528
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/deep-hedging-for-options/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.434
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "derivatives-analytics",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.177
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.341
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.028
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_derivatives",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 13.461,
+          "passed_tests": 11,
+          "coverage": "98.47"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 3.017
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.118
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.665
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/derivatives-analytics/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.666
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "earnings-call-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.09
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.342
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.029
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_transcripts",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 11.035,
+          "passed_tests": 12,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 2.323
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.161
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.886
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/earnings-call-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.755
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "earnings-call-stress-detector",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.042
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.348
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.033
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_acoustics",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.05,
+          "passed_tests": 9,
+          "coverage": "98.72"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.451
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.312
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.857
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/earnings-call-stress-detector/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.647
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "economic-forecasting",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.155
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.357
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.031
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_forecasting",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 18.116,
+          "passed_tests": 15,
+          "coverage": "99.58"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 3.755
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.511
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 3.721
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/economic-forecasting/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.628
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "economic-scenario-simulator",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.086
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.374
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_scenario",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.022,
+          "passed_tests": 23,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.473
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.072
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.724
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/economic-scenario-simulator/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.614
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "equity-market-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.06
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.41
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.037
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_equities",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.978,
+          "passed_tests": 17,
+          "coverage": "95.88"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.536
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.118
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.801
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/equity-market-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.814
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "execution-management-system",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.056
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.366
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.028
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_execution",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.139,
+          "passed_tests": 9,
+          "coverage": "99.62"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.504
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.131
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.801
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/execution-management-system/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.618
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-data-ingestion",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.069
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.359
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.028
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_ingestion",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 2.254,
+          "passed_tests": 28,
+          "coverage": "93.38"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.381
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.198
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.851
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-data-ingestion/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.726
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-data-lakehouse",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.09
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.368
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_lakehouse",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 5.124,
+          "passed_tests": 26,
+          "coverage": "95.17"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.822
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.524
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.825
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-data-lakehouse/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.529
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-digital-twin",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.08
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.419
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_twin",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.757,
+          "passed_tests": 6,
+          "coverage": "99.03"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.527
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.092
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.65
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-digital-twin/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.575
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-filing-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.058
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.373
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.04
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_filings",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.403,
+          "passed_tests": 20,
+          "coverage": "97.43"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.724
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.194
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 2.333
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-filing-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.591
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-knowledge-graph",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.077
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.321
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.025
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_graph",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 3.086,
+          "passed_tests": 14,
+          "coverage": "98.53"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.622
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.167
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.46
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-knowledge-graph/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.444
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-news-verification",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.161
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.369
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.033
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_verification",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 12.578,
+          "passed_tests": 12,
+          "coverage": "97.14"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.812
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.749
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.815
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-news-verification/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.543
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-research-report-generator",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.056
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.361
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.035
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_reports",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.109,
+          "passed_tests": 13,
+          "coverage": "99.35"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.476
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.081
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 2.069
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-research-report-generator/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.713
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-risk-management",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.111
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.405
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_riskmetrics",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 8.152,
+          "passed_tests": 10,
+          "coverage": "97.35"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.531
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.606
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.466
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-risk-management/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.526
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "financial-valuation-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.066
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.391
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.044
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_valuation",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.013,
+          "passed_tests": 12,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.435
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.055
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 2.37
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/financial-valuation-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.583
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "fixed-income-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.084
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.409
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.033
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_bonds",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 7.576,
+          "passed_tests": 16,
+          "coverage": "97.69"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.035
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.364
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.607
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/fixed-income-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.546
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "geopolitical-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.226
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.491
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.031
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_geopolitics",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.345,
+          "passed_tests": 10,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.452
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.089
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 4.065
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/geopolitical-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.849
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "global-economic-contagion-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.311
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.362
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.032
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_contagion",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 3.409,
+          "passed_tests": 11,
+          "coverage": "98.80"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.675
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.146
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.481
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/global-economic-contagion-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.5
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "global-economic-observatory",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.047
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.347
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.024
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_observatory",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.888,
+          "passed_tests": 10,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.417
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.05
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.839
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/global-economic-observatory/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.731
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "global-event-impact-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.225
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.492
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.031
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_impact",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.314,
+          "passed_tests": 11,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.447
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.046
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 4.352
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/global-event-impact-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 1.001
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "global-news-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.225
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.49
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.031
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_news",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.52,
+          "passed_tests": 11,
+          "coverage": "97.09"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.565
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.124
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 3.729
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/global-news-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.86
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "head-of-desk",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.057
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.371
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.032
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_desk",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.956,
+          "passed_tests": 8,
+          "coverage": "96.43"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.469
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.113
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.548
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/head-of-desk/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.656
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "historical-market-replay",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.051
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.339
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.024
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_replay",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.047,
+          "passed_tests": 10,
+          "coverage": "99.55"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.573
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.097
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.647
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/historical-market-replay/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.564
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "insider-cluster-buy-radar",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.047
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.366
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.025
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_insiders",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.086,
+          "passed_tests": 8,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.548
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.131
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.67
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/insider-cluster-buy-radar/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.474
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "institutional-holding-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.045
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.325
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.031
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_holdings",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.017,
+          "passed_tests": 12,
+          "coverage": "99.63"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.502
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.117
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.482
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/institutional-holding-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.465
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "intelligence-command-centre",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.058
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.384
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.028
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_command",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 3.489,
+          "passed_tests": 15,
+          "coverage": "95.05"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.457
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.108
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.548
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/intelligence-command-centre/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.685
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "limit-order-book",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.06
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.39
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.033
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_book",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.061,
+          "passed_tests": 6,
+          "coverage": "99.12"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.772
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.101
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.769
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/limit-order-book/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.66
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "macroeconomic-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.072
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.369
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.026
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_macro",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.877,
+          "passed_tests": 6,
+          "coverage": "99.52"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.468
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.095
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.466
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/macroeconomic-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.484
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "market-data-distribution",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.067
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.428
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.044
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_feed",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 3.256,
+          "passed_tests": 6,
+          "coverage": "99.53"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.578
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.13
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.805
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/market-data-distribution/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.577
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "market-microstructure-analytics",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.056
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.39
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.023
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_microstructure",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.915,
+          "passed_tests": 8,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.483
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.052
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.572
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/market-microstructure-analytics/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.591
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "market-regime-detection",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.104
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.363
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.035
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_regimes",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 15.047,
+          "passed_tests": 9,
+          "coverage": "97.24"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 2.319
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.962
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.402
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/market-regime-detection/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.519
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "market-sentiment-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.098
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.371
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.037
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_sentiment",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 12.294,
+          "passed_tests": 9,
+          "coverage": "98.17"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 2.21
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.758
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.513
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/market-sentiment-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.631
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "model-and-strategy-experimentation-lab",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.364
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.377
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_lab",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 36.35,
+          "passed_tests": 12,
+          "coverage": "98.60"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 6.649
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.953
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.711
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/model-and-strategy-experimentation-lab/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.577
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "monetary-policy-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.08
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.364
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.025
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_policy",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.928,
+          "passed_tests": 10,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.465
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.098
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.425
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/monetary-policy-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.489
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "monte-carlo-simulation",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.085
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.385
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.032
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_montecarlo",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 9.798,
+          "passed_tests": 11,
+          "coverage": "99.49"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 2.435
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.998
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.822
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/monte-carlo-simulation/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.641
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "multi-agent-orchestration",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.112
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.411
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.025
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_agents",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 8.489,
+          "passed_tests": 25,
+          "coverage": "91.93"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 2.362
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.787
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.876
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/multi-agent-orchestration/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.685
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "order-management-system",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.054
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.395
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.037
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_oms",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.186,
+          "passed_tests": 7,
+          "coverage": "99.13"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.791
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.122
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.741
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/order-management-system/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.6
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "paper-trading-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.047
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.378
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.035
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_paper",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.115,
+          "passed_tests": 9,
+          "coverage": "99.30"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.515
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.138
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.832
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/paper-trading-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.543
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "performance-attribution",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.058
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.368
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.026
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_attribution",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.936,
+          "passed_tests": 8,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.406
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.064
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.75
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/performance-attribution/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.658
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "personal-inflation-tracker",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.054
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.366
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.026
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_inflation",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.959,
+          "passed_tests": 15,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.433
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.057
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.467
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/personal-inflation-tracker/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.484
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "point-in-time-data-management",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.089
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.343
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.026
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_pit",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.754,
+          "passed_tests": 22,
+          "coverage": "96.69"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.097
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.182
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.822
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/point-in-time-data-management/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.619
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "portfolio-exposure-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.06
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.4
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_exposure",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.056,
+          "passed_tests": 8,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.44
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.058
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.607
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/portfolio-exposure-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.492
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "portfolio-management-system",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.06
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.398
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.034
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_portfolio",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.152,
+          "passed_tests": 7,
+          "coverage": "99.23"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.548
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.11
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.753
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/portfolio-management-system/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.542
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "portfolio-optimization-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.172
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.422
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_optimization",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 15.843,
+          "passed_tests": 12,
+          "coverage": "96.86"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 2.685
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.372
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 3.074
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/portfolio-optimization-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.572
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "prediction-accountability-system",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.052
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.349
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.034
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_accountability",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.866,
+          "passed_tests": 8,
+          "coverage": "99.22"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.604
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.086
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.663
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/prediction-accountability-system/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.535
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "prop-firm-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.061
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.378
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_propfirm",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.006,
+          "passed_tests": 10,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.484
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.074
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.873
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/prop-firm-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.623
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "quantitative-validator",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.097
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.38
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_validator",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 9.32,
+          "passed_tests": 16,
+          "coverage": "97.59"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 2.36
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.803
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.88
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/quantitative-validator/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.602
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "real-time-event-processing",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.084
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.436
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.04
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_events",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 2.156,
+          "passed_tests": 19,
+          "coverage": "92.51"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 3.109
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.719
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.856
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/real-time-event-processing/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.565
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "regulatory-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.054
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.34
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.024
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_regulatory",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.0,
+          "passed_tests": 6,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.449
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.087
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.49
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/regulatory-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.519
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "rl-based-market-maker",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.354
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.397
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_market_maker",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 14.242,
+          "passed_tests": 110,
+          "coverage": "98.48"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 7.072
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.195
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.546
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/rl-based-market-maker/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.466
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "security-and-access-management",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.08
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.378
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.034
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_iam",
+            "--cov-report=term-missing",
+            "--cov-fail-under=95"
+          ],
+          "exit_code": 0,
+          "seconds": 12.864,
+          "passed_tests": 79,
+          "coverage": "98.14"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.177
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.818
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.609
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/security-and-access-management/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.603
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "stock-exchange-matching-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.051
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.36
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_matching",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.048,
+          "passed_tests": 7,
+          "coverage": "98.50"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.649
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.142
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.891
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/stock-exchange-matching-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.563
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "strategy-analyst",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.059
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.347
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_analyst",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.182,
+          "passed_tests": 6,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.515
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.069
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.857
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/strategy-analyst/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.619
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "strategy-builder",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.062
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.382
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_builder",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.077,
+          "passed_tests": 5,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.561
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.064
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.816
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/strategy-builder/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.623
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "strategy-designer",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.082
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.337
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_designer",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 6.54,
+          "passed_tests": 6,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 1.328
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.396
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.571
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/strategy-designer/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.753
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "strategy-incubation-system",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.066
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.356
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.029
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_incubator",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.038,
+          "passed_tests": 9,
+          "coverage": "99.66"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.497
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.111
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.5
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/strategy-incubation-system/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.465
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "strategy-registry",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.056
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.38
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.033
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_registry",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.062,
+          "passed_tests": 13,
+          "coverage": "99.42"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.515
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.155
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.615
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/strategy-registry/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.495
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "strategy-scout",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.099
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.362
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.027
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_scout",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 10.784,
+          "passed_tests": 8,
+          "coverage": "99.30"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 3.237
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.917
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.591
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/strategy-scout/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.61
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "strategy-verifier",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.063
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.384
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.037
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_verifier",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.037,
+          "passed_tests": 6,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.504
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.103
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.869
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/strategy-verifier/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.587
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "stress-testing-engine",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.059
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.367
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.034
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_stress",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.035,
+          "passed_tests": 20,
+          "coverage": "99.02"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.481
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.062
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.779
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/stress-testing-engine/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.604
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "supply-chain-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.308
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.362
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.033
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_supply",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.411,
+          "passed_tests": 11,
+          "coverage": "98.25"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.534
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.114
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.888
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/supply-chain-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.511
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "system-observability",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.057
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.392
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_observability",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.714,
+          "passed_tests": 21,
+          "coverage": "92.47"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.722
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.309
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.711
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/system-observability/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.714
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "systemic-risk-intelligence",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.048
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.342
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.031
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_systemic",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 0.869,
+          "passed_tests": 21,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.455
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.049
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.402
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/systemic-risk-intelligence/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.468
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "trade-reconciliation-system",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.056
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.369
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.03
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_reconciliation",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.123,
+          "passed_tests": 4,
+          "coverage": "100.00"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.461
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.09
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.841
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/trade-reconciliation-system/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.53
+        }
+      ],
+      "passed": true
+    },
+    {
+      "slug": "transaction-cost-simulator",
+      "source": "0a15cff35f116b48e685a5e7bb7b689af249521a",
+      "python": "3.12",
+      "dirty_preview": false,
+      "checks": [
+        {
+          "name": "sync",
+          "command": [
+            "uv",
+            "sync",
+            "--locked",
+            "--python",
+            "3.12"
+          ],
+          "exit_code": 0,
+          "seconds": 0.083
+        },
+        {
+          "name": "lint",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.412
+        },
+        {
+          "name": "format",
+          "command": [
+            "uv",
+            "run",
+            "ruff",
+            "format",
+            "--check",
+            "."
+          ],
+          "exit_code": 0,
+          "seconds": 0.034
+        },
+        {
+          "name": "tests",
+          "command": [
+            "uv",
+            "run",
+            "pytest",
+            "-q",
+            "--cov=platform_costs",
+            "--cov-report=term-missing",
+            "--cov-fail-under=90"
+          ],
+          "exit_code": 0,
+          "seconds": 1.3,
+          "passed_tests": 11,
+          "coverage": "97.26"
+        },
+        {
+          "name": "smoke",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/smoke.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.504
+        },
+        {
+          "name": "benchmark",
+          "command": [
+            "uv",
+            "run",
+            "python",
+            "scripts/benchmark.py"
+          ],
+          "exit_code": 0,
+          "seconds": 0.088
+        },
+        {
+          "name": "audit",
+          "command": [
+            "uv",
+            "run",
+            "pip-audit",
+            "--skip-editable",
+            "--format",
+            "json"
+          ],
+          "exit_code": 0,
+          "seconds": 1.809
+        },
+        {
+          "name": "build",
+          "command": [
+            "uv",
+            "build",
+            "--out-dir",
+            "/private/tmp/antigravity-audit/platform-3.12/transaction-cost-simulator/build"
+          ],
+          "exit_code": 0,
+          "seconds": 0.678
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

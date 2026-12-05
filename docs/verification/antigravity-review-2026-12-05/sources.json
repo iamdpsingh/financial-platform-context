@@ -1,0 +1,18 @@
+[
+  {
+    "repository": "financial-platform-context",
+    "commit": "0a15cff35f116b48e685a5e7bb7b689af249521a"
+  },
+  {
+    "repository": "self-improving-ai-trading-agent",
+    "commit": "a95b571bad538e89e35e4e423c94429112672687"
+  },
+  {
+    "repository": "advanced-rag-system",
+    "commit": "632b6c1f4f7bd207fe6c4558b8ae05238e872260"
+  },
+  {
+    "repository": "autonomous-research-ai-system",
+    "commit": "6e382609876313a6640badc451e70d1ec6e7449d"
+  }
+]

@@ -11,3 +11,8 @@ Deadlines are cooperative checks around rows and commit, with bounded SQLite loc
 ## Design reference
 
 [Primary reference](https://scikit-learn.org/stable/model_persistence.html). This implementation uses only the subset described above; it does not claim full protocol or production-platform compliance.
+
+
+## v0.2 tree validation correction — 2026-12-05
+
+Tree ensembles require equal nonempty arrays, finite values, integer in-range child/feature indices, complete leaf pairs, a single reachable root and no cycles/shared children/unreachable nodes. Each tree is bounded to 4,096 nodes, within the existing artifact-size limit. Validation runs on registration and reload; traversal also has a node-count bound so malformed graphs cannot loop indefinitely. Invalid legacy v0.2 tree artifacts must be replaced with a new valid version.

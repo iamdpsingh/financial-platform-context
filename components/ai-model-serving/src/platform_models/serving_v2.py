@@ -93,6 +93,8 @@ class ModelV2(BaseModel):
             trees = self.weights_payload.get("trees")
             if not isinstance(trees, list) or not trees:
                 raise ValueError("tree_ensemble requires nonempty trees list")
+            for tree in trees:
+                _validate_tree(tree, len(self.features))
         else:
             w = self.weights_payload.get("weights")
             if not isinstance(w, list) or len(w) != len(self.features):
@@ -117,6 +119,37 @@ def compute_psi(edges: list[float], expected_probs: list[float], values: list[fl
     return float(np.sum((actual_probs - exp_probs) * np.log(actual_probs / exp_probs)))
 
 
+def _validate_tree(tree: dict, feature_count: int) -> None:
+    fields = ("feature", "threshold", "children_left", "children_right", "value")
+    if not isinstance(tree, dict) or any(not isinstance(tree.get(k), list) for k in fields):
+        raise ValueError("Tree arrays required")
+    size = len(tree["feature"])
+    if not 1 <= size <= 4096 or any(len(tree[k]) != size for k in fields):
+        raise ValueError("Invalid tree array lengths")
+    for key in ("threshold", "value"):
+        if any(type(v) not in (int, float) or not math.isfinite(v) for v in tree[key]):
+            raise ValueError("Finite tree values required")
+    for i in range(size):
+        feature, left, right = (tree[k][i] for k in ("feature", "children_left", "children_right"))
+        if any(type(v) is not int for v in (feature, left, right)):
+            raise ValueError("Integer tree indices required")
+        if left == right == -1:
+            continue
+        if not (0 <= feature < feature_count and 0 <= left < size and 0 <= right < size):
+            raise ValueError("Invalid tree child or feature index")
+    seen = set()
+    pending = [0]
+    while pending:
+        node = pending.pop()
+        if node in seen:
+            raise ValueError("Tree contains a cycle or shared child")
+        seen.add(node)
+        if tree["children_left"][node] != -1:
+            pending.extend((tree["children_left"][node], tree["children_right"][node]))
+    if len(seen) != size:
+        raise ValueError("Tree contains unreachable nodes")
+
+
 def _eval_tree(tree: dict, vec: list[float]) -> float:
     node = 0
     features = tree["feature"]
@@ -124,10 +157,12 @@ def _eval_tree(tree: dict, vec: list[float]) -> float:
     left = tree["children_left"]
     right = tree["children_right"]
     values = tree["value"]
-    while left[node] != -1 and right[node] != -1:
+    for _ in range(len(features)):
+        if left[node] == right[node] == -1:
+            return float(values[node])
         f_idx = int(features[node])
         node = int(left[node]) if vec[f_idx] <= float(thresholds[node]) else int(right[node])
-    return float(values[node])
+    raise InputError("Tree traversal exceeded its node bound")
 
 
 def _infer_scores(model: ModelV2, rows: list[dict[str, float]]) -> list[float]:
