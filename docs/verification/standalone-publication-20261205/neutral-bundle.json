@@ -1,0 +1,855 @@
+{
+  "schema_version": "mdp-bundle-v1",
+  "status": "PASS",
+  "scope": "eight synthetic offline contract consumers; full workflow acceptance pending",
+  "bundle_sha256": "81fbf17cf7e0e413a805b3d4c6b6ecb14c6b220f3b8de4bd1fdb54a000055b0b",
+  "projects": [
+    {
+      "project_id": "MDP-01",
+      "tested_commit": "c48cf0644d27b4165c814358b88bf092d80cc834",
+      "related_component_ids": [
+        17,
+        6,
+        24
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "algorithm": "exact-first token similarity, deterministic greedy one-to-one alignment",
+          "changes": [
+            {
+              "after": "Currency fluctuations affect costs.",
+              "before": "Currency fluctuations affect costs.",
+              "hypothetical_to_reported_review_cue": false,
+              "kind": "moved",
+              "new_citation": {
+                "accession": "filing-2025",
+                "paragraph": 0,
+                "source_id": "synthetic-2"
+              },
+              "old_citation": {
+                "accession": "filing-2024",
+                "paragraph": 1,
+                "source_id": "synthetic-1"
+              },
+              "similarity": 1.0
+            },
+            {
+              "after": "Supplier delays interrupted production in March.",
+              "before": "Supplier delays could interrupt production in March.",
+              "hypothetical_to_reported_review_cue": true,
+              "kind": "edited",
+              "new_citation": {
+                "accession": "filing-2025",
+                "paragraph": 1,
+                "source_id": "synthetic-2"
+              },
+              "old_citation": {
+                "accession": "filing-2024",
+                "paragraph": 0,
+                "source_id": "synthetic-1"
+              },
+              "similarity": 0.7692307692307693
+            }
+          ],
+          "issuer": "SYNTHETIC",
+          "new_year": 2025,
+          "old_year": 2024
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:45.957736Z",
+        "input_sha256": "1c024eca91cc1108c0c57a8cee1948e301a7d6be88a02b7a8832bc6495ac26bf",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "94aaa09a9f4b6b1430d410799ccb9848e8957d4ca6f3c186dabebe137f2e435c",
+        "policy_sha256": "66867c4b314cc055bf425140f483b9d07c16145ffd4e6dd01320c0638642780f",
+        "project_id": "MDP-01",
+        "run_id": "a5bbb5f573bba148deaf5bcd834c09a303245765dae24c4a69b39361762104c2",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2"
+        ],
+        "warnings": [
+          "Review cues are lexical hypotheses, not proof that a risk occurred.",
+          "This release requires explicit h1-h6 section headings; unsupported filing layouts are rejected."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-02",
+      "tested_commit": "33ab983931728e7070cf9ed54ad1ba17519bcd8f",
+      "related_component_ids": [
+        18,
+        17,
+        72
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "clusters": [
+            {
+              "first_public_eligible_at": "2026-11-01T00:00:00Z",
+              "first_system_eligible_at": "2026-11-01T00:00:00Z",
+              "issuer": "SYNTHETIC",
+              "members": [
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-1",
+                  "transaction_id": "tx-0",
+                  "value": "25.00"
+                },
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-2",
+                  "transaction_id": "tx-1",
+                  "value": "25.00"
+                },
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-3",
+                  "transaction_id": "tx-2",
+                  "value": "25.00"
+                },
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-4",
+                  "transaction_id": "tx-3",
+                  "value": "25.00"
+                }
+              ],
+              "officers": [
+                "A",
+                "B",
+                "C"
+              ],
+              "purchase_value": "100.00",
+              "window_end": "2026-01-10",
+              "window_start": "2026-01-04"
+            }
+          ],
+          "currency": "USD",
+          "excluded_transactions": 0,
+          "qualifying_transactions": 4
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:46.383677Z",
+        "input_sha256": "8cbbfc727403d231bcab08e90b5409a8a81be9935cb37e785016d0cffb401039",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "392cc0e00f6961aac7995079d79d231f143b3876f0cc67e25fd8289ed992d21f",
+        "policy_sha256": "94bc988136edf11fe6790666b5a988b6c7771649ce182c185e3176cffd5ca630",
+        "project_id": "MDP-02",
+        "run_id": "f099e55f5d4dbf377cc2deb23f6847dba5e1cb16cc72fca76c3f8319ae1f000c",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3",
+          "synthetic-4"
+        ],
+        "warnings": [
+          "Normalized owner/officer/security assertions require source-parser qualification; no purchase intent or return prediction.",
+          "Code P includes private purchases; public eligibility does not establish system capture at that time."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-03",
+      "tested_commit": "b053b92999e107ced39530f8e63ff256227539d3",
+      "related_component_ids": [
+        28,
+        25,
+        68
+      ],
+      "result": {
+        "as_of": "2026-02-01T12:00:00Z",
+        "data": {
+          "excluded": [],
+          "ranked_activity": [
+            {
+              "contract": "call-synthetic",
+              "oi_date": "2026-01-31",
+              "source_id": "synthetic-2",
+              "volume_to_oi": "3"
+            },
+            {
+              "contract": "put-synthetic",
+              "oi_date": "2026-01-31",
+              "source_id": "synthetic-1",
+              "volume_to_oi": "3"
+            }
+          ],
+          "selected_skew_contracts": {
+            "call": {
+              "contract": "call-synthetic",
+              "iv": "0.23",
+              "source_id": "synthetic-2",
+              "strike": "105"
+            },
+            "put": {
+              "contract": "put-synthetic",
+              "iv": "0.28",
+              "source_id": "synthetic-1",
+              "strike": "95"
+            }
+          },
+          "skew_percentage_points": "5.00",
+          "threshold": "2",
+          "zero_or_missing_oi": []
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:46.718770Z",
+        "input_sha256": "46a70d948774c16c0253bc86138c4a028e1b587f7b062cebbeda486ac2b38959",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "ea23a40e327771e594e3e4bfe4302b18ba0780b961d58cf67b7d1ee65ac58d33",
+        "policy_sha256": "66867c4b314cc055bf425140f483b9d07c16145ffd4e6dd01320c0638642780f",
+        "project_id": "MDP-03",
+        "run_id": "dde83cc6b4953bf389369e04ebe2279f2b73b0dd9e341c5986155051546bb26f",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2"
+        ],
+        "warnings": [
+          "Volume/OI is turnover, not buyer direction or opening-position evidence.",
+          "OI may refer to a prior session; field-specific dates are retained."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-04",
+      "tested_commit": "51b1c8cbf4ff96c29a13f6dd3026a5fd4d53b8b9",
+      "related_component_ids": [
+        61,
+        63,
+        51,
+        25
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "capital": "100",
+          "convention": "fixed initial allocation; adjusted prices; buy-and-hold; initial costs only",
+          "currency": "USD",
+          "dropped_dates": {
+            "PORTFOLIO": []
+          },
+          "equity_curve": [
+            {
+              "date": "2026-01-01",
+              "drawdown": "0",
+              "value": "100"
+            },
+            {
+              "date": "2026-01-02",
+              "drawdown": "0",
+              "value": "120"
+            },
+            {
+              "date": "2026-01-03",
+              "drawdown": "-0.25",
+              "value": "90"
+            },
+            {
+              "date": "2026-01-04",
+              "drawdown": "-0.1",
+              "value": "108"
+            }
+          ],
+          "final_drawdown": "-0.1",
+          "initial_cost": "0",
+          "peak_date": "2026-01-02",
+          "quantities": {
+            "PORTFOLIO": "1"
+          },
+          "recovery_date": null,
+          "recovery_status": "unobserved",
+          "source_by_instrument": {
+            "PORTFOLIO": "synthetic-1"
+          },
+          "total_return": "0.08",
+          "trough_date": "2026-01-03",
+          "worst_drawdown": "-0.25"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:47.056893Z",
+        "input_sha256": "141cb92e93cea19b29e1cd590f208ebe866559122a91fe13e8ebcd18b4b31210",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "ec5683d334fa32cd2446f99812883f6859b69cbeff7f24d79fd07063b8a73b18",
+        "policy_sha256": "189885303ca2c77d592376f68e08b8576174ba434a18203133d245e5ce65c636",
+        "project_id": "MDP-04",
+        "run_id": "aeaac95892c994097aba065cc24231a08cb570d5d080ab5cd8cb3dbfca416299",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1"
+        ],
+        "warnings": [
+          "Historical/synthetic research, not a forecast; tax, ongoing costs and FX are not modeled."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-05",
+      "tested_commit": "322a3f58153857ccc30e9b4d87c354078f110c14",
+      "related_component_ids": [
+        20,
+        31,
+        73,
+        25
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "comparisons": [
+            {
+              "call_at": "2026-01-28T16:00:00Z",
+              "executive": "CEO",
+              "issuer": "SYNTHETIC",
+              "opposite_signs": false,
+              "period_end": "2025-12-31",
+              "score": "0.32",
+              "section": "prepared",
+              "sentence_evidence": [
+                {
+                  "index": 0,
+                  "score": "0.32",
+                  "text": "Synthetic management statement for software verification."
+                }
+              ],
+              "source_id": "synthetic-1",
+              "tone_change": null,
+              "trailing_20_session_return": "0.06"
+            },
+            {
+              "call_at": "2026-04-28T16:00:00Z",
+              "executive": "CEO",
+              "issuer": "SYNTHETIC",
+              "opposite_signs": true,
+              "period_end": "2026-03-31",
+              "score": "0.08",
+              "section": "prepared",
+              "sentence_evidence": [
+                {
+                  "index": 0,
+                  "score": "0.08",
+                  "text": "Synthetic management statement for software verification."
+                }
+              ],
+              "source_id": "synthetic-2",
+              "tone_change": "-0.24",
+              "trailing_20_session_return": "0.06"
+            }
+          ],
+          "inference_mode": "supplied_probability_receipts",
+          "model_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "tokenizer_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:47.395447Z",
+        "input_sha256": "1dbb81e919dfa29c82ea5aa4ff2923927ee848a415418739972677e90680401a",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "aeb09c39a1ef1b787d1614346f07e2f98b834f248396526acdfe5f863df876b0",
+        "policy_sha256": "66867c4b314cc055bf425140f483b9d07c16145ffd4e6dd01320c0638642780f",
+        "project_id": "MDP-05",
+        "run_id": "3f90b643a8abe7f324cf615fd6d70f82f7231483e0645f0bed358b9d460809e8",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2"
+        ],
+        "warnings": [
+          "Supplied probabilities are not independently verified inference or evidence of sentiment/deception/return accuracy.",
+          "Same-executive and same-section comparisons; quarter continuity and real exchange calendars require source qualification."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-06",
+      "tested_commit": "1d6dfe73368494d62ab7f5ccec9ab311de7dbde8",
+      "related_component_ids": [
+        29,
+        25,
+        54
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "currency": "USD",
+          "date_pairs": [
+            [
+              "2026-01-01",
+              "2026-01-02"
+            ],
+            [
+              "2026-01-02",
+              "2026-01-03"
+            ],
+            [
+              "2026-01-03",
+              "2026-01-04"
+            ]
+          ],
+          "matrix": {
+            "FLAT": {
+              "FLAT": null,
+              "XLF": null,
+              "XLK": null
+            },
+            "XLF": {
+              "FLAT": null,
+              "XLF": 1.0,
+              "XLK": 1.0
+            },
+            "XLK": {
+              "FLAT": null,
+              "XLF": 1.0,
+              "XLK": 1.0
+            }
+          },
+          "observations": 3,
+          "scale": [
+            -1,
+            1
+          ],
+          "scientific_absolute_tolerance": "1E-12",
+          "unavailable_reasons": {
+            "FLAT": {
+              "FLAT": "constant_series",
+              "XLF": "constant_series",
+              "XLK": "constant_series"
+            },
+            "XLF": {
+              "FLAT": "constant_series",
+              "XLF": null,
+              "XLK": null
+            },
+            "XLK": {
+              "FLAT": "constant_series",
+              "XLF": null,
+              "XLK": null
+            }
+          },
+          "window": 3
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:47.736168Z",
+        "input_sha256": "35c0ace3232b26ce89348f6065b5aed147a39b1b3317a4a2d66d7c798cc80229",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "bc61e41da79dab23c55baf30241e0ecfd1e1f54843281c264d01210aabbdbb7f",
+        "policy_sha256": "39f1a8d6f233a4105b84c0f48cec4f6ed79dac180fe361b06fd632e7d8ea2171",
+        "project_id": "MDP-06",
+        "run_id": "cf1a61d7442f63491e497ed80373db632ba2ccdb00f44689f0a628fa79b71cdd",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3"
+        ],
+        "warnings": [
+          "Pair-aligned consecutive observed returns; missing sessions are not forward filled.",
+          "Pearson correlation is descriptive co-movement, not causality or a diversification guarantee."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-07",
+      "tested_commit": "e023a06f9d4da7a0dd5221d4401143bd78acb4bb",
+      "related_component_ids": [
+        51,
+        25,
+        68,
+        72
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "basis": "gross, original currencies, before taxes and FX",
+          "cashflows": [
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": "ordinary-1",
+              "instrument": "SYNTHETIC",
+              "month": "2026-09",
+              "payable_date": "2026-09-10",
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "declared"
+            },
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": null,
+              "instrument": "SYNTHETIC",
+              "month": "2026-12",
+              "payable_date": null,
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "estimated"
+            },
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": null,
+              "instrument": "SYNTHETIC",
+              "month": "2027-03",
+              "payable_date": null,
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "estimated"
+            },
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": null,
+              "instrument": "SYNTHETIC",
+              "month": "2027-06",
+              "payable_date": null,
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "estimated"
+            }
+          ],
+          "entitlement_assumption": "constant eligible shares supplied by operator; no inferred settlement eligibility",
+          "monthly_totals": [
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-07"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-08"
+            },
+            {
+              "currency": "USD",
+              "declared": "91.00",
+              "estimated": "0",
+              "month": "2026-09"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-10"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-11"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "91.00",
+              "month": "2026-12"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-01"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-02"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "91.00",
+              "month": "2027-03"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-04"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-05"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "91.00",
+              "month": "2027-06"
+            }
+          ],
+          "unknown_payable_dates": []
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:48.072880Z",
+        "input_sha256": "b3e8f253399168a4b5b9bdb95eb44fdb86495f2bfbeef875861b75256623a4fa",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "d5ca59c7b6f0e432326f2683841a5ed3a7203b8cc4a11f57d2ba20222015537e",
+        "policy_sha256": "189885303ca2c77d592376f68e08b8576174ba434a18203133d245e5ce65c636",
+        "project_id": "MDP-07",
+        "run_id": "0197474c78e5fb6d074b36ecf8c175a6199b7f9344cde7e77e6365299ba33117",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1"
+        ],
+        "warnings": [
+          "Estimates use supplied cadence and latest regular declaration; dividends can change or stop.",
+          "Forecasts never post cash to the portfolio ledger; actual entitlement and payment reconciliation are separate."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-08",
+      "tested_commit": "3e0275cf6e3cff8dd56b91e06c779469a1c3015a",
+      "related_component_ids": [
+        32,
+        43,
+        42,
+        61
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "bin_width": "1",
+          "depth_scope": "only observed snapshot levels plus eligible updates; absence outside coverage is unknown",
+          "frames": [
+            {
+              "bins": [
+                {
+                  "asks": "0",
+                  "bids": "4",
+                  "price_bin_start": "100"
+                },
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": [
+                  {
+                    "price": "100",
+                    "quantity": "4"
+                  }
+                ]
+              },
+              "book_sha256": "cfeb768a3b9cb235e8966cf1ce3af9ebffbea045d95bdcd6502b58c3b2f3c4b8",
+              "event_at": "2026-01-01T12:00:00Z",
+              "sequence": 500,
+              "source_id": "synthetic-1",
+              "status": "snapshot"
+            },
+            {
+              "bins": [
+                {
+                  "asks": "0",
+                  "bids": "7",
+                  "price_bin_start": "100"
+                },
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": [
+                  {
+                    "price": "100",
+                    "quantity": "7"
+                  }
+                ]
+              },
+              "book_sha256": "86a2e4c0b2422b441e57b4b0fc0d98ac5471420748a2e3d92a29e1d44fd5af0c",
+              "event_at": "2026-01-01T12:00:01Z",
+              "sequence": 501,
+              "source_id": "synthetic-2",
+              "status": "applied"
+            },
+            {
+              "bins": [
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": []
+              },
+              "book_sha256": "46f375f4091ad271d12a95f74086039c1fd27fd3b1a906d0dadec0ffbef58ab7",
+              "event_at": "2026-01-01T12:00:02Z",
+              "sequence": 502,
+              "source_id": "synthetic-3",
+              "status": "applied"
+            },
+            {
+              "bins": [],
+              "book": null,
+              "book_sha256": null,
+              "event_at": "2026-01-01T12:00:03Z",
+              "sequence": 502,
+              "source_id": "synthetic-4",
+              "status": "gap_resync_required"
+            },
+            {
+              "bins": [
+                {
+                  "asks": "0",
+                  "bids": "2",
+                  "price_bin_start": "100"
+                },
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": [
+                  {
+                    "price": "100",
+                    "quantity": "2"
+                  }
+                ]
+              },
+              "book_sha256": "0fc5d0227a480a7bf73bedafd60b5c4a6d8965d34527c45bcc353e3adb74c706",
+              "event_at": "2026-01-01T12:00:04Z",
+              "sequence": 506,
+              "source_id": "synthetic-5",
+              "status": "snapshot"
+            }
+          ],
+          "instrument": "SYNTHETIC",
+          "lot_size": "1",
+          "resync_required": false,
+          "tick_size": "0.01",
+          "venue": "SYNTHETIC"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T14:44:48.410923Z",
+        "input_sha256": "f9ef29e56e7afe492033e621a6e088dee0fd87be276a16c212af5ac71e34dd2d",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "d9209ac288aa2817f520e57da7621f2dbd37aab7d27136b9ad7cec4b1f902c7b",
+        "policy_sha256": "8a2803b8b9f6fb46685747db2d213346cd59cec0102d918c1c5d5cbef219956b",
+        "project_id": "MDP-08",
+        "run_id": "2b885ea3abfb7a8de5658f273c3949a0a0de206463948e62937d599c96a5c8a1",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3",
+          "synthetic-4",
+          "synthetic-5"
+        ],
+        "warnings": [
+          "Displayed quantity disappearance cannot distinguish cancellations from executions.",
+          "Generic range-bridging replay requires a separately qualified venue-specific capture adapter."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    }
+  ]
+}

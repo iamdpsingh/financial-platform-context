@@ -679,3 +679,10 @@ User-authorized additions, each in its own repo and also reusable in the combine
 - [ ] Qualify authorized provider/raw-document/model capture, durable source revision workflows and meaningful independent domain/model evaluations in every project.
 - [ ] Deliver usable accessible graphical research applications, measured operating targets, deployment permissions and demonstrated recovery/incident procedures.
 - [ ] Qualify actual owning-domain adapters and combined platform workflows; no first-core or bundle result closes full advanced-project acceptance.
+
+## Neutral standalone publication and quantitative additions
+
+- [x] Verify neutral-name migrations and publish the eight existing independent MDP repositories with preserved history and updated tested pins/consumer mappings.
+- [x] Register and publish QSP-01–QSP-04 with full independent scope, proposed contracts, acceptance, roadmap, security/owner details and honest NOT_STARTED implementation state.
+- [ ] Implement QSP-01's from-scratch event/accounting kernel with an independent reference ledger and temporal/permission/failure tests.
+- [ ] Implement the independent option pricing, robust strategy and risk model workflows against their full [acceptance plans](docs/planning/standalone-quant-projects.md), then qualify optional multi-consumer integrations.

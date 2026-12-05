@@ -168,3 +168,7 @@ These references are not runtime dependencies, verified integrations, performanc
 ## Supplemental independently usable market-data applications
 
 Added by user direction on 2026-12-05: eight standalone projects also serve as components of the combined platform. See [MDP-01 through MDP-08](docs/planning/standalone-market-data-projects.md) for names, purpose, related existing IDs, contracts and advanced-product gates. Their separate local repositories are siblings under YANTRIKA; original IDs 01–83 and responsibilities remain required and unchanged. This is additional application scope, not completion inferred from a PDF or eight replacements for canonical components.
+
+## Four additional standalone quantitative products — 2026-12-05
+
+QSP-01 Backtesting Engine from Scratch, QSP-02 Option Pricer, QSP-03 Robust Strategy and QSP-04 Risk Model are independent projects with separate neutral-name public repositories and reusable component boundaries. Their [full scopes and acceptance plans](docs/planning/standalone-quant-projects.md) and [machine registry](standalone-quant-projects.json) distinguish planned implementation from setup/publication. The eight MDP projects likewise retain independent ownership and neutral names; the [twelve-project catalog](STANDALONE_PROJECTS.md) is the canonical navigation entry point. Original IDs 01–83 remain unchanged; new project IDs supplement rather than renumber them.

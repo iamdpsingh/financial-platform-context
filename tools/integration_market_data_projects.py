@@ -116,8 +116,8 @@ def consume(workspace, registry):
     for project in projects:
         name = project["repository_name"]
         module = project["module"]
-        if not re.fullmatch(r"arthaventure-[a-z0-9-]+", name) or not re.fullmatch(
-            r"av_[a-z0-9_]+", module
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", name) or not re.fullmatch(
+            r"[a-z][a-z0-9_]*", module
         ):
             raise ValueError("Untrusted repository/module mapping")
         repo = (workspace / name).resolve()

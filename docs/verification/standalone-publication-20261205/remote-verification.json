@@ -1,0 +1,110 @@
+[
+  {
+    "id": "MDP-01",
+    "repository": "iamdpsingh/10k-risk-language-detector",
+    "url": "https://github.com/iamdpsingh/10k-risk-language-detector",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "c48cf0644d27b4165c814358b88bf092d80cc834"
+  },
+  {
+    "id": "MDP-02",
+    "repository": "iamdpsingh/insider-trade-watcher",
+    "url": "https://github.com/iamdpsingh/insider-trade-watcher",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "33ab983931728e7070cf9ed54ad1ba17519bcd8f"
+  },
+  {
+    "id": "MDP-03",
+    "repository": "iamdpsingh/options-flow-scanner",
+    "url": "https://github.com/iamdpsingh/options-flow-scanner",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "b053b92999e107ced39530f8e63ff256227539d3"
+  },
+  {
+    "id": "MDP-04",
+    "repository": "iamdpsingh/crash-replay-stress-tester",
+    "url": "https://github.com/iamdpsingh/crash-replay-stress-tester",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "51b1c8cbf4ff96c29a13f6dd3026a5fd4d53b8b9"
+  },
+  {
+    "id": "MDP-05",
+    "repository": "iamdpsingh/earnings-call-tone-tracker",
+    "url": "https://github.com/iamdpsingh/earnings-call-tone-tracker",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "322a3f58153857ccc30e9b4d87c354078f110c14"
+  },
+  {
+    "id": "MDP-06",
+    "repository": "iamdpsingh/sector-correlation-heatmap",
+    "url": "https://github.com/iamdpsingh/sector-correlation-heatmap",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "1d6dfe73368494d62ab7f5ccec9ab311de7dbde8"
+  },
+  {
+    "id": "MDP-07",
+    "repository": "iamdpsingh/dividend-cashflow-forecaster",
+    "url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "e023a06f9d4da7a0dd5221d4401143bd78acb4bb"
+  },
+  {
+    "id": "MDP-08",
+    "repository": "iamdpsingh/order-book-visualizer",
+    "url": "https://github.com/iamdpsingh/order-book-visualizer",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "3e0275cf6e3cff8dd56b91e06c779469a1c3015a"
+  },
+  {
+    "id": "QSP-01",
+    "repository": "iamdpsingh/backtesting-engine-from-scratch",
+    "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "ae2010ca1f7124378110322006ceb53916d99cd4"
+  },
+  {
+    "id": "QSP-02",
+    "repository": "iamdpsingh/option-pricer",
+    "url": "https://github.com/iamdpsingh/option-pricer",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "2bb0405cc35b561d21415eceba88e06a42d28cec"
+  },
+  {
+    "id": "QSP-03",
+    "repository": "iamdpsingh/robust-strategy",
+    "url": "https://github.com/iamdpsingh/robust-strategy",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "e53c59deee91e04beb9b4215534902066b12ce28"
+  },
+  {
+    "id": "QSP-04",
+    "repository": "iamdpsingh/risk-model",
+    "url": "https://github.com/iamdpsingh/risk-model",
+    "visibility": "PUBLIC",
+    "license": "MIT",
+    "default_branch": "main",
+    "local_and_remote_sha": "ec476d2f243cb7a7cee46780ce2359bc9a2e2294"
+  }
+]
