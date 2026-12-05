@@ -43,3 +43,7 @@ Follow PUBLICATION_POLICY.md. The consolidated repository and separate repositor
 ## Standalone project components 81–83
 
 These must become full independently usable projects as well as reusable components. Follow docs/planning/standalone-ai-projects.md; an initial local prototype or thin wrapper alone cannot close their full-project build/test milestones. Potential TRĀYAK/ArthaVenture applications are reuse targets, not a platform rename or authorization to develop those separate products here.
+
+## User-authorized supplemental market-data projects — 2026-12-05
+
+The user explicitly authorized eight independent projects from the market-data guide and requested this repo track their combined-platform use. Supplemental IDs `MDP-01`–`MDP-08` extend the original scope for this work without renumbering 01–83. Their source and tests belong in separate sibling repositories under YANTRIKA; central ownership/contracts/pins/evidence belong here. Read docs/planning/standalone-market-data-projects.md and standalone-market-data-projects.json before working on them. The earlier strict 83-component workspace wording does not prohibit this newly authorized registration/integration work. Keep offline-core qualification, full-project acceptance, actual domain integrations and deployment separate; no live activity or unrelated project scope is granted.

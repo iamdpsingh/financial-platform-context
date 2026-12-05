@@ -164,3 +164,7 @@ Added by the user on 2026-12-04. Repository landing pages were checked on that d
 | [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) | Discover quantitative-finance libraries and research resources for component-specific evaluation. |
 
 These references are not runtime dependencies, verified integrations, performance endorsements or additional components. No source code was imported. Before reusing any code, data or assets, check the selected revision's license, attribution and data terms; the platform's MIT license does not replace upstream terms.
+
+## Supplemental independently usable market-data applications
+
+Added by user direction on 2026-12-05: eight standalone projects also serve as components of the combined platform. See [MDP-01 through MDP-08](docs/planning/standalone-market-data-projects.md) for names, purpose, related existing IDs, contracts and advanced-product gates. Their separate local repositories are siblings under YANTRIKA; original IDs 01–83 and responsibilities remain required and unchanged. This is additional application scope, not completion inferred from a PDF or eight replacements for canonical components.

@@ -129,3 +129,7 @@ Roadmap entries 61–63 add three public MIT local v0.1 releases and 64 passing 
 ## Final fifteen releases — 2026-12-04
 
 Roadmap entries 64–78 add fifteen public MIT local v0.1 scopes and 123 passing tests. All exact-HEAD Python 3.12/3.13 matrices, component 78 browser/accessibility CI and the actual 77-sibling-pinned all-component workflow passed. [Final batch evidence and supported/deferred scope](docs/verification/final-fifteen-components/REPORT.md). Progress: 78/78 scoped releases, 0 not started; 1,014 tests recorded across completed suites. Full master-feature coverage, empirical model validation and production readiness remain separate.
+
+## Supplemental standalone market-data project components
+
+The eight additional independent projects `MDP-01`–`MDP-08` are recorded in the [supplemental machine registry](standalone-market-data-projects.json), with names, local repository folders, tested commits, implementation-file hashes, related original IDs and fixture hashes. [Scope and ownership](docs/planning/standalone-market-data-projects.md) preserve the original 83 IDs. All eight full projects are IN PROGRESS; their v0.1 offline research cores and actual central CLI contract consumer are qualified by [separate evidence](docs/verification/market-data-projects-v01/REPORT.md). Provider/model/UI/operations and full domain workflow gates remain open. No remote project URLs are invented.

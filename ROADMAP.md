@@ -669,3 +669,13 @@ Use a separate verification record for each integrated workflow, identifying eve
 - Command centre workflow: authenticated user → authorized component data and actions → audit trail; verify permissions, stale-data handling, partial outages, and recovery.
 
 Keep component release status separate from workflow integration status. Live trading, financial transactions, production deployment, and public exposure require their own task authorization.
+
+## Supplemental independent market-data projects (MDP-01–MDP-08)
+
+User-authorized additions, each in its own repo and also reusable in the combined platform. Original 01–83 checkboxes above remain historical and unchanged. See the [project plan](docs/planning/standalone-market-data-projects.md), [tested source registry](standalone-market-data-projects.json) and [evidence](docs/verification/market-data-projects-v01/REPORT.md).
+
+- [x] Implement and independently test eight bounded offline research cores, source/policy/time/integrity contracts and reproducible package/CLI fixtures.
+- [x] Execute the central bounded subprocess consumer for all eight, including exact fixture output, repetition, permission denial and future-evidence denial.
+- [ ] Qualify authorized provider/raw-document/model capture, durable source revision workflows and meaningful independent domain/model evaluations in every project.
+- [ ] Deliver usable accessible graphical research applications, measured operating targets, deployment permissions and demonstrated recovery/incident procedures.
+- [ ] Qualify actual owning-domain adapters and combined platform workflows; no first-core or bundle result closes full advanced-project acceptance.

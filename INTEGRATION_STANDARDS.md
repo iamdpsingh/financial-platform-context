@@ -19,3 +19,7 @@ Options include a pinned Git submodule, versioned snapshots, or explicit access 
 A component's own AGENTS.md should point to the chosen accessible context location and identify the component ID. Record the shared context revision used for consequential design decisions.
 
 No API, event transport, schema format, shared SDK, or integration protocol has been selected globally; however, components adopting v0.2 upgrades follow the additive `connector-source-v2` and `finplatform-model-v2` contracts documented in [the v0.2 platform plan](docs/planning/v02-advanced-platform-plan.md), preserving backwards compatibility with `captured-fact-v1` and `local-analysis-v1`.
+
+## Scoped supplemental MDP contract consumer
+
+`standalone-market-data-projects.json` pins the independent local MDP repos and `tools/integration_market_data_projects.py` consumes actual installed CLIs under byte/time budgets. The [scoped request/policy/result/bundle contracts](docs/planning/standalone-market-data-projects.md) apply only to these eight projects. They do not silently replace captured-fact-v1/local-analysis-v1 or certify original domain compatibility. Keep full domain adapter acceptance, source rights, deployment and full-project status separate from the passing synthetic consumer scenario.

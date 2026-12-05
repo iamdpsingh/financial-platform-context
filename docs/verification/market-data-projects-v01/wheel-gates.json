@@ -1,0 +1,546 @@
+[
+  {
+    "id": "MDP-01",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-10k-risk-language-detector"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-10k-risk-language-detector/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-10k-risk-language-detector/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-10k-risk-language-detector/dist/arthaventure_10k_risk_language_detector-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-10k-risk-language-detector/bin/arthaventure-10k-risk-language-detector",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-10k-risk-language-detector/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-10k-risk-language-detector/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "d9ef8ba8e176bba844a69596dd879c585a4788cb32cd2506bbf3fded8b98fef0"
+  },
+  {
+    "id": "MDP-02",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-insider-trade-watcher"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-insider-trade-watcher/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-insider-trade-watcher/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-insider-trade-watcher/dist/arthaventure_insider_trade_watcher-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-insider-trade-watcher/bin/arthaventure-insider-trade-watcher",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-insider-trade-watcher/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-insider-trade-watcher/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "48a872f038d0df66c5061042b6e6c2c794b7798e5519e697a1cfc9eb2abcc23b"
+  },
+  {
+    "id": "MDP-03",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-options-flow-scanner"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-options-flow-scanner/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-options-flow-scanner/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-options-flow-scanner/dist/arthaventure_options_flow_scanner-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-options-flow-scanner/bin/arthaventure-options-flow-scanner",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-options-flow-scanner/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-options-flow-scanner/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "9b57c93e6ee1f3f9989c2f24118b7ea91bc91f72d8cfefcd194ae9bc5a2af870"
+  },
+  {
+    "id": "MDP-04",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-crash-replay-stress-tester"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-crash-replay-stress-tester/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-crash-replay-stress-tester/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-crash-replay-stress-tester/dist/arthaventure_crash_replay_stress_tester-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-crash-replay-stress-tester/bin/arthaventure-crash-replay-stress-tester",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-crash-replay-stress-tester/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-crash-replay-stress-tester/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "96fdedb2ed2de6d94ac03319ea8df395df397922ebc82e302e48c626ae6eff59"
+  },
+  {
+    "id": "MDP-05",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-earnings-call-tone-tracker"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-earnings-call-tone-tracker/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-earnings-call-tone-tracker/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-earnings-call-tone-tracker/dist/arthaventure_earnings_call_tone_tracker-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-earnings-call-tone-tracker/bin/arthaventure-earnings-call-tone-tracker",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-earnings-call-tone-tracker/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-earnings-call-tone-tracker/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "838fe6423e6f2d8224fb0dc1c94b574d8b51d1206d6cd56b02e15a6c590c6ae7"
+  },
+  {
+    "id": "MDP-06",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-sector-correlation-heatmap"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-sector-correlation-heatmap/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-sector-correlation-heatmap/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-sector-correlation-heatmap/dist/arthaventure_sector_correlation_heatmap-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-sector-correlation-heatmap/bin/arthaventure-sector-correlation-heatmap",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-sector-correlation-heatmap/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-sector-correlation-heatmap/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "8d475fa2b763ee8711b3897f5be55d3914eea882fbc5cb74ff450f9705273a14"
+  },
+  {
+    "id": "MDP-07",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-dividend-cashflow-forecaster"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-dividend-cashflow-forecaster/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-dividend-cashflow-forecaster/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-dividend-cashflow-forecaster/dist/arthaventure_dividend_cashflow_forecaster-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-dividend-cashflow-forecaster/bin/arthaventure-dividend-cashflow-forecaster",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-dividend-cashflow-forecaster/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-dividend-cashflow-forecaster/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "b8c948841691a0c2b8e1b655c01d940e2384ca39ad09ade2c6ffd37e545cd385"
+  },
+  {
+    "id": "MDP-08",
+    "steps": [
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--format",
+          "requirements.txt",
+          "--no-emit-project",
+          "--no-dev",
+          "--output-file",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-order-book-visualizer"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-order-book-visualizer/bin/python",
+          "--require-hashes",
+          "-r",
+          ".local/runtime-requirements.txt"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--python",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-order-book-visualizer/bin/python",
+          "--no-deps",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-order-book-visualizer/dist/arthaventure_order_book_visualizer-0.1.0-py3-none-any.whl"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/.verification/mdp-v01/wheels/arthaventure-order-book-visualizer/bin/arthaventure-order-book-visualizer",
+          "run",
+          "--file",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-order-book-visualizer/examples/request.json",
+          "--policy",
+          "/Volumes/Work/Data Engineer Projects/YANTRIKA/arthaventure-order-book-visualizer/examples/policy.json",
+          "--principal",
+          "researcher"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "wheel_sha256": "46a5a9ec085d2e3d5a22614b8bb2db1c667a91c88f02c4a08065d19e0a43145b"
+  }
+]
