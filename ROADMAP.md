@@ -1,6 +1,6 @@
 # Roadmap — Build and Test All 83 Components
 
-Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Scope: develop all 83 components from scratch and test each in its canonical component folder (01–80) or separate project repository (81–83) inside the `Fintech - Components/` workspace.
+Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Scope: develop all 83 components from scratch and test each in its canonical component folder (01–80) or separate project repository (81–83) in the YANTRIKA development area. Components 01–80 live in `Fintech - Components/financial-platform-context/components/`; the three standalone checkouts now sit directly under `YANTRIKA/`.
 
 Status: 80 documented local/research component releases plus three implemented standalone projects. All 83 software suites pass; full-project acceptance for 81–83 remains pending. [Current fixes and evidence](docs/verification/antigravity-fixes-2026-12-05/REPORT.md): 2,706 test executions across Python 3.12/3.13.
 

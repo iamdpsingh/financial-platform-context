@@ -12,7 +12,7 @@ No persistent legacy Project 81 model database or private training dataset was f
 - Complete learned state, preprocessing and output transforms are stored as data-only JSON. All three predictors reproduce fitted-model validation predictions in fresh Python interpreters (`atol=rtol=1e-5`).
 - The existing default acceptance thresholds were unchanged: validation Sharpe improvement ≥0.10, DSR ≥0.80, holdout Sharpe ≥0.0, stress drawdown ≤0.25 and default independent risk limits. Selection used validation only; only the selected candidate was scored on holdout.
 - Ridge passed the synthetic acceptance gates. GBM and MLP remain reference predictors without holdout approval. **No reference model was promoted.** The dedicated private reference registry contains a `validated` Ridge candidate, matches the exported artifact, passes audit verification and has no deployment.
-- The exported bundle is 216 KiB, and private reference state is approximately 44 KiB. No new dependency environment was created.
+- The exported bundle, including loading instructions, is approximately 220 KiB, and private reference state is approximately 44 KiB. No new dependency environment was created.
 
 ## Verification
 
@@ -21,6 +21,7 @@ No persistent legacy Project 81 model database or private training dataset was f
 - Five new regression cases verify the actual published predictors' hashes/predictions and rejection of existing output/state paths.
 - All ten JSON outputs reproduced exactly using the committed script: [reproduction check](reproduction.txt). This is repeatability of the frozen experiment, not a second independent model-quality evaluation.
 - The actual standalone 82→83→81 workflow passed at the new local folder layout: [output](integration.txt). Its temporary integration fixture is separate from the unpromoted reference artifacts and is automatically removed.
+- The committed context/path-launcher update at `ae56269` passed all four GitHub jobs: both 80-component matrices, Linux actual integrations and browser/accessibility checks. [CI run](https://github.com/iamdpsingh/financial-platform-context/actions/runs/47478287116), [job results](context-ci-results.json). The follow-up annotation and roadmap path correction change documentation only.
 
 ## Changed local paths
 
