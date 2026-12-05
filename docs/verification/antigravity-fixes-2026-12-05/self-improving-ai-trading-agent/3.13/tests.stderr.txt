@@ -1,0 +1,9 @@
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/collections/__init__.py:450: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11ee9db70>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/collections/__init__.py:450: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11ee9df30>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/collections/__init__.py:450: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x11ee9e6b0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

@@ -1,6 +1,8 @@
 # Antigravity work review — 2026-12-05
 
-Review verdict: the declared software gates pass, but the new release is **not accepted as complete or ready for deployment**. Five high-priority defects below remain unresolved. This was a review and test task; implementation source was not changed. Historical release evidence was preserved.
+Subsequent resolution: all five findings below were fixed and retested; see the [fix report](../antigravity-fixes-2026-12-05/REPORT.md). This original review preserves the observed failures at the earlier listed commits.
+
+Original review verdict: the declared software gates pass, but the new release is **not accepted as complete or ready for deployment**. Five high-priority defects below remain unresolved. This was a review and test task; implementation source was not changed. Historical release evidence was preserved.
 
 ## Reviewed sources
 

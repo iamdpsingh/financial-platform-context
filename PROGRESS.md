@@ -162,7 +162,7 @@ The consolidated financial-platform-context repository is now public by explicit
 
 ## Remaining platform milestones
 
-All 83 scoped components (01–80 consolidated v0.2 components and 81–83 standalone AI projects) have passing local Python 3.12/3.13 suites, security audits, builds, and frozen evaluation benchmarks. In Project 81, the crisis-regime candidate stays honestly rejected (`crisis_promoted=False`), preserving strict promotion hygiene; live real-money execution, external custodial deployment, and hosted cloud infrastructure remain separate production milestones.
+All 83 implementations have passing local software gates. The five review findings are fixed; [current verification](docs/verification/antigravity-fixes-2026-12-05/REPORT.md) records 2,706 test executions on Python 3.12/3.13 and passing actual CLI integrations. Broader full-project acceptance for 81–83 remains pending; software assertions and synthetic benchmarks are not sufficient evidence for every industrial requirement.
 
 ## Learned component release behavior — 79/80
 
@@ -178,3 +178,7 @@ Per [D060](DECISIONS.md) and [the v0.2 platform plan](docs/planning/v02-advanced
 - **Phase 3 (`33`, `34`, `38`, `67`, `73`, `74`, `79`, `80`):** PyTorch/tree `finplatform-model-v2` serving with PSI drift & shadow routing, async concurrent DAGs + reasoning adapter, HistGBM/RF/PyTorch lab, evolutionary symbolic alpha & GP Bayesian search, L-BFGS-B parameter optimization, Purged K-Fold/CPCV/PBO/DSR, PyTorch PPO market making, and Heston CVaR/entropic deep hedging.
 - **Phase 4 (`47`, `49`, `52`, `54`, `60`, `64`):** Black–Litterman/HRP/`cvxpy` CVaR/Ledoit-Wolf optimization, EVT GPD/Cornish-Fisher/LVaR tail risk, Student-t copula & Merton jump-diffusion Monte Carlo, vectorized Polars multi-asset backtester, Almgren–Chriss optimal execution, and heterogeneous multi-agent digital twin.
 - **Phase 5 (`78`):** Expanded Command Centre to 80 components (`1..80`) with CSP-compliant `/terminal` and `/api/v2/overview` multi-domain terminal endpoints.
+
+## Antigravity review fixes — 2026-12-05
+
+Fixed promotion authorization, durable inference artifacts, decision-time availability/calendar validation, bounded model-tree traversal and staged transactional restore. The restore correction also covers 81 and 83. Added 59 regressions; all 80 component suites (1,300 tests) plus standalone suites (53 tests) pass on both Python versions. Lint/format, smoke, benchmarks, audits/builds and all four actual integration entry points pass. [Exact sources, raw results and compatibility notes](docs/verification/antigravity-fixes-2026-12-05/REPORT.md). Prior incomplete predictors require retraining, and recovery requires the original audit-key identity.

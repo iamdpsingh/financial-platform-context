@@ -1,0 +1,26 @@
+............                                                             [100%]
+=============================== warnings summary ===============================
+../../../../../../private/tmp/antigravity-fixes/autonomous-research-ai-system/3.12/environment/lib/python3.12/site-packages/fastapi/telemetry/_api.py:10
+  /private/tmp/antigravity-fixes/autonomous-research-ai-system/3.12/environment/lib/python3.12/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../../../../../../private/tmp/antigravity-fixes/autonomous-research-ai-system/3.12/environment/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /private/tmp/antigravity-fixes/autonomous-research-ai-system/3.12/environment/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.12-final-0 _______________
+
+Name                                            Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------------
+src/autonomous_research_ai_system/__init__.py       6      0   100%
+src/autonomous_research_ai_system/api.py           95     14    85%   88-89, 104-105, 115-116, 123-127, 138, 157-158
+src/autonomous_research_ai_system/cli.py           65      6    91%   65-68, 88, 92
+src/autonomous_research_ai_system/executor.py     270     23    91%   98, 116, 133, 154, 172, 208, 257, 334, 346, 369, 386-392, 415, 420, 434, 470, 483, 531-532, 615
+src/autonomous_research_ai_system/planner.py       57      3    95%   68, 136-137
+src/autonomous_research_ai_system/security.py     205      8    96%   233, 246, 251, 325, 327, 363, 404, 406
+src/autonomous_research_ai_system/verifier.py     118     18    85%   44, 69-70, 93-94, 104-105, 112-114, 116-117, 129-130, 135-136, 203, 206
+-----------------------------------------------------------------------------
+TOTAL                                             816     72    91%
+Required test coverage of 90% reached. Total coverage: 91.18%

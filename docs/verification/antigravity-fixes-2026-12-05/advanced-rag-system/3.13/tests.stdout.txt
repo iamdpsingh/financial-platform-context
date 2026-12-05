@@ -1,0 +1,42 @@
+...........                                                              [100%]
+=============================== warnings summary ===============================
+../../../../../../private/tmp/antigravity-fixes/advanced-rag-system/3.13/environment/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /private/tmp/antigravity-fixes/advanced-rag-system/3.13/environment/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../../../../../../private/tmp/antigravity-fixes/advanced-rag-system/3.13/environment/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /private/tmp/antigravity-fixes/advanced-rag-system/3.13/environment/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+tests/test_restore_regressions.py::test_valid_restore_keeps_audit_key_and_reopens
+  <frozen posixpath>:82: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x10fdc25c0>
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_restore_regressions.py::test_valid_restore_keeps_audit_key_and_reopens
+  <frozen posixpath>:82: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x10fdc14e0>
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_restore_regressions.py::test_valid_restore_keeps_audit_key_and_reopens
+  <frozen posixpath>:82: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x10fdc0400>
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.4-final-0 _______________
+
+Name                                   Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------
+src/advanced_rag_system/__init__.py        4      0   100%
+src/advanced_rag_system/answering.py      69      2    97%   30, 73
+src/advanced_rag_system/api.py            51      1    98%   37
+src/advanced_rag_system/cli.py            45     10    78%   40, 45-51, 53-54, 58
+src/advanced_rag_system/ingestion.py      96      6    94%   51-52, 62, 68, 110, 180
+src/advanced_rag_system/retrieval.py      83     11    87%   27, 49, 55-61, 86, 114
+src/advanced_rag_system/security.py      170     13    92%   117, 124, 130, 145, 150, 158-160, 218, 220, 255, 298, 306
+--------------------------------------------------------------------
+TOTAL                                    518     43    92%
+Required test coverage of 90% reached. Total coverage: 91.70%
+11 passed, 5 warnings in 12.39s

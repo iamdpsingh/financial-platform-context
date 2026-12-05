@@ -1,0 +1,28 @@
+..............................                                           [100%]
+=============================== warnings summary ===============================
+../../../../../../private/tmp/antigravity-fixes/self-improving-ai-trading-agent/3.13/environment/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10
+  /private/tmp/antigravity-fixes/self-improving-ai-trading-agent/3.13/environment/lib/python3.13/site-packages/fastapi/telemetry/_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+../../../../../../private/tmp/antigravity-fixes/self-improving-ai-trading-agent/3.13/environment/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /private/tmp/antigravity-fixes/self-improving-ai-trading-agent/3.13/environment/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.4-final-0 _______________
+
+Name                                            Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------------
+src/self_improving_trading_agent/__init__.py        5      0   100%
+src/self_improving_trading_agent/api.py            67      2    97%   79-80
+src/self_improving_trading_agent/artifacts.py      60      0   100%
+src/self_improving_trading_agent/cli.py            56      7    88%   65, 67, 75-76, 78-79, 83
+src/self_improving_trading_agent/data.py           97      9    91%   34, 36, 52, 55, 130-135
+src/self_improving_trading_agent/loop.py          169      8    95%   126, 151, 242, 270, 365, 367, 388, 434
+src/self_improving_trading_agent/security.py      161     11    93%   93, 100, 106, 120, 125, 189, 191, 227, 272, 274, 283
+src/self_improving_trading_agent/simulator.py      77      7    91%   24, 27, 56, 72-73, 80-81
+-----------------------------------------------------------------------------
+TOTAL                                             692     44    94%
+Required test coverage of 90% reached. Total coverage: 93.64%
+30 passed, 2 warnings in 29.80s

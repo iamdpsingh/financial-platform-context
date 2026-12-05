@@ -94,3 +94,7 @@
 - P003 (historical sequencing proposal; all original 78 local release entries completed): ROADMAP.md proposes seven build phases. Component 75 is the first implementation; component 76 follows component 75, followed by the seven-component batch recorded in D013. Validate each next component’s boundaries, dependencies, repository name, and plan before implementing it.
 
 For future decisions, record status, date, rationale, evidence, alternatives, and affected component IDs. Do not promote a proposal to a confirmed decision without supporting user direction or an authorized implementation decision.
+
+## Verification correction — 2026-12-05
+
+- D062: The review found five concrete defects despite passing original suites. Implemented corrections and 59 regression cases are documented in [the fix report](docs/verification/antigravity-fixes-2026-12-05/REPORT.md); exact tested sources, both Python matrices and actual CLI integration evidence are retained. Keep original failure evidence historical. Clarify that passing software gates for 81–83 does not itself establish all broader full-project acceptance requirements; those remain pending. No live trading or hosted production deployment is introduced.

@@ -59,4 +59,4 @@ The [supplied quantitative ML/AI notes](../research/quantitative-ml-reference-20
 
 Select appropriate techniques/examples during each project's design, validate their claims and compatibility, and check upstream terms before reuse. No upstream code is imported by this planning update.
 
-Current count: **83 components: 80 completed consolidated v0.2 component folders + 3 completed standalone AI project repositories (81–83)**. Broader production topology, live-capital trading, and hosted cloud deployments remain outside offline local/CI test scope.
+Current count: **83 implemented components: 80 documented local/research component releases and three standalone implementations pending broader full-project acceptance.** Current software gates pass, and the five reviewed defects are fixed; see the central registry and latest verification. Production topology, live-capital trading and hosted cloud deployment remain separately scoped.

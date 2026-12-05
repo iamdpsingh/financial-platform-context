@@ -1,0 +1,632 @@
+[
+  {
+    "slug": "advanced-rag-system",
+    "source": "a1f979d33b71303b47b0c07ec4ba2ef8cfa72934",
+    "python": "3.12",
+    "checks": [
+      {
+        "name": "sync",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.12"
+        ],
+        "exit_code": 0,
+        "seconds": 0.5127032911404967
+      },
+      {
+        "name": "lint",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.789784041699022
+      },
+      {
+        "name": "format",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.03858837531879544
+      },
+      {
+        "name": "tests",
+        "command": [
+          "uv",
+          "run",
+          "pytest",
+          "-q",
+          "--cov=advanced_rag_system",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0,
+        "seconds": 17.429411250166595
+      },
+      {
+        "name": "smoke",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/smoke.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.1464664591476321
+      },
+      {
+        "name": "benchmark",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/benchmark.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.0744753326289356
+      },
+      {
+        "name": "audit",
+        "command": [
+          "uv",
+          "run",
+          "pip-audit",
+          "--skip-editable",
+          "--format",
+          "json"
+        ],
+        "exit_code": 0,
+        "seconds": 1.8106143749319017
+      },
+      {
+        "name": "build",
+        "command": [
+          "uv",
+          "build",
+          "--out-dir",
+          "/tmp/antigravity-fixes/advanced-rag-system/3.12/build"
+        ],
+        "exit_code": 0,
+        "seconds": 0.6737955841235816
+      }
+    ],
+    "passed": true
+  },
+  {
+    "slug": "advanced-rag-system",
+    "source": "a1f979d33b71303b47b0c07ec4ba2ef8cfa72934",
+    "python": "3.13",
+    "checks": [
+      {
+        "name": "sync",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0,
+        "seconds": 0.5054702921770513
+      },
+      {
+        "name": "lint",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.7985829170793295
+      },
+      {
+        "name": "format",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.04012666689231992
+      },
+      {
+        "name": "tests",
+        "command": [
+          "uv",
+          "run",
+          "pytest",
+          "-q",
+          "--cov=advanced_rag_system",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0,
+        "seconds": 14.095733082853258
+      },
+      {
+        "name": "smoke",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/smoke.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.0625550411641598
+      },
+      {
+        "name": "benchmark",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/benchmark.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.0749397077597678
+      },
+      {
+        "name": "audit",
+        "command": [
+          "uv",
+          "run",
+          "pip-audit",
+          "--skip-editable",
+          "--format",
+          "json"
+        ],
+        "exit_code": 0,
+        "seconds": 3.0628164168447256
+      },
+      {
+        "name": "build",
+        "command": [
+          "uv",
+          "build",
+          "--out-dir",
+          "/tmp/antigravity-fixes/advanced-rag-system/3.13/build"
+        ],
+        "exit_code": 0,
+        "seconds": 0.6091370843350887
+      }
+    ],
+    "passed": true
+  },
+  {
+    "slug": "autonomous-research-ai-system",
+    "source": "00211f977d6908fe787668b8ba1676074b57837e",
+    "python": "3.12",
+    "checks": [
+      {
+        "name": "sync",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.12"
+        ],
+        "exit_code": 0,
+        "seconds": 0.508662958163768
+      },
+      {
+        "name": "lint",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.7939540408551693
+      },
+      {
+        "name": "format",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.040637833066284657
+      },
+      {
+        "name": "tests",
+        "command": [
+          "uv",
+          "run",
+          "pytest",
+          "-q",
+          "--cov=autonomous_research_ai_system",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0,
+        "seconds": 17.49953129235655
+      },
+      {
+        "name": "smoke",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/smoke.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.2369278748519719
+      },
+      {
+        "name": "benchmark",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/benchmark.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.1384475408121943
+      },
+      {
+        "name": "audit",
+        "command": [
+          "uv",
+          "run",
+          "pip-audit",
+          "--skip-editable",
+          "--format",
+          "json"
+        ],
+        "exit_code": 0,
+        "seconds": 1.8514860826544464
+      },
+      {
+        "name": "build",
+        "command": [
+          "uv",
+          "build",
+          "--out-dir",
+          "/tmp/antigravity-fixes/autonomous-research-ai-system/3.12/build"
+        ],
+        "exit_code": 0,
+        "seconds": 0.8472407078370452
+      }
+    ],
+    "passed": true
+  },
+  {
+    "slug": "autonomous-research-ai-system",
+    "source": "00211f977d6908fe787668b8ba1676074b57837e",
+    "python": "3.13",
+    "checks": [
+      {
+        "name": "sync",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0,
+        "seconds": 0.12007337482646108
+      },
+      {
+        "name": "lint",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.3919293750077486
+      },
+      {
+        "name": "format",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.03987225005403161
+      },
+      {
+        "name": "tests",
+        "command": [
+          "uv",
+          "run",
+          "pytest",
+          "-q",
+          "--cov=autonomous_research_ai_system",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0,
+        "seconds": 14.774083208292723
+      },
+      {
+        "name": "smoke",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/smoke.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.817571375053376
+      },
+      {
+        "name": "benchmark",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/benchmark.py"
+        ],
+        "exit_code": 0,
+        "seconds": 1.4889675420708954
+      },
+      {
+        "name": "audit",
+        "command": [
+          "uv",
+          "run",
+          "pip-audit",
+          "--skip-editable",
+          "--format",
+          "json"
+        ],
+        "exit_code": 0,
+        "seconds": 1.5523908748291433
+      },
+      {
+        "name": "build",
+        "command": [
+          "uv",
+          "build",
+          "--out-dir",
+          "/tmp/antigravity-fixes/autonomous-research-ai-system/3.13/build"
+        ],
+        "exit_code": 0,
+        "seconds": 0.6168192923069
+      }
+    ],
+    "passed": true
+  },
+  {
+    "slug": "self-improving-ai-trading-agent",
+    "source": "6901263cfbdde7e4dc3b3028680d36d5174ac529",
+    "python": "3.12",
+    "checks": [
+      {
+        "name": "sync",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.12"
+        ],
+        "exit_code": 0,
+        "seconds": 0.3409623340703547
+      },
+      {
+        "name": "lint",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.40572716714814305
+      },
+      {
+        "name": "format",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.025685417000204325
+      },
+      {
+        "name": "tests",
+        "command": [
+          "uv",
+          "run",
+          "pytest",
+          "-q",
+          "--cov=self_improving_trading_agent",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0,
+        "seconds": 37.9906631661579
+      },
+      {
+        "name": "smoke",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/smoke.py"
+        ],
+        "exit_code": 0,
+        "seconds": 3.3059184583835304
+      },
+      {
+        "name": "benchmark",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/benchmark.py"
+        ],
+        "exit_code": 0,
+        "seconds": 8.159820250235498
+      },
+      {
+        "name": "audit",
+        "command": [
+          "uv",
+          "run",
+          "pip-audit",
+          "--skip-editable",
+          "--format",
+          "json"
+        ],
+        "exit_code": 0,
+        "seconds": 5.358566207811236
+      },
+      {
+        "name": "build",
+        "command": [
+          "uv",
+          "build",
+          "--out-dir",
+          "/tmp/antigravity-fixes/self-improving-ai-trading-agent/3.12/build"
+        ],
+        "exit_code": 0,
+        "seconds": 1.7949981661513448
+      }
+    ],
+    "passed": true
+  },
+  {
+    "slug": "self-improving-ai-trading-agent",
+    "source": "6901263cfbdde7e4dc3b3028680d36d5174ac529",
+    "python": "3.13",
+    "checks": [
+      {
+        "name": "sync",
+        "command": [
+          "uv",
+          "sync",
+          "--locked",
+          "--python",
+          "3.13"
+        ],
+        "exit_code": 0,
+        "seconds": 0.4142911657691002
+      },
+      {
+        "name": "lint",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.40056199999526143
+      },
+      {
+        "name": "format",
+        "command": [
+          "uv",
+          "run",
+          "ruff",
+          "format",
+          "--check",
+          "."
+        ],
+        "exit_code": 0,
+        "seconds": 0.03229649970307946
+      },
+      {
+        "name": "tests",
+        "command": [
+          "uv",
+          "run",
+          "pytest",
+          "-q",
+          "--cov=self_improving_trading_agent",
+          "--cov-report=term-missing",
+          "--cov-fail-under=90"
+        ],
+        "exit_code": 0,
+        "seconds": 31.977895500138402
+      },
+      {
+        "name": "smoke",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/smoke.py"
+        ],
+        "exit_code": 0,
+        "seconds": 3.5071260831318796
+      },
+      {
+        "name": "benchmark",
+        "command": [
+          "uv",
+          "run",
+          "python",
+          "scripts/benchmark.py"
+        ],
+        "exit_code": 0,
+        "seconds": 3.3273292081430554
+      },
+      {
+        "name": "audit",
+        "command": [
+          "uv",
+          "run",
+          "pip-audit",
+          "--skip-editable",
+          "--format",
+          "json"
+        ],
+        "exit_code": 0,
+        "seconds": 3.175458792131394
+      },
+      {
+        "name": "build",
+        "command": [
+          "uv",
+          "build",
+          "--out-dir",
+          "/tmp/antigravity-fixes/self-improving-ai-trading-agent/3.13/build"
+        ],
+        "exit_code": 0,
+        "seconds": 1.09100087499246
+      }
+    ],
+    "passed": true
+  }
+]

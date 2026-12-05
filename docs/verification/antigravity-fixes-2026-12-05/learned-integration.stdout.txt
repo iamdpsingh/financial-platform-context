@@ -1,0 +1,2 @@
+PASS: actual 61→79 causal replay, frozen commitment denials, 80 neural policy→28 pricing→59 risk→48 paper→50 reconciliation and kill denial
+LIMIT: supplied synthetic data, explicit centi-share/lot quantization and forced paper quotes verify contracts; no model promotion or market-performance claim

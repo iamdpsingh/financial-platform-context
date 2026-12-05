@@ -131,7 +131,7 @@ Inspired by the `ath-quant-desk` concept.
 
 ## **10. Standalone AI Project Components**
 
-These three user-added components must also be full independently usable industrial projects, each with its own public repository. Their product scope, potential applications and full-project release criteria are in [the standalone-project plan](docs/planning/standalone-ai-projects.md). All three are not started.
+These three user-added components must also be full independently usable industrial projects, each with its own public repository. Their product scope, potential applications and full-project release criteria are in [the standalone-project plan](docs/planning/standalone-ai-projects.md). All three have implementations; passing software gates and pending full-project acceptance are tracked separately in the registry.
 
 | ID | System | Primary functionality |
 | --- | --- | --- |

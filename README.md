@@ -22,19 +22,19 @@ The following full standalone projects remain in separate public repositories:
 
 | ID | Project repository | Actual status |
 | --- | --- | --- |
-| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Completed v0.2 standalone (`241e19c`) — Python SDK/CLI/FastAPI, 3 tests / 92.17% cov, benchmark PASS |
-| 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system) | Completed v0.2 standalone (`632b6c1`) — Python SDK/CLI/FastAPI, 2 tests / 91.33% cov, benchmark PASS |
-| 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system) | Completed v0.2 standalone (`6e38260`) — Python SDK/CLI/FastAPI, 3 tests / 90.99% cov, benchmark PASS |
+| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Implemented v0.2; full-project acceptance pending. Tested `6901263`: 30 tests / 93.64% coverage on 3.12 & 3.13 |
+| 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system) | Implemented v0.2; full-project acceptance pending. Tested `a1f979d`: 11 tests / 91.70% coverage on 3.12 & 3.13 |
+| 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system) | Implemented v0.2; full-project acceptance pending. Tested `00211f9`: 12 tests / 91.18% coverage on 3.12 & 3.13 |
 
 Their [full-project acceptance requirements](docs/planning/standalone-ai-projects.md) cover independently usable functionality, evaluation, security, recovery, operations and documentation. A skeleton or bounded CLI demo does not close these projects.
 
 ## Current development status
 
-**83/83 components completed across v0.2 consolidated (01–80) and standalone project (81–83) scopes.** Components 01–80 passed v0.2 verification (`1,286` tests across all 80 folders on Python 3.12/3.13, plus `integration_platform.py`, `integration_market_maker.py`, and `integration_learned_components.py`), while Projects 81–83 are implemented as standalone SDK + CLI + FastAPI services with versioned SQLite persistence, RBAC, HMAC audit chains, frozen benchmarks, and `>=90%` test coverage on Python 3.12 & 3.13. Production live trading and hosted multi-node cloud deployment remain separate milestones.
+**All 83 components have implementations and passing software gates; broader full-project acceptance for 81–83 remains pending.** The [latest fix verification](docs/verification/antigravity-fixes-2026-12-05/REPORT.md) records 1,300 tests across 80 folders plus 53 standalone-project tests on each of Python 3.12 and 3.13 (2,706 test executions), locked lint/format/smoke/benchmark/audit/build gates, and four actual CLI integration workflows. The five review findings are fixed. Software checks and synthetic benchmarks do not alone establish the full standalone project requirements.
 
 Components [79 — RL-Based Market Maker](components/rl-based-market-maker/) and [80 — Deep Hedging for Options](components/deep-hedging-for-options/) now implement actual learned policies, causal inference, immutable selection/evaluation protocols, independent accounting/risk checks, replay/path interfaces and real compatible adapters. Their candidate-quality gates both **rejected** the recorded models; software capabilities and model promotion are tracked separately. [Release evidence](docs/verification/components79-80/REPORT.md) retains all failures as well as test results.
 
-The original 78 suites retain 1,020 tests; 79/80 add 204 targeted tests (1,224 total). Both clean-source Python 3.12/3.13 matrices, all four GitHub CI jobs, actual component integrations and browser/accessibility checks passed. The 79/80 research-software release scopes are complete; both recorded candidate models remain unapproved. The catalog identifies implemented folders; the registry is authoritative for verified completion. [Migration evidence](docs/migrations/components-consolidation/REPORT.md) and [earlier hardening](docs/verification/all-component-hardening-2026-12-04/REPORT.md) remain historical.
+The historical 79/80 release recorded 1,224 tests across the original 80 suites; the latest verification above supersedes that software-check count. Both clean-source Python 3.12/3.13 matrices, all four GitHub CI jobs, actual component integrations and browser/accessibility checks passed. The 79/80 research-software release scopes are complete; both recorded candidate models remain unapproved. The catalog identifies implemented folders; the registry is authoritative for verified completion. [Migration evidence](docs/migrations/components-consolidation/REPORT.md) and [earlier hardening](docs/verification/all-component-hardening-2026-12-04/REPORT.md) remain historical.
 
 ## Development and verification
 
