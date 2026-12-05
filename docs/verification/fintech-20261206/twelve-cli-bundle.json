@@ -2,11 +2,11 @@
   "schema_version": "fintech-bundle-v1",
   "status": "PASS",
   "scope": "12 synthetic offline CLI contract consumers; full semantic workflow acceptance pending",
-  "bundle_sha256": "70fab102d6b4d989468928921e0f0764e6988ba42b2b1796cede724febceb016",
+  "bundle_sha256": "51fd311f28644b5c0a35f23253e435fcccfff8d6a75cec89792a5a30eb690e9c",
   "projects": [
     {
       "project_id": "MDP-01",
-      "tested_commit": "e75d74582322827ef799b44c62249981758d5b3e",
+      "tested_commit": "345002a4ff5df50909dc7f74c392e2eda43af88f",
       "related_component_ids": [
         17,
         6,
@@ -57,7 +57,7 @@
           "old_year": 2024
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:17.597306Z",
+        "generated_at": "2026-12-05T19:33:41.287649Z",
         "input_sha256": "1c024eca91cc1108c0c57a8cee1948e301a7d6be88a02b7a8832bc6495ac26bf",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "94aaa09a9f4b6b1430d410799ccb9848e8957d4ca6f3c186dabebe137f2e435c",
@@ -84,7 +84,7 @@
     },
     {
       "project_id": "MDP-02",
-      "tested_commit": "0b7c19c8c702e15169c0e131369c895181aadd70",
+      "tested_commit": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
       "related_component_ids": [
         18,
         17,
@@ -147,7 +147,7 @@
           "qualifying_transactions": 4
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:18.025353Z",
+        "generated_at": "2026-12-05T19:33:41.706630Z",
         "input_sha256": "8cbbfc727403d231bcab08e90b5409a8a81be9935cb37e785016d0cffb401039",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "392cc0e00f6961aac7995079d79d231f143b3876f0cc67e25fd8289ed992d21f",
@@ -176,7 +176,7 @@
     },
     {
       "project_id": "MDP-03",
-      "tested_commit": "0928f53dd87dabf6abbe575d81b799669c47d063",
+      "tested_commit": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
       "related_component_ids": [
         28,
         25,
@@ -219,7 +219,7 @@
           "zero_or_missing_oi": []
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:18.358947Z",
+        "generated_at": "2026-12-05T19:33:42.043239Z",
         "input_sha256": "46a70d948774c16c0253bc86138c4a028e1b587f7b062cebbeda486ac2b38959",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "ea23a40e327771e594e3e4bfe4302b18ba0780b961d58cf67b7d1ee65ac58d33",
@@ -246,7 +246,7 @@
     },
     {
       "project_id": "MDP-04",
-      "tested_commit": "3ea58b8c905c9660cfbcedfd2de6c3bcdd02bbb1",
+      "tested_commit": "911652944382100b44120e24d06ae46a5fd1830a",
       "related_component_ids": [
         61,
         63,
@@ -300,7 +300,7 @@
           "worst_drawdown": "-0.25"
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:18.705073Z",
+        "generated_at": "2026-12-05T19:33:42.429584Z",
         "input_sha256": "141cb92e93cea19b29e1cd590f208ebe866559122a91fe13e8ebcd18b4b31210",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "ec5683d334fa32cd2446f99812883f6859b69cbeff7f24d79fd07063b8a73b18",
@@ -325,7 +325,7 @@
     },
     {
       "project_id": "MDP-05",
-      "tested_commit": "170f889774f3ef5b90f76df3a62a77e3aa956a60",
+      "tested_commit": "488c23788a2fc8b803c5b8ff3468db12e929941c",
       "related_component_ids": [
         20,
         31,
@@ -380,7 +380,7 @@
           "tokenizer_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:19.041840Z",
+        "generated_at": "2026-12-05T19:33:42.764295Z",
         "input_sha256": "1dbb81e919dfa29c82ea5aa4ff2923927ee848a415418739972677e90680401a",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "aeb09c39a1ef1b787d1614346f07e2f98b834f248396526acdfe5f863df876b0",
@@ -407,7 +407,7 @@
     },
     {
       "project_id": "MDP-06",
-      "tested_commit": "bc11acc9d28e9d8b059fbcfbe1b417b6c60188e3",
+      "tested_commit": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
       "related_component_ids": [
         29,
         25,
@@ -474,7 +474,7 @@
           "window": 3
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:19.379161Z",
+        "generated_at": "2026-12-05T19:33:43.102480Z",
         "input_sha256": "35c0ace3232b26ce89348f6065b5aed147a39b1b3317a4a2d66d7c798cc80229",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "bc61e41da79dab23c55baf30241e0ecfd1e1f54843281c264d01210aabbdbb7f",
@@ -502,7 +502,7 @@
     },
     {
       "project_id": "MDP-07",
-      "tested_commit": "a8d5158e43dcab95b19363689c5bcca205742d18",
+      "tested_commit": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
       "related_component_ids": [
         51,
         25,
@@ -645,7 +645,7 @@
           "unknown_payable_dates": []
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:19.717334Z",
+        "generated_at": "2026-12-05T19:33:43.440063Z",
         "input_sha256": "b3e8f253399168a4b5b9bdb95eb44fdb86495f2bfbeef875861b75256623a4fa",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "d5ca59c7b6f0e432326f2683841a5ed3a7203b8cc4a11f57d2ba20222015537e",
@@ -671,7 +671,7 @@
     },
     {
       "project_id": "MDP-08",
-      "tested_commit": "e49678e4a854e1f5cdb1bf1b5d7f928f8c0b32b5",
+      "tested_commit": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
       "related_component_ids": [
         32,
         43,
@@ -823,7 +823,7 @@
           "venue": "SYNTHETIC"
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:20.063758Z",
+        "generated_at": "2026-12-05T19:33:43.772980Z",
         "input_sha256": "f9ef29e56e7afe492033e621a6e088dee0fd87be276a16c212af5ac71e34dd2d",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "d9209ac288aa2817f520e57da7621f2dbd37aab7d27136b9ad7cec4b1f902c7b",
@@ -853,7 +853,7 @@
     },
     {
       "project_id": "QSP-01",
-      "tested_commit": "b6c214096880b6fd8522fa535f8b80ce3b4f5240",
+      "tested_commit": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
       "related_component_ids": [
         47,
         61,
@@ -991,7 +991,7 @@
           "worst_drawdown": "0"
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:20.412894Z",
+        "generated_at": "2026-12-05T19:33:44.122837Z",
         "input_sha256": "86283dcefc8fbba01ebef62aef85b7819bb976adf18b95950bb9f0724c86f4d8",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "619eb3c8d3cf0e0c90eae57c503ffdfc7be4621ea8f7552eff2da4e4bad13441",
@@ -1022,7 +1022,7 @@
     },
     {
       "project_id": "QSP-02",
-      "tested_commit": "2a9e9b11e5be4f2937d7154d6a45932e7535c8ca",
+      "tested_commit": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
       "related_component_ids": [
         28,
         27,
@@ -1064,7 +1064,7 @@
           ]
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:20.764426Z",
+        "generated_at": "2026-12-05T19:33:44.469692Z",
         "input_sha256": "58f1ec2b59f008857d186c68282aa8d1cee622f71b8686099978330ab19fe1ca",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "311adf5c78c906ce1723d90fd489925b5ccce89cbe7a154c54a257fd6340d168",
@@ -1090,7 +1090,7 @@
     },
     {
       "project_id": "QSP-03",
-      "tested_commit": "76c39f8d273a55db1c376d63059f05d1dc788cfd",
+      "tested_commit": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
       "related_component_ids": [
         33,
         34,
@@ -1508,7 +1508,7 @@
           }
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:21.113842Z",
+        "generated_at": "2026-12-05T19:33:44.809635Z",
         "input_sha256": "ee0df2fc2f2d1562af62351d669aadba64a9c38c2426b085c353e9109dcb13cf",
         "knowledge_mode": "PUBLIC_HISTORY",
         "output_sha256": "257a05d017d5ab2d4f4b5db9d39eb798b59c7e1b2b8f86d0220a81a5e21dd169",
@@ -1535,7 +1535,7 @@
     },
     {
       "project_id": "QSP-04",
-      "tested_commit": "7ea0ccb655a8904949991973277d8fc719e1a8d3",
+      "tested_commit": "b2c2ceec08a63348142a221c0064b589672ed628",
       "related_component_ids": [
         54,
         53,
@@ -1772,7 +1772,7 @@
           "state": "MEASURED_RESEARCH"
         },
         "engine_version": "0.1.0",
-        "generated_at": "2026-12-05T19:29:21.477536Z",
+        "generated_at": "2026-12-05T19:33:45.173666Z",
         "input_sha256": "720abf2dbd561459a2cb14c7b502a420d94f0a9dbfc8e326d6a0ee82b51870c2",
         "knowledge_mode": "SYSTEM_KNOWN",
         "output_sha256": "a6331340a9e4104bdace3a6816d17aac3ad19a038f8743451e611368b82b4ae5",

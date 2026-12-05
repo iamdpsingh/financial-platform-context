@@ -18,7 +18,7 @@
         6,
         24
       ],
-      "tested_source": "e75d74582322827ef799b44c62249981758d5b3e",
+      "tested_source": "345002a4ff5df50909dc7f74c392e2eda43af88f",
       "plan": "docs/planning/standalone-fintech-projects.md#84",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -37,7 +37,7 @@
         17,
         72
       ],
-      "tested_source": "0b7c19c8c702e15169c0e131369c895181aadd70",
+      "tested_source": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
       "plan": "docs/planning/standalone-fintech-projects.md#85",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -56,7 +56,7 @@
         25,
         68
       ],
-      "tested_source": "0928f53dd87dabf6abbe575d81b799669c47d063",
+      "tested_source": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
       "plan": "docs/planning/standalone-fintech-projects.md#86",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -76,7 +76,7 @@
         51,
         25
       ],
-      "tested_source": "3ea58b8c905c9660cfbcedfd2de6c3bcdd02bbb1",
+      "tested_source": "911652944382100b44120e24d06ae46a5fd1830a",
       "plan": "docs/planning/standalone-fintech-projects.md#87",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -96,7 +96,7 @@
         73,
         25
       ],
-      "tested_source": "170f889774f3ef5b90f76df3a62a77e3aa956a60",
+      "tested_source": "488c23788a2fc8b803c5b8ff3468db12e929941c",
       "plan": "docs/planning/standalone-fintech-projects.md#88",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -115,7 +115,7 @@
         25,
         54
       ],
-      "tested_source": "bc11acc9d28e9d8b059fbcfbe1b417b6c60188e3",
+      "tested_source": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
       "plan": "docs/planning/standalone-fintech-projects.md#89",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -135,7 +135,7 @@
         68,
         72
       ],
-      "tested_source": "a8d5158e43dcab95b19363689c5bcca205742d18",
+      "tested_source": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
       "plan": "docs/planning/standalone-fintech-projects.md#90",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -155,7 +155,7 @@
         42,
         61
       ],
-      "tested_source": "e49678e4a854e1f5cdb1bf1b5d7f928f8c0b32b5",
+      "tested_source": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
       "plan": "docs/planning/standalone-fintech-projects.md#91",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -176,7 +176,7 @@
         51,
         50
       ],
-      "tested_source": "b6c214096880b6fd8522fa535f8b80ce3b4f5240",
+      "tested_source": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
       "plan": "docs/planning/standalone-fintech-projects.md#92",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -196,7 +196,7 @@
         25,
         80
       ],
-      "tested_source": "2a9e9b11e5be4f2937d7154d6a45932e7535c8ca",
+      "tested_source": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
       "plan": "docs/planning/standalone-fintech-projects.md#93",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -223,7 +223,7 @@
         65,
         67
       ],
-      "tested_source": "76c39f8d273a55db1c376d63059f05d1dc788cfd",
+      "tested_source": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
       "plan": "docs/planning/standalone-fintech-projects.md#94",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"
@@ -247,7 +247,7 @@
         64,
         52
       ],
-      "tested_source": "7ea0ccb655a8904949991973277d8fc719e1a8d3",
+      "tested_source": "b2c2ceec08a63348142a221c0064b589672ed628",
       "plan": "docs/planning/standalone-fintech-projects.md#95",
       "runtime_registry": "standalone-runtime-projects.json",
       "evidence": "docs/verification/fintech-20261206/REPORT.md"

@@ -35,10 +35,10 @@
       "registered_commit": "ae2010ca1f7124378110322006ceb53916d99cd4",
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
-      "runtime_evidence": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/blob/b6c214096880b6fd8522fa535f8b80ce3b4f5240/docs/evidence/fintech-20261206/REPORT.md",
+      "runtime_evidence": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/blob/1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8/docs/evidence/fintech-20261206/REPORT.md",
       "evidence": "docs/verification/fintech-20261206/REPORT.md",
       "component_id": 92,
-      "tested_commit": "b6c214096880b6fd8522fa535f8b80ce3b4f5240"
+      "tested_commit": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8"
     },
     {
       "id": "QSP-02",
@@ -70,10 +70,10 @@
       "registered_commit": "2bb0405cc35b561d21415eceba88e06a42d28cec",
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
-      "runtime_evidence": "https://github.com/iamdpsingh/option-pricer/blob/2a9e9b11e5be4f2937d7154d6a45932e7535c8ca/docs/evidence/fintech-20261206/REPORT.md",
+      "runtime_evidence": "https://github.com/iamdpsingh/option-pricer/blob/c4870a86c4839e7961b2fdbea9ca1bb2c9367ead/docs/evidence/fintech-20261206/REPORT.md",
       "evidence": "docs/verification/fintech-20261206/REPORT.md",
       "component_id": 93,
-      "tested_commit": "2a9e9b11e5be4f2937d7154d6a45932e7535c8ca"
+      "tested_commit": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead"
     },
     {
       "id": "QSP-03",
@@ -112,10 +112,10 @@
       "registered_commit": "e53c59deee91e04beb9b4215534902066b12ce28",
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
-      "runtime_evidence": "https://github.com/iamdpsingh/robust-strategy/blob/76c39f8d273a55db1c376d63059f05d1dc788cfd/docs/evidence/fintech-20261206/REPORT.md",
+      "runtime_evidence": "https://github.com/iamdpsingh/robust-strategy/blob/d6802b93addf946722fa337556eeccfc8b1bdb6f/docs/evidence/fintech-20261206/REPORT.md",
       "evidence": "docs/verification/fintech-20261206/REPORT.md",
       "component_id": 94,
-      "tested_commit": "76c39f8d273a55db1c376d63059f05d1dc788cfd"
+      "tested_commit": "d6802b93addf946722fa337556eeccfc8b1bdb6f"
     },
     {
       "id": "QSP-04",
@@ -151,10 +151,10 @@
       "registered_commit": "ec476d2f243cb7a7cee46780ce2359bc9a2e2294",
       "repository_status": "PUBLISHED_PUBLIC",
       "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
-      "runtime_evidence": "https://github.com/iamdpsingh/risk-model/blob/7ea0ccb655a8904949991973277d8fc719e1a8d3/docs/evidence/fintech-20261206/REPORT.md",
+      "runtime_evidence": "https://github.com/iamdpsingh/risk-model/blob/b2c2ceec08a63348142a221c0064b589672ed628/docs/evidence/fintech-20261206/REPORT.md",
       "evidence": "docs/verification/fintech-20261206/REPORT.md",
       "component_id": 95,
-      "tested_commit": "7ea0ccb655a8904949991973277d8fc719e1a8d3"
+      "tested_commit": "b2c2ceec08a63348142a221c0064b589672ed628"
     }
   ]
 }

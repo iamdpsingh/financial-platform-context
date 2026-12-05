@@ -6,18 +6,18 @@ Date: 2026-12-06, Asia/Kolkata. The user requires twelve independent full fintec
 
 | Formal ID / alias | Separate product | Tested local source | Tests on each Python | Coverage 3.12 / 3.13 |
 | --- | --- | --- | --- | --- |
-| 84 / MDP-01 | [10k-risk-language-detector](https://github.com/iamdpsingh/10k-risk-language-detector) | `e75d74582322` | 61 | 92.76% / 92.76% |
-| 85 / MDP-02 | [insider-trade-watcher](https://github.com/iamdpsingh/insider-trade-watcher) | `0b7c19c8c702` | 64 | 93.59% / 93.59% |
-| 86 / MDP-03 | [options-flow-scanner](https://github.com/iamdpsingh/options-flow-scanner) | `0928f53dd87d` | 64 | 93.40% / 93.40% |
-| 87 / MDP-04 | [crash-replay-stress-tester](https://github.com/iamdpsingh/crash-replay-stress-tester) | `3ea58b8c905c` | 65 | 93.54% / 93.54% |
-| 88 / MDP-05 | [earnings-call-tone-tracker](https://github.com/iamdpsingh/earnings-call-tone-tracker) | `170f889774f3` | 63 | 93.19% / 93.19% |
-| 89 / MDP-06 | [sector-correlation-heatmap](https://github.com/iamdpsingh/sector-correlation-heatmap) | `bc11acc9d28e` | 63 | 93.22% / 93.22% |
-| 90 / MDP-07 | [dividend-cashflow-forecaster](https://github.com/iamdpsingh/dividend-cashflow-forecaster) | `a8d5158e43dc` | 63 | 93.10% / 93.10% |
-| 91 / MDP-08 | [order-book-visualizer](https://github.com/iamdpsingh/order-book-visualizer) | `e49678e4a854` | 65 | 93.20% / 93.20% |
-| 92 / QSP-01 | [backtesting-engine-from-scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch) | `b6c214096880` | 93 | 91.48% / 91.48% |
-| 93 / QSP-02 | [option-pricer](https://github.com/iamdpsingh/option-pricer) | `2a9e9b11e5be` | 74 | 92.91% / 92.91% |
-| 94 / QSP-03 | [robust-strategy](https://github.com/iamdpsingh/robust-strategy) | `76c39f8d273a` | 71 | 95.19% / 95.19% |
-| 95 / QSP-04 | [risk-model](https://github.com/iamdpsingh/risk-model) | `7ea0ccb655a8` | 71 | 92.55% / 92.55% |
+| 84 / MDP-01 | [10k-risk-language-detector](https://github.com/iamdpsingh/10k-risk-language-detector) | `345002a4ff5d` | 61 | 92.76% / 92.76% |
+| 85 / MDP-02 | [insider-trade-watcher](https://github.com/iamdpsingh/insider-trade-watcher) | `dca5aeca877b` | 64 | 93.59% / 93.59% |
+| 86 / MDP-03 | [options-flow-scanner](https://github.com/iamdpsingh/options-flow-scanner) | `7fb2900c3df4` | 64 | 93.40% / 93.40% |
+| 87 / MDP-04 | [crash-replay-stress-tester](https://github.com/iamdpsingh/crash-replay-stress-tester) | `911652944382` | 65 | 93.54% / 93.54% |
+| 88 / MDP-05 | [earnings-call-tone-tracker](https://github.com/iamdpsingh/earnings-call-tone-tracker) | `488c23788a2f` | 63 | 93.19% / 93.19% |
+| 89 / MDP-06 | [sector-correlation-heatmap](https://github.com/iamdpsingh/sector-correlation-heatmap) | `94ffa2a30864` | 63 | 93.22% / 93.22% |
+| 90 / MDP-07 | [dividend-cashflow-forecaster](https://github.com/iamdpsingh/dividend-cashflow-forecaster) | `d6cafd2df504` | 63 | 93.10% / 93.10% |
+| 91 / MDP-08 | [order-book-visualizer](https://github.com/iamdpsingh/order-book-visualizer) | `e297dc602e44` | 65 | 93.20% / 93.20% |
+| 92 / QSP-01 | [backtesting-engine-from-scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch) | `1f75b19c73f7` | 93 | 91.48% / 91.48% |
+| 93 / QSP-02 | [option-pricer](https://github.com/iamdpsingh/option-pricer) | `c4870a86c483` | 74 | 92.91% / 92.91% |
+| 94 / QSP-03 | [robust-strategy](https://github.com/iamdpsingh/robust-strategy) | `d6802b93addf` | 71 | 95.19% / 95.19% |
+| 95 / QSP-04 | [risk-model](https://github.com/iamdpsingh/risk-model) | `b2c2ceec08a6` | 71 | 92.55% / 92.55% |
 
 **817 tests per interpreter (1,634 executions)** across twelve repositories, >=90% statement coverage in every project. [Raw exact gate commands/return codes](gate-summary.json) link the exact source pins; each source repository retains full per-check logs, independent wheel-install/use, advisory audit and input/config/source hashes under docs/evidence/fintech-20261206/. Final Python3.13 was explicitly asserted and executed using that interpreter, rather than assuming a matrix label selected it. Existing synthetic fixtures have original project-owned rights; no private/vendor data was published.
 
@@ -38,7 +38,7 @@ Source `5730c2621a6e03350b6a7d2b2e96ddf61ce0af06`. **93 tests on each of Python3
 
 ## Actual combined boundary
 
-The [twelve-CLI bundle](twelve-cli-bundle.json) runs each real installed independent CLI at its pinned source, validates recorded input/policy/data digests and contract versions, repeats computation, denies an intruder and excludes future evidence. Bundle SHA-256: `70fab102d6b4d989468928921e0f0764e6988ba42b2b1796cede724febceb016`. Original MDP envelopes remain mdp-result-v1; QSP envelopes are explicitly fintech-result-v1. The consumer does not assume semantic equivalence from similar metadata. Six consumer regressions check provenance tampering, explicit contract mapping, invalid registries, subprocess output limits and deadlines.
+The [twelve-CLI bundle](twelve-cli-bundle.json) runs each real installed independent CLI at its pinned source, validates recorded input/policy/data digests and contract versions, repeats computation, denies an intruder and excludes future evidence. Bundle SHA-256: `51fd311f28644b5c0a35f23253e435fcccfff8d6a75cec89792a5a30eb690e9c`. Original MDP envelopes remain mdp-result-v1; QSP envelopes are explicitly fintech-result-v1. The consumer does not assume semantic equivalence from similar metadata. Six consumer regressions check provenance tampering, explicit contract mapping, invalid registries, subprocess output limits and deadlines.
 
 This is an actual offline CLI consistency/admission boundary, not yet a complete financial workflow connecting pricing, fills, strategy and portfolio risk. Domain transformation/units/source-time mapping and independent ledger reconciliation are required before claiming that combined behavior.
 
@@ -62,3 +62,5 @@ git diff --check
 No pushes occurred on 2026-12-05. The user-authorized window opens 2026-12-06; prepare meaningful source/evidence commits at real timestamps, reconcile remotes, and publish branches for review without force push, merge, deploy or live execution. The local publication manifest requires verified exact commits and clean trees. Historical failed matrix/wheel/doc/build attempts are retained and do not count as passing checks. No earlier report is rewritten to imply it verified current code.
 
 Publication identity note: GitHub GH007 rejected the first push because of a private local email. Only unpublished task commits were recreated using the owner's verified GitHub no-reply identity and current real timestamps; no shared history or account privacy setting was changed. Source bytes/tests remain identical. Exact pins and this twelve-CLI bundle were refreshed after that metadata-only correction.
+
+[Verified publication and review links](PUBLICATION.md) record the December 6 source branches and meaningful Linux CI package-build follow-up. All twelve producer source pins and the actual consumer bundle include that correction; no financial/model source or tests were changed by the CI-only follow-up.

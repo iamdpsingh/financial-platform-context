@@ -1,0 +1,402 @@
+[
+  {
+    "repository_name": "10k-risk-language-detector",
+    "commit": "345002a4ff5df50909dc7f74c392e2eda43af88f",
+    "pr_url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/1",
+    "runs": [
+      {
+        "conclusion": "success",
+        "databaseId": 47560173407,
+        "headSha": "345002a4ff5df50909dc7f74c392e2eda43af88f",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/10k-risk-language-detector/actions/runs/47560173407"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560166578,
+        "headSha": "345002a4ff5df50909dc7f74c392e2eda43af88f",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/10k-risk-language-detector/actions/runs/47560166578"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "repository_name": "insider-trade-watcher",
+    "commit": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
+    "pr_url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/1",
+    "runs": [
+      {
+        "conclusion": "success",
+        "databaseId": 47560176554,
+        "headSha": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/insider-trade-watcher/actions/runs/47560176554"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560170518,
+        "headSha": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/insider-trade-watcher/actions/runs/47560170518"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "repository_name": "options-flow-scanner",
+    "commit": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
+    "pr_url": "https://github.com/iamdpsingh/options-flow-scanner/pull/1",
+    "runs": [
+      {
+        "conclusion": "success",
+        "databaseId": 47560181694,
+        "headSha": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/options-flow-scanner/actions/runs/47560181694"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560175183,
+        "headSha": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/options-flow-scanner/actions/runs/47560175183"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "repository_name": "crash-replay-stress-tester",
+    "commit": "911652944382100b44120e24d06ae46a5fd1830a",
+    "pr_url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/1",
+    "runs": [
+      {
+        "conclusion": "success",
+        "databaseId": 47560184585,
+        "headSha": "911652944382100b44120e24d06ae46a5fd1830a",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/crash-replay-stress-tester/actions/runs/47560184585"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560180594,
+        "headSha": "911652944382100b44120e24d06ae46a5fd1830a",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/crash-replay-stress-tester/actions/runs/47560180594"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "repository_name": "earnings-call-tone-tracker",
+    "commit": "488c23788a2fc8b803c5b8ff3468db12e929941c",
+    "pr_url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/1",
+    "runs": [
+      {
+        "conclusion": "success",
+        "databaseId": 47560188114,
+        "headSha": "488c23788a2fc8b803c5b8ff3468db12e929941c",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/actions/runs/47560188114"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560184742,
+        "headSha": "488c23788a2fc8b803c5b8ff3468db12e929941c",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/actions/runs/47560184742"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "repository_name": "sector-correlation-heatmap",
+    "commit": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
+    "pr_url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/1",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560194652,
+        "headSha": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
+        "name": "Offline research gates",
+        "status": "in_progress",
+        "url": "https://github.com/iamdpsingh/sector-correlation-heatmap/actions/runs/47560194652"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560188468,
+        "headSha": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/sector-correlation-heatmap/actions/runs/47560188468"
+      }
+    ],
+    "status": "PENDING"
+  },
+  {
+    "repository_name": "dividend-cashflow-forecaster",
+    "commit": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
+    "pr_url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/1",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560196837,
+        "headSha": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/actions/runs/47560196837"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560193184,
+        "headSha": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
+        "name": "Offline research gates",
+        "status": "in_progress",
+        "url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/actions/runs/47560193184"
+      }
+    ],
+    "status": "PENDING"
+  },
+  {
+    "repository_name": "order-book-visualizer",
+    "commit": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
+    "pr_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/1",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560200912,
+        "headSha": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/order-book-visualizer/actions/runs/47560200912"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560197061,
+        "headSha": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/order-book-visualizer/actions/runs/47560197061"
+      }
+    ],
+    "status": "PENDING"
+  },
+  {
+    "repository_name": "backtesting-engine-from-scratch",
+    "commit": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+    "pr_url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/1",
+    "runs": [
+      {
+        "conclusion": "success",
+        "databaseId": 47560206218,
+        "headSha": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/actions/runs/47560206218"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560206152,
+        "headSha": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+        "name": "Documentation setup checks",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/actions/runs/47560206152"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560202311,
+        "headSha": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+        "name": "Offline research gates",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/actions/runs/47560202311"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560202332,
+        "headSha": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+        "name": "Documentation setup checks",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/actions/runs/47560202332"
+      }
+    ],
+    "status": "PASS"
+  },
+  {
+    "repository_name": "option-pricer",
+    "commit": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+    "pr_url": "https://github.com/iamdpsingh/option-pricer/pull/1",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560211533,
+        "headSha": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+        "name": "Offline research gates",
+        "status": "in_progress",
+        "url": "https://github.com/iamdpsingh/option-pricer/actions/runs/47560211533"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560211634,
+        "headSha": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+        "name": "Documentation setup checks",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/option-pricer/actions/runs/47560211634"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560206709,
+        "headSha": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+        "name": "Documentation setup checks",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/option-pricer/actions/runs/47560206709"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560206862,
+        "headSha": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/option-pricer/actions/runs/47560206862"
+      }
+    ],
+    "status": "PENDING"
+  },
+  {
+    "repository_name": "robust-strategy",
+    "commit": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+    "pr_url": "https://github.com/iamdpsingh/robust-strategy/pull/1",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560216631,
+        "headSha": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/robust-strategy/actions/runs/47560216631"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560216211,
+        "headSha": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+        "name": "Documentation setup checks",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/robust-strategy/actions/runs/47560216211"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560211092,
+        "headSha": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/robust-strategy/actions/runs/47560211092"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560210868,
+        "headSha": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+        "name": "Documentation setup checks",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/robust-strategy/actions/runs/47560210868"
+      }
+    ],
+    "status": "PENDING"
+  },
+  {
+    "repository_name": "risk-model",
+    "commit": "b2c2ceec08a63348142a221c0064b589672ed628",
+    "pr_url": "https://github.com/iamdpsingh/risk-model/pull/1",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560220963,
+        "headSha": "b2c2ceec08a63348142a221c0064b589672ed628",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/risk-model/actions/runs/47560220963"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 47560220979,
+        "headSha": "b2c2ceec08a63348142a221c0064b589672ed628",
+        "name": "Documentation setup checks",
+        "status": "completed",
+        "url": "https://github.com/iamdpsingh/risk-model/actions/runs/47560220979"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560215643,
+        "headSha": "b2c2ceec08a63348142a221c0064b589672ed628",
+        "name": "Offline research gates",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/risk-model/actions/runs/47560215643"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560215712,
+        "headSha": "b2c2ceec08a63348142a221c0064b589672ed628",
+        "name": "Documentation setup checks",
+        "status": "queued",
+        "url": "https://github.com/iamdpsingh/risk-model/actions/runs/47560215712"
+      }
+    ],
+    "status": "PENDING"
+  },
+  {
+    "repository_name": "self-improving-ai-trading-agent",
+    "commit": "5730c2621a6e03350b6a7d2b2e96ddf61ce0af06",
+    "pr_url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/1",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560112789,
+        "headSha": "5730c2621a6e03350b6a7d2b2e96ddf61ce0af06",
+        "name": "ci",
+        "status": "in_progress",
+        "url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/actions/runs/47560112789"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560103623,
+        "headSha": "5730c2621a6e03350b6a7d2b2e96ddf61ce0af06",
+        "name": "ci",
+        "status": "in_progress",
+        "url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/actions/runs/47560103623"
+      }
+    ],
+    "status": "PENDING"
+  },
+  {
+    "repository_name": "financial-platform-context",
+    "commit": "48883fa1060c8eceeeae29cbe11fed67e397b3e7",
+    "pr_url": "https://github.com/iamdpsingh/financial-platform-context/pull/3",
+    "runs": [
+      {
+        "conclusion": "",
+        "databaseId": 47560125556,
+        "headSha": "48883fa1060c8eceeeae29cbe11fed67e397b3e7",
+        "name": "consolidated-component-checks",
+        "status": "in_progress",
+        "url": "https://github.com/iamdpsingh/financial-platform-context/actions/runs/47560125556"
+      },
+      {
+        "conclusion": "",
+        "databaseId": 47560116832,
+        "headSha": "48883fa1060c8eceeeae29cbe11fed67e397b3e7",
+        "name": "consolidated-component-checks",
+        "status": "in_progress",
+        "url": "https://github.com/iamdpsingh/financial-platform-context/actions/runs/47560116832"
+      }
+    ],
+    "status": "PENDING"
+  }
+]
