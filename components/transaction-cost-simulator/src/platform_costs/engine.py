@@ -1,10 +1,22 @@
 """Explicit signed half-spread, slippage, impact and commission components."""
 
+from .almgren_chriss import optimal_execution_schedule
 from .common import num, obj, precision
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") == "almgren_chriss":
+        return optimal_execution_schedule(
+            float(request["total_shares"]),
+            int(request["horizon_steps"]),
+            volatility=float(request["volatility"]),
+            eta_temp=float(request["eta_temp"]),
+            gamma_perm=float(request.get("gamma_perm", 0.0)),
+            risk_aversion=float(request["risk_aversion"]),
+            tau=float(request.get("tau", 1.0)),
+        )
+
     obj(
         request,
         [

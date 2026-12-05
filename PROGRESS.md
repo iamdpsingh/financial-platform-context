@@ -165,3 +165,14 @@ Only the three full standalone projects 81–83 remain not started. Components 7
 ## Learned component release behavior — 79/80
 
 79 adds recorded validation-only selection, immutable assessment, causal queue/latency replay and fresh quotes. 80 adds actual neural self-financing optimization, independent gradient/accounting checks, fresh bounded hedge inference, delta comparisons and supplied-path evaluation. Both have strict data/artifact/split contracts and actual compatible risk/paper adapters. The candidate gates are false: no empirical superiority or model promotion is claimed by software completion. All 80 folder suites, actual integration and browser/accessibility jobs passed in the current release evidence.
+
+## v0.2 Advanced Platform Upgrades (2026-12-04 – 2026-12-05)
+
+Per [D060](DECISIONS.md) and [the v0.2 platform plan](docs/planning/v02-advanced-platform-plan.md), Phases 0–5 upgraded 32 core components across all 9 domains while preserving backwards compatibility with `captured-fact-v1`, `local-analysis-v1`, and offline deterministic CI:
+
+- **Phase 0 (`tools/`, shared docs):** Added `connector-source-v2` and `finplatform-model-v2` specs plus selective `--ids`/`--slugs` verification in `tools/verify_components.py`.
+- **Phase 1 (`01`, `17`, `25`, `68`, `69`, `70`, `72`):** Live-ready HTTP/WebSocket/SSE connectors (SEC EDGAR, FRED, Yahoo Finance, Alpha Vantage, RSS/Atom, GDELT, NSE/BSE), `polars` + `duckdb` feature stores, exact-Decimal sliding windows, and causal PIT panel/leakage audits.
+- **Phase 2 (`04`, `05`, `08`, `09`, `14`, `20`, `27`, `28`, `29`, `30`, `31`):** Causal Gaussian HMM + BOCPD regimes, SARIMAX/ETS/VAR/Ridge, GARCH/SVI/SABR/Heston, Nelson–Siegel–Svensson curves & KRD, Engle–Granger cointegration/Kalman/PCA, TF-IDF + LogisticRegression NLP/verification, and NetworkX PageRank/chokepoints/Leontief contagion.
+- **Phase 3 (`33`, `34`, `38`, `67`, `73`, `74`, `79`, `80`):** PyTorch/tree `finplatform-model-v2` serving with PSI drift & shadow routing, async concurrent DAGs + reasoning adapter, HistGBM/RF/PyTorch lab, evolutionary symbolic alpha & GP Bayesian search, L-BFGS-B parameter optimization, Purged K-Fold/CPCV/PBO/DSR, PyTorch PPO market making, and Heston CVaR/entropic deep hedging.
+- **Phase 4 (`47`, `49`, `52`, `54`, `60`, `64`):** Black–Litterman/HRP/`cvxpy` CVaR/Ledoit-Wolf optimization, EVT GPD/Cornish-Fisher/LVaR tail risk, Student-t copula & Merton jump-diffusion Monte Carlo, vectorized Polars multi-asset backtester, Almgren–Chriss optimal execution, and heterogeneous multi-agent digital twin.
+- **Phase 5 (`78`):** Expanded Command Centre to 80 components (`1..80`) with CSP-compliant `/terminal` and `/api/v2/overview` multi-domain terminal endpoints.

@@ -107,9 +107,9 @@ All 80 implemented-folder gates pass on Python 3.12/3.13. New actual edges are 6
 
 Both release candidates fail their frozen benchmark-improvement gates; component software completion is not model promotion. See docs/verification/components79-80/REPORT.md for exact source, raw matrices, full outcomes and empirical/production limits.
 
-## v0.2 Advanced Platform Architecture (in progress — 2026-12-04)
+## v0.2 Advanced Platform Architecture (Phases 0–5 implemented — 2026-12-05)
 
-Per [D060](DECISIONS.md) and [the v0.2 upgrade plan](docs/planning/v02-advanced-platform-plan.md), components 01–80 are being upgraded in phases beyond v0.1 local/tabular baselines while maintaining backwards compatibility with `captured-fact-v1` and `local-analysis-v1`:
+Per [D060](DECISIONS.md) and [the v0.2 upgrade plan](docs/planning/v02-advanced-platform-plan.md), components across all core platform layers have been upgraded beyond v0.1 local/tabular baselines while maintaining backwards compatibility with `captured-fact-v1` and `local-analysis-v1`:
 
 - **Live-ready connector layer (`connector-source-v2`):** Ingestion (`68`), streaming (`69`), filings (`17`), news (`01`), and market/macro loaders (`25`–`28`) support HTTP/WebSocket connectors with host allowlists, rate limiting, cursor/ETag checkpoints, Component 75 secret aliases, and deterministic offline replay cassettes for reproducible testing.
 - **Analytical Lakehouse & PIT Feature Store (`70`, `71`, `72`):** Partitioned Parquet (`pyarrow`/`polars`) + `duckdb` SQL/feature queries enforcing strict publication-and-capture point-in-time boundaries and multi-source reconciliation.

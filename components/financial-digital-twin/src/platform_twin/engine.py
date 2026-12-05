@@ -5,10 +5,24 @@ import statistics
 from decimal import ROUND_FLOOR, Decimal
 
 from .common import digest, integer, num, obj, precision, rows, text
+from .multi_agent import simulate_heterogeneous_market
 
 
 @precision
 def analyze(r):
+    if isinstance(r, dict) and r.get("mode") == "heterogeneous":
+        return simulate_heterogeneous_market(
+            seed=int(r.get("seed", 42)),
+            steps=int(r.get("steps", 200)),
+            initial_price=float(r.get("initial_price", 100.0)),
+            n_value=int(r.get("n_value", 5)),
+            n_momentum=int(r.get("n_momentum", 5)),
+            n_noise=int(r.get("n_noise", 5)),
+            impact_lambda=float(r.get("impact_lambda", 0.002)),
+            fundamental_vol=float(r.get("fundamental_vol", 0.005)),
+            noise_sigma=float(r.get("noise_sigma", 0.4)),
+        )
+
     obj(
         r,
         [

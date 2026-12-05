@@ -3,11 +3,48 @@
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, linprog, minimize
 
+from .advanced import (
+    black_litterman_posterior,
+    cvar_convex_optimize,
+    hierarchical_risk_parity,
+    ledoit_wolf_covariance,
+)
 from .common import num, obj, precision, rows, text
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") in {
+        "black_litterman",
+        "hrp",
+        "cvar",
+        "ledoit_wolf",
+    }:
+        mode = request["mode"]
+        if mode == "ledoit_wolf":
+            return ledoit_wolf_covariance(request["returns"], request["assets"])
+        if mode == "hrp":
+            return hierarchical_risk_parity(request["covariance"], request["assets"])
+        if mode == "black_litterman":
+            return black_litterman_posterior(
+                request["assets"],
+                request["covariance"],
+                request["market_weights"],
+                request["pick_matrix"],
+                request["view_returns"],
+                risk_aversion=float(request.get("risk_aversion", 2.5)),
+                tau=float(request.get("tau", 0.05)),
+                view_confidences=request.get("view_confidences"),
+            )
+        return cvar_convex_optimize(
+            request["scenarios"],
+            request["assets"],
+            confidence=float(request.get("confidence", 0.95)),
+            min_weight=float(request.get("min_weight", 0.0)),
+            max_weight=float(request.get("max_weight", 1.0)),
+            target_return=request.get("target_return"),
+        )
+
     obj(
         request,
         [

@@ -3,10 +3,21 @@
 from decimal import ROUND_FLOOR
 
 from .common import integer, num, obj, precision, rows, stamp, text
+from .vectorized import run_vectorized_backtest
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") == "vectorized":
+        return run_vectorized_backtest(
+            request["prices"],
+            request["target_weights"],
+            cost_bps=float(request.get("cost_bps", 2.0)),
+            borrow_bps_pa=float(request.get("borrow_bps_pa", 50.0)),
+            initial_nav=float(request.get("initial_nav", 100_000.0)),
+            periods_per_year=int(request.get("periods_per_year", 252)),
+        )
+
     obj(
         request,
         [

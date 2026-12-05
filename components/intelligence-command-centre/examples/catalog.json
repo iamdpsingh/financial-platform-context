@@ -76,5 +76,7 @@
   "75": "Security and Access Management",
   "76": "Audit and Governance",
   "77": "System Observability",
-  "78": "Intelligence Command Centre"
+  "78": "Intelligence Command Centre",
+  "79": "RL-Based Market Maker",
+  "80": "Deep Hedging for Options"
 }

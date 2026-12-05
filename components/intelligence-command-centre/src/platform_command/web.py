@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 
 from .common import canonical, read_json, text
 from .engine import Centre
+from .terminal import build_terminal_overview, terminal_page
 
 CSS = """body{font:1rem/1.6 system-ui,sans-serif;color:#172b3a;background:#f5f7fa;margin:0}header,main,footer{max-inline-size:82rem;margin:auto;padding:1.5rem}header{border-block-end:1px solid #c1ccd4}h1{font-size:2rem;line-height:1.2}a{color:#07578a}a,button{min-block-size:24px}a:focus-visible,summary:focus-visible,.table-wrapper:focus-visible{outline:3px solid #07578a;outline-offset:3px}.skip{position:absolute;inset-inline-start:-10000px}.skip:focus{inset-inline-start:1rem;inset-block-start:1rem;background:white;padding:.5rem}.summary{display:flex;flex-wrap:wrap;gap:1rem}.summary p{padding:1rem;background:white;border:1px solid #c1ccd4;min-inline-size:8rem}.table-wrapper{overflow:auto;max-inline-size:100%;max-block-size:65vh;container-type:inline-size}table{border-collapse:separate;border-spacing:0;inline-size:100%;background:white}caption{text-align:start;padding:1rem;font-weight:600}th,td{padding:1rem;text-align:start;border-block-end:1px solid #d9e1e8;vertical-align:top}thead{position:sticky;inset-block-start:0;z-index:2;background:#e8eff5}tbody th{position:sticky;inset-inline-start:0;background:white;z-index:1}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-inline-size:34rem}summary{cursor:pointer;padding:.3rem}footer{font-size:.9rem}.status{font-weight:700}@container(width < 600px){caption{display:block;inline-size:auto}table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{margin-block-end:1rem;border:1px solid #c1ccd4}tbody th{inset-block-start:0;background:#e8eff5}td:nth-child(2)::before{content:'Health: ';font-weight:700}td:nth-child(3)::before{content:'Observed UTC: ';font-weight:700}td:nth-child(4)::before{content:'Result: ';font-weight:700}}"""
 
@@ -28,7 +29,7 @@ def page(view):
         f"<p><strong>{count}</strong> {escape(label.title())}</p>"
         for label, count in view["counts"].items()
     )
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Component overview | Intelligence Command Centre</title><link rel="stylesheet" href="/style.css"></head><body><a class="skip" href="#overview">Skip to component overview</a><header><p>Financial Intelligence Platform · Local simulation</p><nav aria-label="Primary"><a href="/">Overview</a> · <a href="/api/view">Authorized JSON</a></nav></header><main><h1 id="overview" tabindex="-1">Intelligence Command Centre</h1><p>Signed in as <strong>{escape(view["principal"])}</strong>. Read-only snapshots. Stale and unavailable results require attention before use.</p><div class="summary">{counts}</div><h2>Authorized components</h2><div class="table-wrapper" role="region" tabindex="0" aria-labelledby="component-caption"><table><caption id="component-caption">Component health and recorded results</caption><thead><tr><th scope="col">Component</th><th scope="col">Health</th><th scope="col">Observed UTC</th><th scope="col">Result</th></tr></thead><tbody>{"".join(cells)}</tbody></table></div>{"<p>No authorized snapshots have been imported.</p>" if not cells else ""}</main><footer>Owner: Dhruv Pratap Singh · Local v0.1 · Refresh this page to read current imported snapshots. No live order controls.</footer></body></html>"""
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Component overview | Intelligence Command Centre</title><link rel="stylesheet" href="/style.css"></head><body><a class="skip" href="#overview">Skip to component overview</a><header><p>Financial Intelligence Platform · Local simulation</p><nav aria-label="Primary"><a href="/">Overview</a> · <a href="/terminal">Terminal</a> · <a href="/api/view">Authorized JSON</a> · <a href="/api/v2/overview">Terminal JSON</a></nav></header><main><h1 id="overview" tabindex="-1">Intelligence Command Centre</h1><p>Signed in as <strong>{escape(view["principal"])}</strong>. Read-only snapshots. Stale and unavailable results require attention before use.</p><div class="summary">{counts}</div><h2>Authorized components</h2><div class="table-wrapper" role="region" tabindex="0" aria-labelledby="component-caption"><table><caption id="component-caption">Component health and recorded results</caption><thead><tr><th scope="col">Component</th><th scope="col">Health</th><th scope="col">Observed UTC</th><th scope="col">Result</th></tr></thead><tbody>{"".join(cells)}</tbody></table></div>{"<p>No authorized snapshots have been imported.</p>" if not cells else ""}</main><footer>Owner: Dhruv Pratap Singh · Local v0.1 · Refresh this page to read current imported snapshots. No live order controls.</footer></body></html>"""
 
 
 class NoRedirect(request.HTTPRedirectHandler):
@@ -115,7 +116,7 @@ def make_server(root, auth, port=0, iam_url=None):
             if self.path == "/health":
                 self.send(200, b'{"status":"ok","component_id":78}')
                 return
-            if self.path not in {"/", "/api/view", "/style.css"}:
+            if self.path not in {"/", "/terminal", "/api/view", "/api/v2/overview", "/style.css"}:
                 self.send(404, b'{"error":"Unknown resource"}')
                 return
             try:
@@ -156,6 +157,12 @@ def make_server(root, auth, port=0, iam_url=None):
                     self.send(200, CSS.encode(), "text/css")
                 elif self.path == "/api/view":
                     self.send(200, canonical(view).encode())
+                elif self.path == "/api/v2/overview":
+                    self.send(200, canonical(build_terminal_overview(view)).encode())
+                elif self.path == "/terminal":
+                    self.send(
+                        200, terminal_page(build_terminal_overview(view)).encode(), "text/html"
+                    )
                 else:
                     self.send(200, page(view).encode(), "text/html")
             except (ValueError, KeyError, UnicodeError, error.HTTPError):

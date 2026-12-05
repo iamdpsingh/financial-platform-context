@@ -10,7 +10,7 @@ class Centre(Runtime):
     COMPONENT = 78
     SHORT = "command"
     INITIAL = {
-        "policies": {"owner": list(range(1, 79))},
+        "policies": {"owner": list(range(1, 81))},
         "snapshots": {},
         "events": [],
         "dropped_events": 0,
@@ -62,14 +62,14 @@ class Centre(Runtime):
             obj(c, ["action", "id", "policies", "max_age_seconds"], ["expected_revision"])
             if self.principal != "owner":
                 raise ValueError("Owner configuration required")
-            policies = {"owner": list(range(1, 79))}
+            policies = {"owner": list(range(1, 81))}
             for p in rows(c["policies"], 100):
                 obj(p, ["principal", "components"])
                 name = text(p["principal"])
                 if name in policies:
                     raise ValueError("Duplicate policy principal")
                 policies[name] = sorted(
-                    {integer(v, 1, 78) for v in rows(p["components"], 78, empty=True)}
+                    {integer(v, 1, 80) for v in rows(p["components"], 80, empty=True)}
                 )
             state["policies"] = policies
             state["max_age_seconds"] = integer(c["max_age_seconds"], 1, 86400)
@@ -82,7 +82,7 @@ class Centre(Runtime):
                 c["snapshot"],
                 ["component_id", "name", "observed_at", "status", "payload", "source_sha256"],
             )
-            identity = integer(snap["component_id"], 1, 78)
+            identity = integer(snap["component_id"], 1, 80)
             text(snap["name"])
             at = stamp(snap["observed_at"])
             if (

@@ -23,14 +23,14 @@ The v0.2 upgrade advances the platform across two axes while preserving all exis
 
 ## Phased Execution Plan
 
-| Phase | Target Components | Key Upgrades |
-| --- | --- | --- |
-| **Phase 0** | Shared context & `tools/` | v0.2 specs (`connector-source-v2`, `finplatform-model-v2`), `D060`, selective `--ids`/`--slugs` verification in `tools/verify_components.py`. |
-| **Phase 1** | `68`, `69`, `70`, `71`, `72`, `17`, `01`, `25`–`28` | Live-ready async `httpx`/`websockets` connectors (SEC EDGAR, FRED, market OHLCV/options, RSS/news), `pyarrow`/`polars` + `duckdb` PIT feature store, multi-source reconciliation, live-capable filing/market normalization. |
-| **Phase 2** | `01`–`32` | HMM + Bayesian change-point regimes (`30`), GARCH/EGARCH + SARIMAX/VAR (`14`, `28`), SVI/SABR vol surfaces (`28`), NSS yield curves (`27`), Kalman/cointegration/PCA (`29`), FinBERT/ONNX NLP sentiment & semantic deduplication (`01`, `08`, `20`, `21`, `31`), `networkx` graph intelligence (`04`, `05`, `09`). |
-| **Phase 3** | `73`, `74`, `33`–`40`, `67`, `79`, `80` | Multi-framework model serving with drift & shadow routing (`73`), async agent DAGs (`74`), LightGBM/XGBoost alpha + purged CV + Deflated Sharpe (`33`–`38`, `67`), PPO/SAC market making (`79`), Heston/CVaR PyTorch deep hedging (`80`). |
-| **Phase 4** | `41`–`66` | `cvxpy` Black–Litterman / HRP / CVaR optimization (`52`), EVT & copula tail risk (`54`, `55`, `63`, `64`), vectorized `polars` backtester (`47`), Almgren–Chriss execution (`45`, `49`), multi-agent digital twin (`60`). |
-| **Phase 5** | `78` + End-to-End CI | Multi-panel terminal UI, WebSocket streaming, live connector health & secret status, model/strategy explorer, full cross-component integration & Playwright checks. |
+| Phase | Target Components | Key Upgrades | Status |
+| --- | --- | --- | --- |
+| **Phase 0** | Shared context & `tools/` | v0.2 specs (`connector-source-v2`, `finplatform-model-v2`), `D060`, selective `--ids`/`--slugs` verification in `tools/verify_components.py`. | **Completed** |
+| **Phase 1** | `68`, `69`, `70`, `71`, `72`, `17`, `01`, `25` | Live-ready async/sync `httpx`/`websockets` connectors (SEC EDGAR, FRED, Yahoo, Alpha Vantage, RSS/Atom/GDELT, NSE/BSE), `polars` + `duckdb` PIT feature store, sliding event-time windows, causal PIT panels & leakage audits. | **Completed** |
+| **Phase 2** | `04`, `05`, `08`, `09`, `14`, `20`, `27`, `28`, `29`, `30`, `31` | Gaussian HMM + BOCPD regimes (`30`), SARIMAX/ETS/VAR/Ridge (`14`), GARCH/SVI/SABR/Heston (`28`), NSS curves/bootstrapping/KRD (`27`), cointegration/Kalman/PCA (`29`), TF-IDF + LogisticRegression sentiment/NLP/syndication clustering (`31`, `20`, `08`), `networkx` PageRank/chokepoints/Leontief contagion (`09`, `05`, `04`). | **Completed** |
+| **Phase 3** | `73`, `74`, `33`, `34`, `38`, `67`, `79`, `80` | Multi-framework `finplatform-model-v2` serving with PSI drift & shadow routing (`73`), async concurrent DAGs + reasoning adapter (`74`), HistGBM/RF/PyTorch lab (`67`), evolutionary symbolic alpha & GP Bayesian search (`33`), constrained L-BFGS-B optimization (`34`), Purged K-Fold/CPCV/PBO/DSR (`38`), PyTorch PPO (`79`), Heston CVaR/entropic deep hedging (`80`). | **Completed** |
+| **Phase 4** | `47`, `49`, `52`, `54`, `60`, `64` | Black–Litterman/HRP/cvxpy CVaR/Ledoit-Wolf (`52`), EVT GPD/Cornish-Fisher/LVaR (`54`), Student-t copula & Merton jump-diffusion (`64`), vectorized Polars multi-asset backtester (`47`), Almgren–Chriss optimal execution (`49`), heterogeneous multi-agent digital twin (`60`). | **Completed** |
+| **Phase 5** | `78` + End-to-End CI | 80-component authorization & ingestion, `/terminal` & `/api/v2/overview` multi-domain views with CSP `script-src 'none'`, full dual-Python verification. | **Completed** |
 
 ## Verification Policy
 

@@ -3,10 +3,31 @@
 import math
 
 from .common import day, num, obj, precision, rows, text
+from .tail_risk import cornish_fisher_var, evt_pot_var_es, liquidity_adjusted_var
 
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") in {"evt", "cornish_fisher", "lvar"}:
+        mode = request["mode"]
+        if mode == "evt":
+            return evt_pot_var_es(
+                request["losses"],
+                threshold_quantile=float(request.get("threshold_quantile", 0.85)),
+                confidence=float(request.get("confidence", 0.99)),
+            )
+        if mode == "cornish_fisher":
+            return cornish_fisher_var(
+                request["returns"],
+                confidence=float(request.get("confidence", 0.99)),
+                nav=float(request.get("nav", 1.0)),
+            )
+        return liquidity_adjusted_var(
+            float(request["base_var"]),
+            positions=request["positions"],
+            holding_days=float(request.get("holding_days", 1.0)),
+        )
+
     obj(request, ["nav", "positions", "return_scenarios", "confidence"])
     nav = num(request["nav"], minimum=0)
     confidence = num(request["confidence"], minimum=0, maximum=1)

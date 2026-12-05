@@ -5,6 +5,7 @@ import random
 import statistics
 
 from .common import integer, num, obj, precision, rows
+from .copula import jump_diffusion_simulation, student_t_copula_simulation
 
 
 def cholesky(matrix):
@@ -26,6 +27,32 @@ def cholesky(matrix):
 
 @precision
 def analyze(request):
+    if isinstance(request, dict) and request.get("mode") in {"t_copula", "jump_diffusion"}:
+        if request["mode"] == "t_copula":
+            return student_t_copula_simulation(
+                seed=int(request["seed"]),
+                paths=int(request["paths"]),
+                means=request["means"],
+                stds=request["stds"],
+                correlation=request["correlation"],
+                weights=request["weights"],
+                nav=float(request["nav"]),
+                df=float(request.get("df", 5.0)),
+                confidence=float(request.get("confidence", 0.99)),
+            )
+        return jump_diffusion_simulation(
+            seed=int(request["seed"]),
+            paths=int(request["paths"]),
+            spot=float(request["spot"]),
+            maturity=float(request["maturity"]),
+            rate=float(request["rate"]),
+            volatility=float(request["volatility"]),
+            jump_intensity=float(request["jump_intensity"]),
+            jump_mean=float(request["jump_mean"]),
+            jump_std=float(request["jump_std"]),
+            steps=int(request.get("steps", 20)),
+        )
+
     obj(request, ["seed", "paths", "mean_returns", "covariance", "weights", "nav"])
     seed = integer(request["seed"], 0, 2**63 - 1)
     paths = integer(request["paths"], 2, 100000)
