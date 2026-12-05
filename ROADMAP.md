@@ -1,6 +1,6 @@
-# Roadmap — Build and Test All 83 Components
+# Roadmap — Build and Test All 95 Components/Projects
 
-Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Scope: develop all 83 components from scratch and test each in its canonical component folder (01–80) or separate project repository (81–83) in the YANTRIKA development area. Components 01–80 live in `Fintech - Components/financial-platform-context/components/`; the three standalone checkouts now sit directly under `YANTRIKA/`.
+Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Current scope: develop all 95 components/projects from scratch and test each in its canonical component folder (01–80) or separate project repository (81–95) in the YANTRIKA development area. Components 01–80 live in `Fintech - Components/financial-platform-context/components/`; the fifteen standalone project checkouts (81–95) now sit directly under `YANTRIKA/`.
 
 Status: 80 documented local/research component releases plus three implemented standalone projects. All 83 software suites pass; full-project acceptance for 81–83 remains pending. [Current fixes and evidence](docs/verification/antigravity-fixes-2026-12-05/REPORT.md): 2,706 test executions across Python 3.12/3.13.
 
@@ -686,3 +686,103 @@ User-authorized additions, each in its own repo and also reusable in the combine
 - [x] Register and publish QSP-01–QSP-04 with full independent scope, proposed contracts, acceptance, roadmap, security/owner details and honest NOT_STARTED implementation state.
 - [ ] Implement QSP-01's from-scratch event/accounting kernel with an independent reference ledger and temporal/permission/failure tests.
 - [ ] Implement the independent option pricing, robust strategy and risk model workflows against their full [acceptance plans](docs/planning/standalone-quant-projects.md), then qualify optional multi-consumer integrations.
+
+## Phase 10 — Full standalone fintech project components 84–95
+
+These are required standalone product/component entries, not merely supplemental links. [Full scope and acceptance](docs/planning/standalone-fintech-projects.md). MDP/QSP aliases and original IDs remain stable.
+
+### 84. 10-K Risk-Language Detector (MDP-01)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [10k-risk-language-detector](https://github.com/iamdpsingh/10k-risk-language-detector).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#84), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 85. Insider-Trade Watcher (MDP-02)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [insider-trade-watcher](https://github.com/iamdpsingh/insider-trade-watcher).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#85), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 86. Options Flow Scanner (MDP-03)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [options-flow-scanner](https://github.com/iamdpsingh/options-flow-scanner).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#86), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 87. Crash Replay Stress-Tester (MDP-04)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [crash-replay-stress-tester](https://github.com/iamdpsingh/crash-replay-stress-tester).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#87), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 88. Earnings-Call Tone Tracker (MDP-05)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [earnings-call-tone-tracker](https://github.com/iamdpsingh/earnings-call-tone-tracker).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#88), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 89. Sector Correlation Heatmap (MDP-06)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [sector-correlation-heatmap](https://github.com/iamdpsingh/sector-correlation-heatmap).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#89), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 90. Dividend Cashflow Forecaster (MDP-07)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [dividend-cashflow-forecaster](https://github.com/iamdpsingh/dividend-cashflow-forecaster).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#90), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 91. Order-Book Visualizer (MDP-08)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [order-book-visualizer](https://github.com/iamdpsingh/order-book-visualizer).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#91), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 92. Backtesting Engine from Scratch (QSP-01)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [backtesting-engine-from-scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#92), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 93. Option Pricer (QSP-02)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [option-pricer](https://github.com/iamdpsingh/option-pricer).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#93), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 94. Robust Strategy (QSP-03)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [robust-strategy](https://github.com/iamdpsingh/robust-strategy).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#94), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.
+
+### 95. Risk Model (QSP-04)
+
+- [x] **Offline core and private workspace milestone:** Independent domain/reference, failure, permission/temporal/integrity/recovery and package checks pass on Python3.12/3.13; [exact evidence](docs/verification/fintech-20261206/REPORT.md). Full scope below remains open.
+
+- [ ] **Build:** Deliver the full standalone capability, independent setup/interfaces/state and reusable boundary in [risk-model](https://github.com/iamdpsingh/risk-model).
+- [ ] **Test and qualify:** Pass [domain acceptance](docs/planning/standalone-fintech-projects.md#95), independent financial/model references, authorization/temporal/integrity, recovery/usability/operating checks; retain exact evidence and failures.
+- [ ] **Full-project acceptance:** Close every product-required gap; independently tested offline prototypes do not close this checkbox.

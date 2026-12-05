@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "scope_component_count": 95,
+  "original_ids": "01-83 preserved",
+  "standalone_fintech_ids": "84-95",
+  "projects": [
+    {
+      "id": 84,
+      "alias": "MDP-01",
+      "name": "10-K Risk-Language Detector",
+      "repository_name": "10k-risk-language-detector",
+      "repository": "https://github.com/iamdpsingh/10k-risk-language-detector",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        17,
+        6,
+        24
+      ],
+      "tested_source": "345002a4ff5df50909dc7f74c392e2eda43af88f",
+      "plan": "docs/planning/standalone-fintech-projects.md#84",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 85,
+      "alias": "MDP-02",
+      "name": "Insider-Trade Watcher",
+      "repository_name": "insider-trade-watcher",
+      "repository": "https://github.com/iamdpsingh/insider-trade-watcher",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        18,
+        17,
+        72
+      ],
+      "tested_source": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
+      "plan": "docs/planning/standalone-fintech-projects.md#85",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 86,
+      "alias": "MDP-03",
+      "name": "Options Flow Scanner",
+      "repository_name": "options-flow-scanner",
+      "repository": "https://github.com/iamdpsingh/options-flow-scanner",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        28,
+        25,
+        68
+      ],
+      "tested_source": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
+      "plan": "docs/planning/standalone-fintech-projects.md#86",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 87,
+      "alias": "MDP-04",
+      "name": "Crash Replay Stress-Tester",
+      "repository_name": "crash-replay-stress-tester",
+      "repository": "https://github.com/iamdpsingh/crash-replay-stress-tester",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        61,
+        63,
+        51,
+        25
+      ],
+      "tested_source": "911652944382100b44120e24d06ae46a5fd1830a",
+      "plan": "docs/planning/standalone-fintech-projects.md#87",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 88,
+      "alias": "MDP-05",
+      "name": "Earnings-Call Tone Tracker",
+      "repository_name": "earnings-call-tone-tracker",
+      "repository": "https://github.com/iamdpsingh/earnings-call-tone-tracker",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        20,
+        31,
+        73,
+        25
+      ],
+      "tested_source": "488c23788a2fc8b803c5b8ff3468db12e929941c",
+      "plan": "docs/planning/standalone-fintech-projects.md#88",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 89,
+      "alias": "MDP-06",
+      "name": "Sector Correlation Heatmap",
+      "repository_name": "sector-correlation-heatmap",
+      "repository": "https://github.com/iamdpsingh/sector-correlation-heatmap",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        29,
+        25,
+        54
+      ],
+      "tested_source": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
+      "plan": "docs/planning/standalone-fintech-projects.md#89",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 90,
+      "alias": "MDP-07",
+      "name": "Dividend Cashflow Forecaster",
+      "repository_name": "dividend-cashflow-forecaster",
+      "repository": "https://github.com/iamdpsingh/dividend-cashflow-forecaster",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        51,
+        25,
+        68,
+        72
+      ],
+      "tested_source": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
+      "plan": "docs/planning/standalone-fintech-projects.md#90",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 91,
+      "alias": "MDP-08",
+      "name": "Order-Book Visualizer",
+      "repository_name": "order-book-visualizer",
+      "repository": "https://github.com/iamdpsingh/order-book-visualizer",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        32,
+        43,
+        42,
+        61
+      ],
+      "tested_source": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
+      "plan": "docs/planning/standalone-fintech-projects.md#91",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 92,
+      "alias": "QSP-01",
+      "name": "Backtesting Engine from Scratch",
+      "repository_name": "backtesting-engine-from-scratch",
+      "repository": "https://github.com/iamdpsingh/backtesting-engine-from-scratch",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        47,
+        61,
+        49,
+        51,
+        50
+      ],
+      "tested_source": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+      "plan": "docs/planning/standalone-fintech-projects.md#92",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 93,
+      "alias": "QSP-02",
+      "name": "Option Pricer",
+      "repository_name": "option-pricer",
+      "repository": "https://github.com/iamdpsingh/option-pricer",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        28,
+        27,
+        25,
+        80
+      ],
+      "tested_source": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+      "plan": "docs/planning/standalone-fintech-projects.md#93",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 94,
+      "alias": "QSP-03",
+      "name": "Robust Strategy",
+      "repository_name": "robust-strategy",
+      "repository": "https://github.com/iamdpsingh/robust-strategy",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        47,
+        49,
+        65,
+        67
+      ],
+      "tested_source": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+      "plan": "docs/planning/standalone-fintech-projects.md#94",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    },
+    {
+      "id": 95,
+      "alias": "QSP-04",
+      "name": "Risk Model",
+      "repository_name": "risk-model",
+      "repository": "https://github.com/iamdpsingh/risk-model",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        54,
+        53,
+        55,
+        56,
+        59,
+        63,
+        64,
+        52
+      ],
+      "tested_source": "b2c2ceec08a63348142a221c0064b589672ed628",
+      "plan": "docs/planning/standalone-fintech-projects.md#95",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md"
+    }
+  ]
+}

@@ -29,14 +29,16 @@
       "first_task": "Implement a deterministic event queue and one-instrument exact-decimal ledger with an independent reference oracle and temporal/order/fee/cancel tests.",
       "remote_url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch",
       "local_path": "/Volumes/Work/Data Engineer Projects/YANTRIKA/backtesting-engine-from-scratch",
-      "implementation_status": "NOT_STARTED",
+      "implementation_status": "IN_PROGRESS",
       "integration_status": "PLANNED",
       "plan": "docs/planning/standalone-quant-projects.md#qsp-01",
       "registered_commit": "ae2010ca1f7124378110322006ceb53916d99cd4",
       "repository_status": "PUBLISHED_PUBLIC",
-      "setup_status": "DOCUMENTATION_VERIFIED",
-      "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
+      "runtime_evidence": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/blob/1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8/docs/evidence/fintech-20261206/REPORT.md",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "component_id": 92,
+      "tested_commit": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8"
     },
     {
       "id": "QSP-02",
@@ -62,14 +64,16 @@
       "first_task": "Define a versioned European vanilla contract and implement analytical prices plus an independent parity/boundary/finite-difference reference suite.",
       "remote_url": "https://github.com/iamdpsingh/option-pricer",
       "local_path": "/Volumes/Work/Data Engineer Projects/YANTRIKA/option-pricer",
-      "implementation_status": "NOT_STARTED",
+      "implementation_status": "IN_PROGRESS",
       "integration_status": "PLANNED",
       "plan": "docs/planning/standalone-quant-projects.md#qsp-02",
       "registered_commit": "2bb0405cc35b561d21415eceba88e06a42d28cec",
       "repository_status": "PUBLISHED_PUBLIC",
-      "setup_status": "DOCUMENTATION_VERIFIED",
-      "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
+      "runtime_evidence": "https://github.com/iamdpsingh/option-pricer/blob/c4870a86c4839e7961b2fdbea9ca1bb2c9367ead/docs/evidence/fintech-20261206/REPORT.md",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "component_id": 93,
+      "tested_commit": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead"
     },
     {
       "id": "QSP-03",
@@ -102,14 +106,16 @@
       "first_task": "Write one falsifiable baseline strategy specification and an independent signal/accounting oracle, then create causal fixtures that fail on seeded leakage and cost errors.",
       "remote_url": "https://github.com/iamdpsingh/robust-strategy",
       "local_path": "/Volumes/Work/Data Engineer Projects/YANTRIKA/robust-strategy",
-      "implementation_status": "NOT_STARTED",
+      "implementation_status": "IN_PROGRESS",
       "integration_status": "PLANNED",
       "plan": "docs/planning/standalone-quant-projects.md#qsp-03",
       "registered_commit": "e53c59deee91e04beb9b4215534902066b12ce28",
       "repository_status": "PUBLISHED_PUBLIC",
-      "setup_status": "DOCUMENTATION_VERIFIED",
-      "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
+      "runtime_evidence": "https://github.com/iamdpsingh/robust-strategy/blob/d6802b93addf946722fa337556eeccfc8b1bdb6f/docs/evidence/fintech-20261206/REPORT.md",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "component_id": 94,
+      "tested_commit": "d6802b93addf946722fa337556eeccfc8b1bdb6f"
     },
     {
       "id": "QSP-04",
@@ -139,14 +145,16 @@
       "first_task": "Define a versioned position/price/FX snapshot contract and implement exact exposure plus historical VaR/ES reference cases with explicit missingness, permission and cutoff tests.",
       "remote_url": "https://github.com/iamdpsingh/risk-model",
       "local_path": "/Volumes/Work/Data Engineer Projects/YANTRIKA/risk-model",
-      "implementation_status": "NOT_STARTED",
+      "implementation_status": "IN_PROGRESS",
       "integration_status": "PLANNED",
       "plan": "docs/planning/standalone-quant-projects.md#qsp-04",
       "registered_commit": "ec476d2f243cb7a7cee46780ce2359bc9a2e2294",
       "repository_status": "PUBLISHED_PUBLIC",
-      "setup_status": "DOCUMENTATION_VERIFIED",
-      "runtime_evidence": null,
-      "evidence": "docs/verification/standalone-publication-20261205/REPORT.md"
+      "setup_status": "OFFLINE_DOMAIN_AND_WORKSPACE_VERIFIED",
+      "runtime_evidence": "https://github.com/iamdpsingh/risk-model/blob/b2c2ceec08a63348142a221c0064b589672ed628/docs/evidence/fintech-20261206/REPORT.md",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "component_id": 95,
+      "tested_commit": "b2c2ceec08a63348142a221c0064b589672ed628"
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "scope",
+      "command": [
+        "python3",
+        "tools/validate_standalone_scope.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "check": "consumer-tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_market_data_contracts.py",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    {
+      "check": "lint",
+      "command": [
+        "components/rl-based-market-maker/.venv/bin/ruff",
+        "check",
+        "tools"
+      ],
+      "exit_code": 0
+    },
+    {
+      "check": "format",
+      "command": [
+        "components/rl-based-market-maker/.venv/bin/ruff",
+        "format",
+        "--check",
+        "tools"
+      ],
+      "exit_code": 0
+    },
+    {
+      "check": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "source_files": {
+    "tools/integration_market_data_projects.py": "e5a4e62e619fd8c2d2e55eace4bf26e9cfe221e274e5bf43d6223f00a62def08",
+    "tools/test_market_data_contracts.py": "2eef76abf73c7426b5a35a941821e41e4ba47d1c41de0721f5bfa6e8ad69f7cf",
+    "tools/validate_standalone_scope.py": "0cd34552b64134633d7aa18e547c2bce179a62b9876453e8034ac0bfb7c6e441",
+    "standalone-runtime-projects.json": "42744923988eeaf48121c40145cd5e5aa1937944ea9ac8a3adfed4fc0f822b99"
+  }
+}

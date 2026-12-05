@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Consume eight pinned independent research CLIs without sharing writable state.
+"""Consume pinned independent research CLIs without sharing writable state.
 
 This is an offline contract scenario, not full-platform or provider qualification.
 Only a host-trusted registry/workspace may select executable project code.
@@ -83,7 +83,7 @@ def validate_result(result, project, request, policy):
     if set(result) != expected_keys:
         raise ValueError("Result fields differ from mdp-result-v1")
     if (
-        result["schema_version"] != "mdp-result-v1"
+        result["schema_version"] != project.get("output_contract", "mdp-result-v1")
         or result["project_id"] != project["id"]
         or result["engine_version"] != project["version"]
         or result["input_sha256"] != digest(request)
@@ -105,13 +105,18 @@ def validate_result(result, project, request, policy):
 
 def consume(workspace, registry):
     projects = registry["projects"]
+    family = registry["schema_version"]
+    expected = {f"MDP-{i:02}" for i in range(1, 9)}
+    if family == "fintech-project-registry-v1":
+        expected |= {f"QSP-{i:02}" for i in range(1, 5)}
+    elif family != "mdp-project-registry-v1":
+        raise ValueError("Unsupported standalone registry version")
     if (
-        registry["schema_version"] != "mdp-project-registry-v1"
-        or len(projects) != 8
-        or {p["id"] for p in projects} != {f"MDP-{i:02}" for i in range(1, 9)}
-        or len({p["repository_name"] for p in projects}) != 8
+        len(projects) != len(expected)
+        or {p["id"] for p in projects} != expected
+        or len({p["repository_name"] for p in projects}) != len(expected)
     ):
-        raise ValueError("Expected eight unique supplemental projects")
+        raise ValueError("Expected exactly the registered independent projects")
     results = []
     for project in projects:
         name = project["repository_name"]
@@ -198,9 +203,11 @@ def consume(workspace, registry):
             }
         )
     return {
-        "schema_version": "mdp-bundle-v1",
+        "schema_version": "fintech-bundle-v1"
+        if family == "fintech-project-registry-v1"
+        else "mdp-bundle-v1",
         "status": "PASS",
-        "scope": "eight synthetic offline contract consumers; full workflow acceptance pending",
+        "scope": f"{len(projects)} synthetic offline CLI contract consumers; full semantic workflow acceptance pending",
         "bundle_sha256": digest(
             [(r["project_id"], r["tested_commit"], r["result"]["output_sha256"]) for r in results]
         ),

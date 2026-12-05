@@ -1,0 +1,1804 @@
+{
+  "schema_version": "fintech-bundle-v1",
+  "status": "PASS",
+  "scope": "12 synthetic offline CLI contract consumers; full semantic workflow acceptance pending",
+  "bundle_sha256": "51fd311f28644b5c0a35f23253e435fcccfff8d6a75cec89792a5a30eb690e9c",
+  "projects": [
+    {
+      "project_id": "MDP-01",
+      "tested_commit": "345002a4ff5df50909dc7f74c392e2eda43af88f",
+      "related_component_ids": [
+        17,
+        6,
+        24
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "algorithm": "exact-first token similarity, deterministic greedy one-to-one alignment",
+          "changes": [
+            {
+              "after": "Currency fluctuations affect costs.",
+              "before": "Currency fluctuations affect costs.",
+              "hypothetical_to_reported_review_cue": false,
+              "kind": "moved",
+              "new_citation": {
+                "accession": "filing-2025",
+                "paragraph": 0,
+                "source_id": "synthetic-2"
+              },
+              "old_citation": {
+                "accession": "filing-2024",
+                "paragraph": 1,
+                "source_id": "synthetic-1"
+              },
+              "similarity": 1.0
+            },
+            {
+              "after": "Supplier delays interrupted production in March.",
+              "before": "Supplier delays could interrupt production in March.",
+              "hypothetical_to_reported_review_cue": true,
+              "kind": "edited",
+              "new_citation": {
+                "accession": "filing-2025",
+                "paragraph": 1,
+                "source_id": "synthetic-2"
+              },
+              "old_citation": {
+                "accession": "filing-2024",
+                "paragraph": 0,
+                "source_id": "synthetic-1"
+              },
+              "similarity": 0.7692307692307693
+            }
+          ],
+          "issuer": "SYNTHETIC",
+          "new_year": 2025,
+          "old_year": 2024
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:41.287649Z",
+        "input_sha256": "1c024eca91cc1108c0c57a8cee1948e301a7d6be88a02b7a8832bc6495ac26bf",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "94aaa09a9f4b6b1430d410799ccb9848e8957d4ca6f3c186dabebe137f2e435c",
+        "policy_sha256": "66867c4b314cc055bf425140f483b9d07c16145ffd4e6dd01320c0638642780f",
+        "project_id": "MDP-01",
+        "run_id": "a5bbb5f573bba148deaf5bcd834c09a303245765dae24c4a69b39361762104c2",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2"
+        ],
+        "warnings": [
+          "Review cues are lexical hypotheses, not proof that a risk occurred.",
+          "This release requires explicit h1-h6 section headings; unsupported filing layouts are rejected."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-02",
+      "tested_commit": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
+      "related_component_ids": [
+        18,
+        17,
+        72
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "clusters": [
+            {
+              "first_public_eligible_at": "2026-11-01T00:00:00Z",
+              "first_system_eligible_at": "2026-11-01T00:00:00Z",
+              "issuer": "SYNTHETIC",
+              "members": [
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-1",
+                  "transaction_id": "tx-0",
+                  "value": "25.00"
+                },
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-2",
+                  "transaction_id": "tx-1",
+                  "value": "25.00"
+                },
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-3",
+                  "transaction_id": "tx-2",
+                  "value": "25.00"
+                },
+                {
+                  "footnote": "",
+                  "market": "open",
+                  "revision": 1,
+                  "source_id": "synthetic-4",
+                  "transaction_id": "tx-3",
+                  "value": "25.00"
+                }
+              ],
+              "officers": [
+                "A",
+                "B",
+                "C"
+              ],
+              "purchase_value": "100.00",
+              "window_end": "2026-01-10",
+              "window_start": "2026-01-04"
+            }
+          ],
+          "currency": "USD",
+          "excluded_transactions": 0,
+          "qualifying_transactions": 4
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:41.706630Z",
+        "input_sha256": "8cbbfc727403d231bcab08e90b5409a8a81be9935cb37e785016d0cffb401039",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "392cc0e00f6961aac7995079d79d231f143b3876f0cc67e25fd8289ed992d21f",
+        "policy_sha256": "94bc988136edf11fe6790666b5a988b6c7771649ce182c185e3176cffd5ca630",
+        "project_id": "MDP-02",
+        "run_id": "f099e55f5d4dbf377cc2deb23f6847dba5e1cb16cc72fca76c3f8319ae1f000c",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3",
+          "synthetic-4"
+        ],
+        "warnings": [
+          "Normalized owner/officer/security assertions require source-parser qualification; no purchase intent or return prediction.",
+          "Code P includes private purchases; public eligibility does not establish system capture at that time."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-03",
+      "tested_commit": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
+      "related_component_ids": [
+        28,
+        25,
+        68
+      ],
+      "result": {
+        "as_of": "2026-02-01T12:00:00Z",
+        "data": {
+          "excluded": [],
+          "ranked_activity": [
+            {
+              "contract": "call-synthetic",
+              "oi_date": "2026-01-31",
+              "source_id": "synthetic-2",
+              "volume_to_oi": "3"
+            },
+            {
+              "contract": "put-synthetic",
+              "oi_date": "2026-01-31",
+              "source_id": "synthetic-1",
+              "volume_to_oi": "3"
+            }
+          ],
+          "selected_skew_contracts": {
+            "call": {
+              "contract": "call-synthetic",
+              "iv": "0.23",
+              "source_id": "synthetic-2",
+              "strike": "105"
+            },
+            "put": {
+              "contract": "put-synthetic",
+              "iv": "0.28",
+              "source_id": "synthetic-1",
+              "strike": "95"
+            }
+          },
+          "skew_percentage_points": "5.00",
+          "threshold": "2",
+          "zero_or_missing_oi": []
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:42.043239Z",
+        "input_sha256": "46a70d948774c16c0253bc86138c4a028e1b587f7b062cebbeda486ac2b38959",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "ea23a40e327771e594e3e4bfe4302b18ba0780b961d58cf67b7d1ee65ac58d33",
+        "policy_sha256": "66867c4b314cc055bf425140f483b9d07c16145ffd4e6dd01320c0638642780f",
+        "project_id": "MDP-03",
+        "run_id": "dde83cc6b4953bf389369e04ebe2279f2b73b0dd9e341c5986155051546bb26f",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2"
+        ],
+        "warnings": [
+          "Volume/OI is turnover, not buyer direction or opening-position evidence.",
+          "OI may refer to a prior session; field-specific dates are retained."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-04",
+      "tested_commit": "911652944382100b44120e24d06ae46a5fd1830a",
+      "related_component_ids": [
+        61,
+        63,
+        51,
+        25
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "capital": "100",
+          "convention": "fixed initial allocation; adjusted prices; buy-and-hold; initial costs only",
+          "currency": "USD",
+          "dropped_dates": {
+            "PORTFOLIO": []
+          },
+          "equity_curve": [
+            {
+              "date": "2026-01-01",
+              "drawdown": "0",
+              "value": "100"
+            },
+            {
+              "date": "2026-01-02",
+              "drawdown": "0",
+              "value": "120"
+            },
+            {
+              "date": "2026-01-03",
+              "drawdown": "-0.25",
+              "value": "90"
+            },
+            {
+              "date": "2026-01-04",
+              "drawdown": "-0.1",
+              "value": "108"
+            }
+          ],
+          "final_drawdown": "-0.1",
+          "initial_cost": "0",
+          "peak_date": "2026-01-02",
+          "quantities": {
+            "PORTFOLIO": "1"
+          },
+          "recovery_date": null,
+          "recovery_status": "unobserved",
+          "source_by_instrument": {
+            "PORTFOLIO": "synthetic-1"
+          },
+          "total_return": "0.08",
+          "trough_date": "2026-01-03",
+          "worst_drawdown": "-0.25"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:42.429584Z",
+        "input_sha256": "141cb92e93cea19b29e1cd590f208ebe866559122a91fe13e8ebcd18b4b31210",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "ec5683d334fa32cd2446f99812883f6859b69cbeff7f24d79fd07063b8a73b18",
+        "policy_sha256": "189885303ca2c77d592376f68e08b8576174ba434a18203133d245e5ce65c636",
+        "project_id": "MDP-04",
+        "run_id": "aeaac95892c994097aba065cc24231a08cb570d5d080ab5cd8cb3dbfca416299",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1"
+        ],
+        "warnings": [
+          "Historical/synthetic research, not a forecast; tax, ongoing costs and FX are not modeled."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-05",
+      "tested_commit": "488c23788a2fc8b803c5b8ff3468db12e929941c",
+      "related_component_ids": [
+        20,
+        31,
+        73,
+        25
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "comparisons": [
+            {
+              "call_at": "2026-01-28T16:00:00Z",
+              "executive": "CEO",
+              "issuer": "SYNTHETIC",
+              "opposite_signs": false,
+              "period_end": "2025-12-31",
+              "score": "0.32",
+              "section": "prepared",
+              "sentence_evidence": [
+                {
+                  "index": 0,
+                  "score": "0.32",
+                  "text": "Synthetic management statement for software verification."
+                }
+              ],
+              "source_id": "synthetic-1",
+              "tone_change": null,
+              "trailing_20_session_return": "0.06"
+            },
+            {
+              "call_at": "2026-04-28T16:00:00Z",
+              "executive": "CEO",
+              "issuer": "SYNTHETIC",
+              "opposite_signs": true,
+              "period_end": "2026-03-31",
+              "score": "0.08",
+              "section": "prepared",
+              "sentence_evidence": [
+                {
+                  "index": 0,
+                  "score": "0.08",
+                  "text": "Synthetic management statement for software verification."
+                }
+              ],
+              "source_id": "synthetic-2",
+              "tone_change": "-0.24",
+              "trailing_20_session_return": "0.06"
+            }
+          ],
+          "inference_mode": "supplied_probability_receipts",
+          "model_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "tokenizer_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:42.764295Z",
+        "input_sha256": "1dbb81e919dfa29c82ea5aa4ff2923927ee848a415418739972677e90680401a",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "aeb09c39a1ef1b787d1614346f07e2f98b834f248396526acdfe5f863df876b0",
+        "policy_sha256": "66867c4b314cc055bf425140f483b9d07c16145ffd4e6dd01320c0638642780f",
+        "project_id": "MDP-05",
+        "run_id": "3f90b643a8abe7f324cf615fd6d70f82f7231483e0645f0bed358b9d460809e8",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2"
+        ],
+        "warnings": [
+          "Supplied probabilities are not independently verified inference or evidence of sentiment/deception/return accuracy.",
+          "Same-executive and same-section comparisons; quarter continuity and real exchange calendars require source qualification."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-06",
+      "tested_commit": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
+      "related_component_ids": [
+        29,
+        25,
+        54
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "currency": "USD",
+          "date_pairs": [
+            [
+              "2026-01-01",
+              "2026-01-02"
+            ],
+            [
+              "2026-01-02",
+              "2026-01-03"
+            ],
+            [
+              "2026-01-03",
+              "2026-01-04"
+            ]
+          ],
+          "matrix": {
+            "FLAT": {
+              "FLAT": null,
+              "XLF": null,
+              "XLK": null
+            },
+            "XLF": {
+              "FLAT": null,
+              "XLF": 1.0,
+              "XLK": 1.0
+            },
+            "XLK": {
+              "FLAT": null,
+              "XLF": 1.0,
+              "XLK": 1.0
+            }
+          },
+          "observations": 3,
+          "scale": [
+            -1,
+            1
+          ],
+          "scientific_absolute_tolerance": "1E-12",
+          "unavailable_reasons": {
+            "FLAT": {
+              "FLAT": "constant_series",
+              "XLF": "constant_series",
+              "XLK": "constant_series"
+            },
+            "XLF": {
+              "FLAT": "constant_series",
+              "XLF": null,
+              "XLK": null
+            },
+            "XLK": {
+              "FLAT": "constant_series",
+              "XLF": null,
+              "XLK": null
+            }
+          },
+          "window": 3
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:43.102480Z",
+        "input_sha256": "35c0ace3232b26ce89348f6065b5aed147a39b1b3317a4a2d66d7c798cc80229",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "bc61e41da79dab23c55baf30241e0ecfd1e1f54843281c264d01210aabbdbb7f",
+        "policy_sha256": "39f1a8d6f233a4105b84c0f48cec4f6ed79dac180fe361b06fd632e7d8ea2171",
+        "project_id": "MDP-06",
+        "run_id": "cf1a61d7442f63491e497ed80373db632ba2ccdb00f44689f0a628fa79b71cdd",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3"
+        ],
+        "warnings": [
+          "Pair-aligned consecutive observed returns; missing sessions are not forward filled.",
+          "Pearson correlation is descriptive co-movement, not causality or a diversification guarantee."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-07",
+      "tested_commit": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
+      "related_component_ids": [
+        51,
+        25,
+        68,
+        72
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "basis": "gross, original currencies, before taxes and FX",
+          "cashflows": [
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": "ordinary-1",
+              "instrument": "SYNTHETIC",
+              "month": "2026-09",
+              "payable_date": "2026-09-10",
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "declared"
+            },
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": null,
+              "instrument": "SYNTHETIC",
+              "month": "2026-12",
+              "payable_date": null,
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "estimated"
+            },
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": null,
+              "instrument": "SYNTHETIC",
+              "month": "2027-03",
+              "payable_date": null,
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "estimated"
+            },
+            {
+              "amount": "91.00",
+              "amount_per_share": "0.91",
+              "currency": "USD",
+              "event_id": null,
+              "instrument": "SYNTHETIC",
+              "month": "2027-06",
+              "payable_date": null,
+              "shares_assumed": "100",
+              "source_id": "synthetic-1",
+              "special": false,
+              "status": "estimated"
+            }
+          ],
+          "entitlement_assumption": "constant eligible shares supplied by operator; no inferred settlement eligibility",
+          "monthly_totals": [
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-07"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-08"
+            },
+            {
+              "currency": "USD",
+              "declared": "91.00",
+              "estimated": "0",
+              "month": "2026-09"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-10"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2026-11"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "91.00",
+              "month": "2026-12"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-01"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-02"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "91.00",
+              "month": "2027-03"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-04"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "0",
+              "month": "2027-05"
+            },
+            {
+              "currency": "USD",
+              "declared": "0",
+              "estimated": "91.00",
+              "month": "2027-06"
+            }
+          ],
+          "unknown_payable_dates": []
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:43.440063Z",
+        "input_sha256": "b3e8f253399168a4b5b9bdb95eb44fdb86495f2bfbeef875861b75256623a4fa",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "d5ca59c7b6f0e432326f2683841a5ed3a7203b8cc4a11f57d2ba20222015537e",
+        "policy_sha256": "189885303ca2c77d592376f68e08b8576174ba434a18203133d245e5ce65c636",
+        "project_id": "MDP-07",
+        "run_id": "0197474c78e5fb6d074b36ecf8c175a6199b7f9344cde7e77e6365299ba33117",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1"
+        ],
+        "warnings": [
+          "Estimates use supplied cadence and latest regular declaration; dividends can change or stop.",
+          "Forecasts never post cash to the portfolio ledger; actual entitlement and payment reconciliation are separate."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "MDP-08",
+      "tested_commit": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
+      "related_component_ids": [
+        32,
+        43,
+        42,
+        61
+      ],
+      "result": {
+        "as_of": "2026-12-01T00:00:00Z",
+        "data": {
+          "bin_width": "1",
+          "depth_scope": "only observed snapshot levels plus eligible updates; absence outside coverage is unknown",
+          "frames": [
+            {
+              "bins": [
+                {
+                  "asks": "0",
+                  "bids": "4",
+                  "price_bin_start": "100"
+                },
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": [
+                  {
+                    "price": "100",
+                    "quantity": "4"
+                  }
+                ]
+              },
+              "book_sha256": "cfeb768a3b9cb235e8966cf1ce3af9ebffbea045d95bdcd6502b58c3b2f3c4b8",
+              "event_at": "2026-01-01T12:00:00Z",
+              "sequence": 500,
+              "source_id": "synthetic-1",
+              "status": "snapshot"
+            },
+            {
+              "bins": [
+                {
+                  "asks": "0",
+                  "bids": "7",
+                  "price_bin_start": "100"
+                },
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": [
+                  {
+                    "price": "100",
+                    "quantity": "7"
+                  }
+                ]
+              },
+              "book_sha256": "86a2e4c0b2422b441e57b4b0fc0d98ac5471420748a2e3d92a29e1d44fd5af0c",
+              "event_at": "2026-01-01T12:00:01Z",
+              "sequence": 501,
+              "source_id": "synthetic-2",
+              "status": "applied"
+            },
+            {
+              "bins": [
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": []
+              },
+              "book_sha256": "46f375f4091ad271d12a95f74086039c1fd27fd3b1a906d0dadec0ffbef58ab7",
+              "event_at": "2026-01-01T12:00:02Z",
+              "sequence": 502,
+              "source_id": "synthetic-3",
+              "status": "applied"
+            },
+            {
+              "bins": [],
+              "book": null,
+              "book_sha256": null,
+              "event_at": "2026-01-01T12:00:03Z",
+              "sequence": 502,
+              "source_id": "synthetic-4",
+              "status": "gap_resync_required"
+            },
+            {
+              "bins": [
+                {
+                  "asks": "0",
+                  "bids": "2",
+                  "price_bin_start": "100"
+                },
+                {
+                  "asks": "5",
+                  "bids": "0",
+                  "price_bin_start": "102"
+                }
+              ],
+              "book": {
+                "asks": [
+                  {
+                    "price": "102",
+                    "quantity": "5"
+                  }
+                ],
+                "bids": [
+                  {
+                    "price": "100",
+                    "quantity": "2"
+                  }
+                ]
+              },
+              "book_sha256": "0fc5d0227a480a7bf73bedafd60b5c4a6d8965d34527c45bcc353e3adb74c706",
+              "event_at": "2026-01-01T12:00:04Z",
+              "sequence": 506,
+              "source_id": "synthetic-5",
+              "status": "snapshot"
+            }
+          ],
+          "instrument": "SYNTHETIC",
+          "lot_size": "1",
+          "resync_required": false,
+          "tick_size": "0.01",
+          "venue": "SYNTHETIC"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:43.772980Z",
+        "input_sha256": "f9ef29e56e7afe492033e621a6e088dee0fd87be276a16c212af5ac71e34dd2d",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "d9209ac288aa2817f520e57da7621f2dbd37aab7d27136b9ad7cec4b1f902c7b",
+        "policy_sha256": "8a2803b8b9f6fb46685747db2d213346cd59cec0102d918c1c5d5cbef219956b",
+        "project_id": "MDP-08",
+        "run_id": "2b885ea3abfb7a8de5658f273c3949a0a0de206463948e62937d599c96a5c8a1",
+        "schema_version": "mdp-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3",
+          "synthetic-4",
+          "synthetic-5"
+        ],
+        "warnings": [
+          "Displayed quantity disappearance cannot distinguish cancellations from executions.",
+          "Generic range-bridging replay requires a separately qualified venue-specific capture adapter."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "QSP-01",
+      "tested_commit": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+      "related_component_ids": [
+        47,
+        61,
+        49,
+        51,
+        50
+      ],
+      "result": {
+        "as_of": "2026-12-01T12:00:00Z",
+        "data": {
+          "average_cost": {
+            "SYNTHETIC": "105"
+          },
+          "base_currency": "USD",
+          "cash": {
+            "USD": "790.79"
+          },
+          "cash_rounding": "declared currency decimal places; HALF_EVEN; no implicit fractional trade cash",
+          "duplicate_events": [],
+          "event_trace": [
+            {
+              "at": "2026-01-01T10:00:00Z",
+              "cash": {
+                "USD": "1000.00"
+              },
+              "drawdown": "0",
+              "event_id": "event-1",
+              "nav": "1000.00",
+              "performance_index": "1",
+              "positions": {}
+            },
+            {
+              "at": "2026-01-01T12:00:00Z",
+              "cash": {
+                "USD": "1000.00"
+              },
+              "drawdown": "0",
+              "event_id": "event-2",
+              "nav": "1000.00",
+              "performance_index": "1",
+              "positions": {}
+            },
+            {
+              "at": "2026-01-01T12:01:00Z",
+              "cash": {
+                "USD": "1000.00"
+              },
+              "drawdown": "0",
+              "event_id": "event-3",
+              "nav": "1000.00",
+              "performance_index": "1",
+              "positions": {}
+            },
+            {
+              "at": "2026-01-02T12:00:00Z",
+              "cash": {
+                "USD": "789.79"
+              },
+              "drawdown": "0",
+              "event_id": "event-4",
+              "nav": "1009.79",
+              "performance_index": "1.00979",
+              "positions": {
+                "SYNTHETIC": "2"
+              }
+            },
+            {
+              "at": "2026-01-03T12:00:00Z",
+              "cash": {
+                "USD": "790.79"
+              },
+              "drawdown": "0",
+              "event_id": "event-5",
+              "nav": "1010.79",
+              "performance_index": "1.01079000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+              "positions": {
+                "SYNTHETIC": "2"
+              }
+            }
+          ],
+          "external_flows_base": "0",
+          "fees_by_currency": {
+            "USD": "0.21"
+          },
+          "fill_model": "next eligible bar open; prior-known liquidity cap; OHLC limit-touch model; chronological FIFO",
+          "fills": [
+            {
+              "cash_change": "-210.21",
+              "currency": "USD",
+              "decision_at": "2026-01-01T12:01:00Z",
+              "fee": "0.21",
+              "fill_id": "event-4:buy-1",
+              "instrument": "SYNTHETIC",
+              "order_id": "buy-1",
+              "price": "105",
+              "quantity": "2",
+              "realized_trading_pnl": "0",
+              "recorded_at": "2026-01-02T12:00:00Z",
+              "side": "buy",
+              "simulated_fill_at": "2026-01-02T11:00:00Z",
+              "source_id": "synthetic-4"
+            }
+          ],
+          "final_nav": "1010.79",
+          "income_by_currency": {
+            "USD": "1.00"
+          },
+          "initial_nav": "1000.00",
+          "orders": {
+            "buy-1": {
+              "admitted_at": "2026-01-01T12:01:00Z",
+              "expires_at": null,
+              "instrument": "SYNTHETIC",
+              "limit_price": null,
+              "order_type": "market",
+              "quantity": "2",
+              "remaining": "0",
+              "sequence": 3,
+              "side": "buy",
+              "status": "filled"
+            }
+          },
+          "pnl_after_external_flows": "10.79",
+          "positions": {
+            "SYNTHETIC": "2"
+          },
+          "processed_unique_events": 5,
+          "realized_trading_pnl_by_currency": {
+            "USD": "0"
+          },
+          "risk_halt_latched": false,
+          "state_sha256": "3a65635aa62905894dee312481a0d6e13917178ce918e0e3c7684933c9d864f4",
+          "tape_payload_sha256": "e0d5ed47c08edb98649fb27ea9303f7f519fc46ab51cbaaba4e6d0b20183ece8",
+          "time_weighted_return": "0.01079000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "worst_drawdown": "0"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:44.122837Z",
+        "input_sha256": "86283dcefc8fbba01ebef62aef85b7819bb976adf18b95950bb9f0724c86f4d8",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "619eb3c8d3cf0e0c90eae57c503ffdfc7be4621ea8f7552eff2da4e4bad13441",
+        "policy_sha256": "01c147ccd022fb065179175fb79a01d414606a9c3283a36c5d33e7bff4290af5",
+        "project_id": "QSP-01",
+        "run_id": "47be7d68f983a2b8e66070d4e7bb07af15370534f697ea72a72eac0f1b3d029b",
+        "schema_version": "fintech-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3",
+          "synthetic-4",
+          "synthetic-5"
+        ],
+        "warnings": [
+          "Offline simulation only. Intrabar paths/queue priority and real executions are not reconstructed from OHLC bars.",
+          "Data/rights/risk-source/clock assertions trust local configuration; no simulated result grants live authority.",
+          "FX conversion rounding, fees and cashflows are explicit; interest/borrow/tax and fractional-share settlement require separate supported contracts."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "QSP-02",
+      "tested_commit": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+      "related_component_ids": [
+        28,
+        27,
+        25,
+        80
+      ],
+      "result": {
+        "as_of": "2026-12-01T12:00:00Z",
+        "data": {
+          "numeric_convention": "binary64 model estimates; monetary estimates serialized decimal strings",
+          "reference_absolute_tolerance": "0.00000001",
+          "valuation_scope": "vanilla single-asset contracts under declared continuous rates/yield",
+          "valuations": [
+            {
+              "contract": "SYNTHETIC-CALL",
+              "currency": "USD",
+              "day_count": "ACT_365",
+              "greeks_or_convergence": {
+                "boundary_greeks_unavailable": false,
+                "delta": 0.6368306511756191,
+                "gamma": 0.018762017345846895,
+                "rho": 53.232481545376345,
+                "theta_per_year": -6.414027546438197,
+                "vega": 37.52403469169379
+              },
+              "implied_volatility": {
+                "iterations": 30,
+                "price_residual": 6.98938862342402e-09,
+                "value": 0.20000000018626451
+              },
+              "market_at": "2026-12-01T12:00:00Z",
+              "model": "analytical",
+              "price": "10.450583572185565",
+              "source_id": "synthetic-1",
+              "style": "european",
+              "valuation_at": "2026-12-01T12:00:00Z",
+              "year_fraction": 1.0
+            }
+          ]
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:44.469692Z",
+        "input_sha256": "58f1ec2b59f008857d186c68282aa8d1cee622f71b8686099978330ab19fe1ca",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "311adf5c78c906ce1723d90fd489925b5ccce89cbe7a154c54a257fd6340d168",
+        "policy_sha256": "6cd89b0db27a370a4afe1dcf1d15f2981df5ecf1d9a3a7eafcbe56637f0fc661",
+        "project_id": "QSP-02",
+        "run_id": "7e8de3776d1090254bac57383da41d768f0773d63138e2af79257c89b1feb12f",
+        "schema_version": "fintech-result-v1",
+        "source_ids": [
+          "synthetic-1"
+        ],
+        "warnings": [
+          "Model estimates are not executable quotes; calibration and market-quality qualification are separate.",
+          "Monte Carlo intervals are approximate and use independent pair means; binomial convergence must be assessed at multiple grids."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "QSP-03",
+      "tested_commit": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+      "related_component_ids": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        47,
+        49,
+        65,
+        67
+      ],
+      "result": {
+        "as_of": "2026-12-01T12:00:00Z",
+        "data": {
+          "buy_and_hold_comparison": {
+            "annualized_sharpe": 380.3750982415226,
+            "net_return": "0.18723404255319148936170212765957446808510638297872340425531914893617021276595744680851063829787234042553191489361702127659574468085106382978723404255319148936170212765957446808512",
+            "periods": 44,
+            "turnover_events": 0,
+            "worst_drawdown": "0"
+          },
+          "currency": "USD",
+          "holdout": {
+            "annualized_sharpe": 380.3750982415226,
+            "net_return": "0.18723404255319148936170212765957446808510638297872340425531914893617021276595744680851063829787234042553191489361702127659574468085106382978723404255319148936170212765957446808512",
+            "periods": 44,
+            "turnover_events": 0,
+            "worst_drawdown": "0"
+          },
+          "holdout_evaluated": true,
+          "holdout_sha256": "551ef2f8e5c900c960136174d896f42ab13fe28d71fb9a68e0612fdcd5db76e1",
+          "holdout_trace": [
+            {
+              "end_at": "2026-10-15T12:00:00Z",
+              "net_return": "0.00425531914893617021276595744680851063829787234042553191489361702127659574468085106382978723404255319148936170212765957446808510638297872340425531914893617021276595744680851063830",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-16T12:00:00Z",
+              "net_return": "0.00423728813559322033898305084745762711864406779661016949152542372881355932203389830508474576271186440677966101694915254237288135593220338983050847457627118644067796610169491525424",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-17T12:00:00Z",
+              "net_return": "0.00421940928270042194092827004219409282700421940928270042194092827004219409282700421940928270042194092827004219409282700421940928270042194092827004219409282700421940928270042194093",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-18T12:00:00Z",
+              "net_return": "0.00420168067226890756302521008403361344537815126050420168067226890756302521008403361344537815126050420168067226890756302521008403361344537815126050420168067226890756302521008403361",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-19T12:00:00Z",
+              "net_return": "0.00418410041841004184100418410041841004184100418410041841004184100418410041841004184100418410041841004184100418410041841004184100418410041841004184100418410041841004184100418410042",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-20T12:00:00Z",
+              "net_return": "0.00416666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666667",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-21T12:00:00Z",
+              "net_return": "0.00414937759336099585062240663900414937759336099585062240663900414937759336099585062240663900414937759336099585062240663900414937759336099585062240663900414937759336099585062240664",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-22T12:00:00Z",
+              "net_return": "0.00413223140495867768595041322314049586776859504132231404958677685950413223140495867768595041322314049586776859504132231404958677685950413223140495867768595041322314049586776859504",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-23T12:00:00Z",
+              "net_return": "0.00411522633744855967078189300411522633744855967078189300411522633744855967078189300411522633744855967078189300411522633744855967078189300411522633744855967078189300411522633744856",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-24T12:00:00Z",
+              "net_return": "0.00409836065573770491803278688524590163934426229508196721311475409836065573770491803278688524590163934426229508196721311475409836065573770491803278688524590163934426229508196721311",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-25T12:00:00Z",
+              "net_return": "0.00408163265306122448979591836734693877551020408163265306122448979591836734693877551020408163265306122448979591836734693877551020408163265306122448979591836734693877551020408163265",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-26T12:00:00Z",
+              "net_return": "0.00406504065040650406504065040650406504065040650406504065040650406504065040650406504065040650406504065040650406504065040650406504065040650406504065040650406504065040650406504065041",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-27T12:00:00Z",
+              "net_return": "0.00404858299595141700404858299595141700404858299595141700404858299595141700404858299595141700404858299595141700404858299595141700404858299595141700404858299595141700404858299595142",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-28T12:00:00Z",
+              "net_return": "0.00403225806451612903225806451612903225806451612903225806451612903225806451612903225806451612903225806451612903225806451612903225806451612903225806451612903225806451612903225806452",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-29T12:00:00Z",
+              "net_return": "0.00401606425702811244979919678714859437751004016064257028112449799196787148594377510040160642570281124497991967871485943775100401606425702811244979919678714859437751004016064257028",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-30T12:00:00Z",
+              "net_return": "0.004",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-10-31T12:00:00Z",
+              "net_return": "0.00398406374501992031872509960159362549800796812749003984063745019920318725099601593625498007968127490039840637450199203187250996015936254980079681274900398406374501992031872509960",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-01T12:00:00Z",
+              "net_return": "0.00396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825396825397",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-02T12:00:00Z",
+              "net_return": "0.00395256916996047430830039525691699604743083003952569169960474308300395256916996047430830039525691699604743083003952569169960474308300395256916996047430830039525691699604743083004",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-03T12:00:00Z",
+              "net_return": "0.00393700787401574803149606299212598425196850393700787401574803149606299212598425196850393700787401574803149606299212598425196850393700787401574803149606299212598425196850393700787",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-04T12:00:00Z",
+              "net_return": "0.00392156862745098039215686274509803921568627450980392156862745098039215686274509803921568627450980392156862745098039215686274509803921568627450980392156862745098039215686274509804",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-05T12:00:00Z",
+              "net_return": "0.00390625",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-06T12:00:00Z",
+              "net_return": "0.00389105058365758754863813229571984435797665369649805447470817120622568093385214007782101167315175097276264591439688715953307392996108949416342412451361867704280155642023346303502",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-07T12:00:00Z",
+              "net_return": "0.00387596899224806201550387596899224806201550387596899224806201550387596899224806201550387596899224806201550387596899224806201550387596899224806201550387596899224806201550387596899",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-08T12:00:00Z",
+              "net_return": "0.00386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386100386",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-09T12:00:00Z",
+              "net_return": "0.00384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615384615385",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-10T12:00:00Z",
+              "net_return": "0.00383141762452107279693486590038314176245210727969348659003831417624521072796934865900383141762452107279693486590038314176245210727969348659003831417624521072796934865900383141762",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-11T12:00:00Z",
+              "net_return": "0.00381679389312977099236641221374045801526717557251908396946564885496183206106870229007633587786259541984732824427480916030534351145038167938931297709923664122137404580152671755725",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-12T12:00:00Z",
+              "net_return": "0.00380228136882129277566539923954372623574144486692015209125475285171102661596958174904942965779467680608365019011406844106463878326996197718631178707224334600760456273764258555133",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-13T12:00:00Z",
+              "net_return": "0.00378787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787879",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-14T12:00:00Z",
+              "net_return": "0.00377358490566037735849056603773584905660377358490566037735849056603773584905660377358490566037735849056603773584905660377358490566037735849056603773584905660377358490566037735849",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-15T12:00:00Z",
+              "net_return": "0.00375939849624060150375939849624060150375939849624060150375939849624060150375939849624060150375939849624060150375939849624060150375939849624060150375939849624060150375939849624060",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-16T12:00:00Z",
+              "net_return": "0.00374531835205992509363295880149812734082397003745318352059925093632958801498127340823970037453183520599250936329588014981273408239700374531835205992509363295880149812734082397004",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-17T12:00:00Z",
+              "net_return": "0.00373134328358208955223880597014925373134328358208955223880597014925373134328358208955223880597014925373134328358208955223880597014925373134328358208955223880597014925373134328358",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-18T12:00:00Z",
+              "net_return": "0.00371747211895910780669144981412639405204460966542750929368029739776951672862453531598513011152416356877323420074349442379182156133828996282527881040892193308550185873605947955390",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-19T12:00:00Z",
+              "net_return": "0.00370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370370",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-20T12:00:00Z",
+              "net_return": "0.00369003690036900369003690036900369003690036900369003690036900369003690036900369003690036900369003690036900369003690036900369003690036900369003690036900369003690036900369003690037",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-21T12:00:00Z",
+              "net_return": "0.00367647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-22T12:00:00Z",
+              "net_return": "0.00366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366300366",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-23T12:00:00Z",
+              "net_return": "0.00364963503649635036496350364963503649635036496350364963503649635036496350364963503649635036496350364963503649635036496350364963503649635036496350364963503649635036496350364963504",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-24T12:00:00Z",
+              "net_return": "0.00363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636364",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-25T12:00:00Z",
+              "net_return": "0.00362318840579710144927536231884057971014492753623188405797101449275362318840579710144927536231884057971014492753623188405797101449275362318840579710144927536231884057971014492754",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-26T12:00:00Z",
+              "net_return": "0.00361010830324909747292418772563176895306859205776173285198555956678700361010830324909747292418772563176895306859205776173285198555956678700361010830324909747292418772563176895307",
+              "signal": 1,
+              "turnover": 0
+            },
+            {
+              "end_at": "2026-11-27T12:00:00Z",
+              "net_return": "0.00359712230215827338129496402877697841726618705035971223021582733812949640287769784172661870503597122302158273381294964028776978417266187050359712230215827338129496402877697841727",
+              "signal": 1,
+              "turnover": 0
+            }
+          ],
+          "independent_verification": {
+            "absolute_tolerance": "0.000000000001",
+            "method": "independent Fraction slicing and cost accounting",
+            "periods": 179,
+            "verified": true
+          },
+          "instrument": "SYNTHETIC",
+          "promotion_admissible": true,
+          "protocol_sha256": "2dddeec6a7769dc952a9a363985ec9fdff74b9d20d288a237adf8ce28d563714",
+          "selected_candidate": {
+            "fast": 3,
+            "mode": "trend",
+            "name": "trend-fast3-slow10",
+            "slow": 10,
+            "threshold": "0"
+          },
+          "source_id": "synthetic-1",
+          "split": {
+            "embargo_periods": 1,
+            "end": 179,
+            "holdout_start": 135,
+            "training_end": 89,
+            "validation_end": 134,
+            "validation_start": 90
+          },
+          "state": "RESEARCH_ACCEPTED",
+          "stress": [
+            {
+              "cost_bps": "5",
+              "result": {
+                "annualized_sharpe": 380.3750982415226,
+                "net_return": "0.18723404255319148936170212765957446808510638297872340425531914893617021276595744680851063829787234042553191489361702127659574468085106382978723404255319148936170212765957446808512",
+                "periods": 44,
+                "turnover_events": 0,
+                "worst_drawdown": "0"
+              },
+              "scenario": "declared_costs"
+            },
+            {
+              "cost_bps": "10",
+              "result": {
+                "annualized_sharpe": 380.3750982415226,
+                "net_return": "0.18723404255319148936170212765957446808510638297872340425531914893617021276595744680851063829787234042553191489361702127659574468085106382978723404255319148936170212765957446808512",
+                "periods": 44,
+                "turnover_events": 0,
+                "worst_drawdown": "0"
+              },
+              "scenario": "double_costs"
+            },
+            {
+              "cost_bps": "25",
+              "result": {
+                "annualized_sharpe": 380.3750982415226,
+                "net_return": "0.18723404255319148936170212765957446808510638297872340425531914893617021276595744680851063829787234042553191489361702127659574468085106382978723404255319148936170212765957446808512",
+                "periods": 44,
+                "turnover_events": 0,
+                "worst_drawdown": "0"
+              },
+              "scenario": "fivefold_costs"
+            },
+            {
+              "result": {
+                "annualized_sharpe": 7.020624555714379,
+                "net_return": "0.12810242454230578921326076199901039089559623948540326571004453240969816922315685304304799604156358238495794161306284017812963879267689262741217219198416625432953983176645225136073",
+                "periods": 44,
+                "turnover_events": 0,
+                "worst_drawdown": "-0.046108949416342412451361867704280155642023346303501945525291828793774319066147859922178988326848249027237354085603112840466926070038910505836575875486381322957198443579766536964980"
+              },
+              "scenario": "predeclared_midwindow_five_point_frozen_position_shock"
+            }
+          ],
+          "trials": [
+            {
+              "candidate": {
+                "fast": 3,
+                "mode": "trend",
+                "name": "trend-fast3-slow10",
+                "slow": 10,
+                "threshold": "0"
+              },
+              "validation": {
+                "annualized_sharpe": 313.2055688072071,
+                "net_return": "0.23157894736842105263157894736842105263157894736842105263157894736842105263157894736842105263157894736842105263157894736842105263157894736842105263157894736842105263157894736842103",
+                "periods": 44,
+                "turnover_events": 0,
+                "worst_drawdown": "0"
+              },
+              "validation_passed": true
+            },
+            {
+              "candidate": {
+                "fast": 5,
+                "mode": "mean_revert",
+                "name": "revert-fast5-slow15",
+                "slow": 15,
+                "threshold": "0"
+              },
+              "validation": {
+                "annualized_sharpe": null,
+                "net_return": "0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+                "periods": 44,
+                "turnover_events": 0,
+                "worst_drawdown": "0"
+              },
+              "validation_passed": true
+            }
+          ],
+          "uncertainty": {
+            "block_length": 5,
+            "mean_return_interval_95": [
+              0.0038063953341565104,
+              0.004015765890929261
+            ],
+            "method": "circular block bootstrap; descriptive fixed-protocol uncertainty",
+            "paths": 200
+          }
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:44.809635Z",
+        "input_sha256": "ee0df2fc2f2d1562af62351d669aadba64a9c38c2426b085c353e9109dcb13cf",
+        "knowledge_mode": "PUBLIC_HISTORY",
+        "output_sha256": "257a05d017d5ab2d4f4b5db9d39eb798b59c7e1b2b8f86d0220a81a5e21dd169",
+        "policy_sha256": "6cd89b0db27a370a4afe1dcf1d15f2981df5ecf1d9a3a7eafcbe56637f0fc661",
+        "project_id": "QSP-03",
+        "run_id": "b2d6a0a72d92f8ba84a87d5e944ab8b714b162e41f539e6d030dcaba3ec6cd78",
+        "schema_version": "fintech-result-v1",
+        "source_ids": [
+          "synthetic-1"
+        ],
+        "warnings": [
+          "Research acceptance is not registry activation, execution authorization or evidence of future profitability.",
+          "Stateless reports cannot enforce cross-run holdout blindness; persistent experiment admission must reject changed-protocol holdout reuse.",
+          "No transforms are fit on evaluation data; one-period labels use explicit embargo gaps. Bootstrap/Sharpe assumptions and fixed-position shocks are descriptive."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    },
+    {
+      "project_id": "QSP-04",
+      "tested_commit": "b2c2ceec08a63348142a221c0064b589672ed628",
+      "related_component_ids": [
+        54,
+        53,
+        55,
+        56,
+        59,
+        63,
+        64,
+        52
+      ],
+      "result": {
+        "as_of": "2026-12-01T12:00:00Z",
+        "data": {
+          "annualized_volatility": 0.21925748825033584,
+          "base_currency": "USD",
+          "cash": "1000",
+          "common_return_intervals": [
+            [
+              "2026-10-01T12:00:00Z",
+              "2026-10-02T12:00:00Z"
+            ],
+            [
+              "2026-10-02T12:00:00Z",
+              "2026-10-03T12:00:00Z"
+            ],
+            [
+              "2026-10-03T12:00:00Z",
+              "2026-10-04T12:00:00Z"
+            ],
+            [
+              "2026-10-04T12:00:00Z",
+              "2026-10-05T12:00:00Z"
+            ],
+            [
+              "2026-10-05T12:00:00Z",
+              "2026-10-06T12:00:00Z"
+            ],
+            [
+              "2026-10-06T12:00:00Z",
+              "2026-10-07T12:00:00Z"
+            ],
+            [
+              "2026-10-07T12:00:00Z",
+              "2026-10-08T12:00:00Z"
+            ],
+            [
+              "2026-10-08T12:00:00Z",
+              "2026-10-09T12:00:00Z"
+            ],
+            [
+              "2026-10-09T12:00:00Z",
+              "2026-10-10T12:00:00Z"
+            ],
+            [
+              "2026-10-10T12:00:00Z",
+              "2026-10-11T12:00:00Z"
+            ],
+            [
+              "2026-10-11T12:00:00Z",
+              "2026-10-12T12:00:00Z"
+            ],
+            [
+              "2026-10-12T12:00:00Z",
+              "2026-10-13T12:00:00Z"
+            ],
+            [
+              "2026-10-13T12:00:00Z",
+              "2026-10-14T12:00:00Z"
+            ],
+            [
+              "2026-10-14T12:00:00Z",
+              "2026-10-15T12:00:00Z"
+            ],
+            [
+              "2026-10-15T12:00:00Z",
+              "2026-10-16T12:00:00Z"
+            ],
+            [
+              "2026-10-16T12:00:00Z",
+              "2026-10-17T12:00:00Z"
+            ],
+            [
+              "2026-10-17T12:00:00Z",
+              "2026-10-18T12:00:00Z"
+            ],
+            [
+              "2026-10-18T12:00:00Z",
+              "2026-10-19T12:00:00Z"
+            ],
+            [
+              "2026-10-19T12:00:00Z",
+              "2026-10-20T12:00:00Z"
+            ],
+            [
+              "2026-10-20T12:00:00Z",
+              "2026-10-21T12:00:00Z"
+            ],
+            [
+              "2026-10-21T12:00:00Z",
+              "2026-10-22T12:00:00Z"
+            ],
+            [
+              "2026-10-22T12:00:00Z",
+              "2026-10-23T12:00:00Z"
+            ],
+            [
+              "2026-10-23T12:00:00Z",
+              "2026-10-24T12:00:00Z"
+            ],
+            [
+              "2026-10-24T12:00:00Z",
+              "2026-10-25T12:00:00Z"
+            ],
+            [
+              "2026-10-25T12:00:00Z",
+              "2026-10-26T12:00:00Z"
+            ],
+            [
+              "2026-10-26T12:00:00Z",
+              "2026-10-27T12:00:00Z"
+            ],
+            [
+              "2026-10-27T12:00:00Z",
+              "2026-10-28T12:00:00Z"
+            ],
+            [
+              "2026-10-28T12:00:00Z",
+              "2026-10-29T12:00:00Z"
+            ],
+            [
+              "2026-10-29T12:00:00Z",
+              "2026-10-30T12:00:00Z"
+            ],
+            [
+              "2026-10-30T12:00:00Z",
+              "2026-10-31T12:00:00Z"
+            ],
+            [
+              "2026-10-31T12:00:00Z",
+              "2026-11-01T12:00:00Z"
+            ],
+            [
+              "2026-11-01T12:00:00Z",
+              "2026-11-02T12:00:00Z"
+            ],
+            [
+              "2026-11-02T12:00:00Z",
+              "2026-11-03T12:00:00Z"
+            ],
+            [
+              "2026-11-03T12:00:00Z",
+              "2026-11-04T12:00:00Z"
+            ],
+            [
+              "2026-11-04T12:00:00Z",
+              "2026-11-05T12:00:00Z"
+            ],
+            [
+              "2026-11-05T12:00:00Z",
+              "2026-11-06T12:00:00Z"
+            ],
+            [
+              "2026-11-06T12:00:00Z",
+              "2026-11-07T12:00:00Z"
+            ],
+            [
+              "2026-11-07T12:00:00Z",
+              "2026-11-08T12:00:00Z"
+            ],
+            [
+              "2026-11-08T12:00:00Z",
+              "2026-11-09T12:00:00Z"
+            ],
+            [
+              "2026-11-09T12:00:00Z",
+              "2026-11-10T12:00:00Z"
+            ]
+          ],
+          "covariance": {
+            "A": {
+              "A": 0.0007630769230769231
+            }
+          },
+          "covariance_estimator": "sample covariance with explicit fixed diagonal shrinkage",
+          "exposures": {
+            "A": "1000"
+          },
+          "gross_exposure": "1000",
+          "gross_leverage": "0.5",
+          "historical_tail": {
+            "confidence": "0.95",
+            "convention": "nearest-rank VaR; fractional upper-tail ES; losses positive",
+            "effective_tail_observations": "2.00",
+            "expected_shortfall": "50",
+            "observations": 40,
+            "var": "50.00"
+          },
+          "nav": "2000",
+          "parametric_monte_carlo": {
+            "confidence": "0.95",
+            "convention": "nearest-rank VaR; fractional upper-tail ES; losses positive",
+            "effective_tail_observations": "50.00",
+            "expected_shortfall": "64.6157474709240325",
+            "horizon_periods": 1,
+            "model": "Gaussian linear P&L; constant snapshot exposures; no price-floor clipping",
+            "observations": 1000,
+            "paths": 1000,
+            "seed": 7,
+            "var": "53.89438989535937"
+          },
+          "portfolio_volatility_per_period": 0.013811923499977502,
+          "risk_contributions": {
+            "A": 0.013811923499977502
+          },
+          "scenarios": [
+            {
+              "assumption": "hypothetical",
+              "pnl": "-200.0",
+              "pnl_by_instrument": {
+                "A": "-200.0"
+              },
+              "scenario_id": "hypothetical-minus20pct",
+              "source_id": "synthetic-4",
+              "stressed_nav": "1800.0"
+            }
+          ],
+          "scientific_absolute_tolerance": "0.000000000001",
+          "sector_exposures": {
+            "TECH": "1000"
+          },
+          "source_by_instrument": {
+            "A": "synthetic-1"
+          },
+          "state": "MEASURED_RESEARCH"
+        },
+        "engine_version": "0.1.0",
+        "generated_at": "2026-12-05T19:33:45.173666Z",
+        "input_sha256": "720abf2dbd561459a2cb14c7b502a420d94f0a9dbfc8e326d6a0ee82b51870c2",
+        "knowledge_mode": "SYSTEM_KNOWN",
+        "output_sha256": "a6331340a9e4104bdace3a6816d17aac3ad19a038f8743451e611368b82b4ae5",
+        "policy_sha256": "edf3b191972a849ff0a0c5ee381bddb226081b358692ed77696f8bb221acc048",
+        "project_id": "QSP-04",
+        "run_id": "ae1032f36340bc57903bca06bc0433009967a818cbc6e27ca38a4d29279abf1e",
+        "schema_version": "fintech-result-v1",
+        "source_ids": [
+          "synthetic-1",
+          "synthetic-2",
+          "synthetic-3",
+          "synthetic-4"
+        ],
+        "warnings": [
+          "Historical risk uses current static exposures; it is not a pathwise backtest or a guarantee.",
+          "Fixed shrinkage is an explicit supplied parameter, not a fitted Ledoit-Wolf estimator.",
+          "Source rights, marks and portfolio reconciliation are trusted supplied assertions; no risk estimate grants execution permission."
+        ]
+      },
+      "checks": [
+        "real_installed_cli",
+        "fixture_oracle",
+        "repeat",
+        "principal_denial",
+        "future_evidence_denial"
+      ]
+    }
+  ]
+}

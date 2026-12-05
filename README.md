@@ -22,7 +22,7 @@ The following full standalone projects remain in separate public repositories:
 
 | ID | Project repository | Actual status |
 | --- | --- | --- |
-| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Implemented v0.3; full-project acceptance pending. Tested `0922bdc`: 70 tests / 91.21% coverage on 3.12 & 3.13; [seven backend findings fixed](https://github.com/iamdpsingh/self-improving-ai-trading-agent/blob/0922bdc9fae24ee6f84f3c7c0c2b371b4cab8b2a/docs/verification/2026-12-05-backend-fixes/REPORT.md) |
+| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Implemented v0.3; full acceptance pending. Tested `5730c2621a6e`: 93 tests / 91.24% coverage on 3.12 & 3.13; [current fintech hardening](docs/verification/fintech-20261206/REPORT.md) |
 | 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system) | Implemented v0.2; full-project acceptance pending. Tested `a1f979d`: 11 tests / 91.70% coverage on 3.12 & 3.13 |
 | 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system) | Implemented v0.2; full-project acceptance pending. Tested `00211f9`: 12 tests / 91.18% coverage on 3.12 & 3.13 |
 
@@ -88,3 +88,11 @@ Owned and maintained by **Dhruv Pratap Singh**. [GitHub](https://github.com/iamd
 Eight user-authorized projects (`MDP-01`–`MDP-08`) now have independently tested offline research cores in separate local repositories directly under YANTRIKA. They also expose versioned component outputs for the combined platform. See the [project plan and remaining advanced-product gates](docs/planning/standalone-market-data-projects.md), [machine registry](standalone-market-data-projects.json) and [verification](docs/verification/market-data-projects-v01/REPORT.md). The original 83 identities and canonical source folders remain unchanged. The eight repositories use neutral product names and are published separately; see the [standalone catalog](STANDALONE_PROJECTS.md) for canonical URLs and the four additional quantitative projects. Full-project completion remains separate from these first cores.
 
 The four newly added independent products are [Backtesting Engine from Scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch), [Option Pricer](https://github.com/iamdpsingh/option-pricer), [Robust Strategy](https://github.com/iamdpsingh/robust-strategy) and [Risk Model](https://github.com/iamdpsingh/risk-model). Their [scope/acceptance plan](docs/planning/standalone-quant-projects.md) is published; runtime implementation is NOT_STARTED.
+
+## Full standalone fintech projects 84–95
+
+The twelve neutral-name fintech projects now have first-class entries in [MASTER_SCOPE](MASTER_SCOPE.md#11-standalone-fintech-project-components--8495), [COMPONENT_REGISTRY](COMPONENT_REGISTRY.md), [ROADMAP](ROADMAP.md) and the [full acceptance plan](docs/planning/standalone-fintech-projects.md), at the same level as 81–83. Current scope is 95; old IDs and MDP/QSP aliases are retained. Full-product qualification requires real evidence beyond repository setup or a bounded offline core.
+
+## Current full standalone fintech work
+
+The twelve independent projects are first-class components **84–95**, alongside 81–83 in the [main registry](COMPONENT_REGISTRY.md) and [roadmap](ROADMAP.md). Their offline domain engines and private run/recovery interfaces are verified; full fintech acceptance remains IN_PROGRESS. [Current evidence and gaps](docs/verification/fintech-20261206/REPORT.md) · [exact source pins/contracts](standalone-runtime-projects.json).
