@@ -638,6 +638,8 @@ Each of 81–83 is implemented as an independently usable standalone Python SDK 
 
 - [ ] **Full-project acceptance:** Demonstrate the remaining broader requirements against independent acceptance evidence. The [current safety fixes](docs/verification/antigravity-fixes-2026-12-05/REPORT.md) close the five reported defects; they do not certify every industrial-project capability.
 
+Latest bounded reference release: `51c73d5`, 35 tests / 93.64% coverage on both Python versions; complete synthetic Ridge/GBM/MLP artifacts and successful fresh-process reload checks. Ridge passed acceptance, with no reference activation. [Retraining evidence](docs/verification/reference-retraining-2026-12-05/REPORT.md). Full-project acceptance remains open.
+
 #### 82. Component 82 — Advanced RAG System
 
 - [x] **Build:** Standalone multi-source provenance RAG system with `defusedxml`/HTML/Markdown/JSON ingestion, ACL isolation before retrieval, hybrid BM25+TF-IDF+SVD scoring with reciprocal rank fusion, strict citation-backed answering and abstention, FastAPI API, CLI, and operations docs.

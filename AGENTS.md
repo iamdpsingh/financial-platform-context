@@ -26,6 +26,12 @@ This workspace is strictly for developing and testing the 83 components listed i
 
 Component 01–80 implementations and tests belong in their own component folders here; 81–83 belong in their separate project repositories. Shared scope and evidence remain central.
 
+## Local checkout paths and verification storage
+
+The user moved the three standalone repositories directly under `YANTRIKA/` on 2026-12-05; this context repository remains under `YANTRIKA/Fintech - Components/`. Resolve the actual checkout paths before launching integrations. Do not move the user's folders back or treat the nearby ArthaVenture project as part of this scope.
+
+Reuse existing compatible development environments. When isolated verification environments are required, put large temporary outputs on the Work volume outside tracked source, bound numerical worker threads, and run large local matrices sequentially. Save test evidence, then remove disposable verification environments and stop test/training processes before finishing. Preserve source, datasets, model state, reports and the working development environments.
+
 ## Component completion records
 
 When a component is built, tested, and completed, save its canonical folder URL (01–80) or verified project repository URL (81–83) in COMPONENT_REGISTRY.md in this central context repository. Record the tested commit or release, completion date, and a link to test evidence before marking it Completed. Update PROGRESS.md and its ROADMAP.md checkboxes to match, and commit and push the context changes.

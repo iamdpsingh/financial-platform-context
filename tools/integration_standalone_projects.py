@@ -23,6 +23,10 @@ def _run_py(venv_python: Path, code: str, env_vars: dict[str, str] | None = None
 
 def main() -> None:
     workspace = Path(__file__).resolve().parents[2]
+    # Current layout puts the standalone projects alongside Fintech - Components.
+    # Retain compatibility with the earlier in-workspace checkout arrangement.
+    if not (workspace / "self-improving-ai-trading-agent").is_dir():
+        workspace = workspace.parent
     py82 = workspace / "advanced-rag-system/.venv/bin/python"
     py83 = workspace / "autonomous-research-ai-system/.venv/bin/python"
     cli81 = workspace / "self-improving-ai-trading-agent/.venv/bin/trading-agent"

@@ -1,0 +1,1 @@
+PASS: all 10 reference JSON outputs reproduced exactly at source 51c73d5. The project directory was moved during verification; comparison was completed at its new location and scratch state removed.
