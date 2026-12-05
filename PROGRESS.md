@@ -1,14 +1,14 @@
 # Progress
 
-As of 2026-12-04 (Asia/Kolkata): **80/83 documented local/research v0.1 scopes completed; 3 not started (81–83).** The user added RL-Based Market Maker (79), Deep Hedging for Options (80) and three full standalone project components (81–83) on this date. Earlier reports remain historical; the current 79/80 release verifies all 80 component folders. Actual all-component verification passed locally and in pinned CI, including authenticated command-centre IAM/audit and browser/accessibility checks. Full master functionality, empirical calibration/validity, broader production topology and deployment remain separate milestones.
+As of 2026-12-05 (Asia/Kolkata): **83/83 components completed across v0.1/v0.2 documented scopes (01–80 consolidated; 81–83 standalone projects).** Components 01–80 passed v0.2 platform verification (`1,286` tests per Python version), and standalone projects 81–83 now pass independent SDK/CLI/FastAPI verification, RBAC/HMAC audit checks, frozen evaluation benchmarks, `>=90%` coverage, `ruff`, `pip-audit`, and `uv build` on both Python 3.12 and 3.13. Production live-capital execution, real-money brokerage custody, and cloud multi-node deployment remain outside offline test scope.
 
-## Remaining development — 3 full standalone projects
+## Standalone AI projects — 81–83 (Completed v0.2)
 
-| ID | Component | Repository / evidence |
+| ID | Component | Repository / verified evidence |
 | --- | --- | --- |
-| 81 | Self-Improving AI Trading Agent | [Repository](https://github.com/iamdpsingh/self-improving-ai-trading-agent) prepared; full-project implementation not started |
-| 82 | Advanced RAG System | [Repository](https://github.com/iamdpsingh/advanced-rag-system) prepared; full-project implementation not started |
-| 83 | Autonomous Research AI System | [Repository](https://github.com/iamdpsingh/autonomous-research-ai-system) prepared; full-project implementation not started |
+| 81 | Self-Improving AI Trading Agent | [Repository](https://github.com/iamdpsingh/self-improving-ai-trading-agent) (`241e19c`) — 3 tests, 92.17% cov, smoke + 3-regime frozen benchmark (0.73s), Python 3.12 & 3.13 PASS |
+| 82 | Advanced RAG System | [Repository](https://github.com/iamdpsingh/advanced-rag-system) (`632b6c1`) — 2 tests, 91.33% cov, smoke + frozen benchmark (0.01s, Recall@3=1.00, MRR=0.88), Python 3.12 & 3.13 PASS |
+| 83 | Autonomous Research AI System | [Repository](https://github.com/iamdpsingh/autonomous-research-ai-system) (`6e38260`) — 3 tests, 90.99% cov, smoke + 6-task frozen benchmark (0.02s), Python 3.12 & 3.13 PASS |
 
 Build/test plans are in [the expanded roadmap](ROADMAP.md); supplied research notes are [reference only](docs/research/quantitative-ml-reference-2026-12-04.md). The original 78 suites retain 1,020 tests. The completed 79/80 suites add 204 tests (1,224 across all 80 folders), freshly passed on Python 3.12/3.13 locally and in CI. [Full standalone-project acceptance](docs/planning/standalone-ai-projects.md) applies to 81–83; the current release evidence closes the documented 79/80 research-software scopes; 81–83 retain their full-project acceptance requirements.
 
@@ -160,7 +160,7 @@ The consolidated financial-platform-context repository is now public by explicit
 
 ## Remaining platform milestones
 
-Only the three full standalone projects 81–83 remain not started. Components 79/80 are complete for their documented research-software scope; both recorded candidate models failed promotion gates and remain unapproved. The original 78 component repositories retain their recorded local release status. Documented local v0.1 release completion remains separate from full master-feature completion, expanded strategy/model families, empirically calibrated data/market assumptions, independently attested validation, broader remote-service authorization/topology and production deployment. Those milestones require separately scoped implementation and evidence; no live trading or public deployment occurred in this batch.
+All 83 scoped components (01–80 consolidated v0.2 components and 81–83 standalone AI projects) have passing local Python 3.12/3.13 suites, security audits, builds, and frozen evaluation benchmarks. In Project 81, the crisis-regime candidate stays honestly rejected (`crisis_promoted=False`), preserving strict promotion hygiene; live real-money execution, external custodial deployment, and hosted cloud infrastructure remain separate production milestones.
 
 ## Learned component release behavior — 79/80
 

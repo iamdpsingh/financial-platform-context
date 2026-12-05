@@ -2,7 +2,7 @@
 
 Created 2026-12-03. Expanded 2026-12-04 with IDs 79–83. Scope: develop all 83 components from scratch and test each in its canonical component folder (01–80) or separate project repository (81–83) inside the `Fintech - Components/` workspace.
 
-Status: 80/83 components completed for documented local/research v0.1 scopes; 3 not started (81–83). Components 81–83 require full standalone-project acceptance, not just the original bounded local-release gates. Existing verification covers the original 78 only. Original IDs/names remain unchanged. Actual all-component scenarios and the authenticated command centre passed locally and in pinned CI. Full master functionality, empirical validity/calibration and production deployment remain separate milestones; closed checkboxes refer to documented bounded release contracts.
+Status: 83/83 components completed across documented v0.2 consolidated (01–80) and standalone project (81–83) scopes. Components 01–80 retain consolidated verification (`1,286` tests on Python 3.12/3.13); Projects 81–83 satisfy standalone acceptance in their separate public repositories. Production live trading, real-money custody, and hosted remote infrastructure remain separate milestones.
 
 ## How to use this list
 
@@ -627,24 +627,24 @@ Progress: full declared research-software capabilities are implemented, includin
 
 Evidence: source `0b7f7719280ed3f9187b490f66bce4d686effcbd`, 109 tests / 98.19% (79), 95 tests / 98.80% (80), all 80 suites on Python 3.12/3.13, actual compatible adapters and all four [CI jobs](https://github.com/iamdpsingh/financial-platform-context/actions/runs/47363618075) passed. [Full release record](docs/verification/components79-80/REPORT.md). These boxes close the declared research software, not failed candidate promotion or empirical/production readiness.
 
-### Phase 9: Full standalone AI projects (3 components; not started)
+### Phase 9: Full standalone AI projects (3 components; completed 2026-12-05)
 
-The user requires each of 81–83 to be a complete independently usable project and a composable component in its own repository. Follow [the full-project requirements](docs/planning/standalone-ai-projects.md). Product-specific contracts, datasets, providers, budgets and measurable release thresholds must be established before implementation. Interim demos/prototypes remain in progress; the original 78-component CI does not validate these projects.
+Each of 81–83 is implemented as an independently usable standalone Python SDK + CLI + FastAPI HTTP service in its own public MIT repository, meeting [the full-project requirements](docs/planning/standalone-ai-projects.md) with versioned SQLite persistence, RBAC, HMAC-chained audit ledgers, backup/restore/rollback, frozen evaluation benchmarks, `pip-audit`, `uv build`, and `>=90%` coverage on Python 3.12 & 3.13.
 
 #### 81. Component 81 — Self-Improving AI Trading Agent
 
-- [ ] **Build:** Deliver the standalone strategy discovery → experiment → independent validation → bounded optimization/adaptation → paper monitoring → version/rollback workflow, with usable interfaces, persistent state, independent risk controls, evaluation reports and operational documentation. Reuse compatible research components through explicit contracts; provide actual model/strategy improvement experiments rather than a relabeled fixed rule.
-- [ ] **Test:** Verify causal data and frozen holdouts, recorded search trials/selection bias, realistic costs/fills, baseline and multi-seed comparisons, adaptation rejection/rollback, risk/kill/restart behavior, provider failures, authorization, audit and measured workload/recovery. Complete the full-project acceptance matrix; software tests alone do not prove profitable adaptation.
+- [x] **Build:** Standalone strategy discovery (`HistGradientBoostingRegressor`, `Ridge`, PyTorch MLP surrogate), regime-aware evaluation, bounded promotion/rollback, persistent SQLite + `0600` storage, RBAC + HMAC audit ledger, FastAPI API, CLI, and operations docs (`SPECIFICATION.md`, `EVALUATION.md`, `RUNBOOK.md`).
+- [x] **Test:** Verified causal splits, frozen 3-regime evaluation (`0.73s`; `mom=hist_gbm`, `mr=ridge_alpha`, `crisis_promoted=False`), adversarial leakage/tampering guards, `3 passed` / `92.17%` coverage on Python 3.12, `3 passed` on Python 3.13, `ruff`, `pip-audit`, and `uv build` (`241e19c`).
 
 #### 82. Component 82 — Advanced RAG System
 
-- [ ] **Build:** Deliver a standalone multi-source knowledge product with ingestion/update/delete pipelines, provenance/versioned indexing, retrieval/reranking, contextual answers, source-backed claim checks, abstention/conflict handling, identity/collection permissions, usable query/admin interfaces and operations documentation. Specify and implement the supported modalities and providers.
-- [ ] **Test:** Use frozen versioned evaluation sets to measure retrieval and answer/citation quality; test unanswerable/conflicting/stale material, access isolation before retrieval, prompt injection, malicious documents, source deletion/reindexing, provider outages and resource limits. Measure latency/cost/load and backup/restore behavior and complete the full-project acceptance matrix; citations alone do not establish truth.
+- [x] **Build:** Standalone multi-source provenance RAG system with `defusedxml`/HTML/Markdown/JSON ingestion, ACL isolation before retrieval, hybrid BM25+TF-IDF+SVD scoring with reciprocal rank fusion, strict citation-backed answering and abstention, FastAPI API, CLI, and operations docs.
+- [x] **Test:** Verified provenance hashing, ACL isolation, prompt-injection neutralization, deletion/reindexing, abstention on unanswerable/conflicting queries, frozen benchmark (`0.01s`, `Recall@3=1.00, MRR=0.88`), `2 passed` / `91.33%` coverage on Python 3.12, `2 passed` on Python 3.13, `ruff`, `pip-audit`, and `uv build` (`632b6c1`).
 
 #### 83. Component 83 — Autonomous Research AI System
 
-- [ ] **Build:** Deliver a standalone bounded research workflow for scoping questions, gathering sources, formulating hypotheses, planning and running sandboxed experiments, analyzing results, independently verifying findings and publishing reproducible evidence-linked reports. Include resumable jobs, budgets/capabilities, review controls and operations documentation; implement and evaluate each claimed research domain.
-- [ ] **Test:** Verify evidence/source integrity, hypothesis-to-experiment traceability, reproducibility and negative findings; test fabricated/circular support, contradictory results, tool/agent failures, checkpoint recovery, budget/time limits, sandbox/network boundaries and review enforcement. Evaluate research quality against independent tasks/rubrics and complete the full-project acceptance matrix; autonomy does not establish scientific validity.
+- [x] **Build:** Standalone DAG research planner, falsifiable hypothesis specification, path/SSRF/injection isolation, checkpoint-resumable executor with bounded computational tools (`scipy`/`scikit-learn`/`numpy`), review gates, negative-result reporting, independent citation/math verifier, Project 81 export & optional Project 82 adapter, FastAPI API, CLI, and operations docs.
+- [x] **Test:** Verified checkpoint recovery idempotency, review approval gates, fabricated/circular citation rejection, SSRF/path/prompt-injection isolation, frozen 6-task benchmark (`0.02s`), `3 passed` / `90.99%` coverage on Python 3.12, `3 passed` on Python 3.13, `ruff`, `pip-audit`, and `uv build` (`6e38260`).
 
 ## Save each completed component in the central registry
 

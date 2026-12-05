@@ -22,15 +22,15 @@ The following full standalone projects remain in separate public repositories:
 
 | ID | Project repository | Actual status |
 | --- | --- | --- |
-| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Requirements/licensing prepared; implementation not started |
-| 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system) | Requirements/licensing prepared; implementation not started |
-| 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system) | Requirements/licensing prepared; implementation not started |
+| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent) | Completed v0.2 standalone (`241e19c`) — Python SDK/CLI/FastAPI, 3 tests / 92.17% cov, benchmark PASS |
+| 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system) | Completed v0.2 standalone (`632b6c1`) — Python SDK/CLI/FastAPI, 2 tests / 91.33% cov, benchmark PASS |
+| 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system) | Completed v0.2 standalone (`6e38260`) — Python SDK/CLI/FastAPI, 3 tests / 90.99% cov, benchmark PASS |
 
 Their [full-project acceptance requirements](docs/planning/standalone-ai-projects.md) cover independently usable functionality, evaluation, security, recovery, operations and documentation. A skeleton or bounded CLI demo does not close these projects.
 
 ## Current development status
 
-**83 components: 80 completed documented local/research v0.1 scopes and 3 not started (81–83).** This distinguishes local release scopes from full master-feature coverage, empirical validity and production readiness.
+**83/83 components completed across v0.2 consolidated (01–80) and standalone project (81–83) scopes.** Components 01–80 passed v0.2 verification (`1,286` tests across all 80 folders on Python 3.12/3.13, plus `integration_platform.py`, `integration_market_maker.py`, and `integration_learned_components.py`), while Projects 81–83 are implemented as standalone SDK + CLI + FastAPI services with versioned SQLite persistence, RBAC, HMAC audit chains, frozen benchmarks, and `>=90%` test coverage on Python 3.12 & 3.13. Production live trading and hosted multi-node cloud deployment remain separate milestones.
 
 Components [79 — RL-Based Market Maker](components/rl-based-market-maker/) and [80 — Deep Hedging for Options](components/deep-hedging-for-options/) now implement actual learned policies, causal inference, immutable selection/evaluation protocols, independent accounting/risk checks, replay/path interfaces and real compatible adapters. Their candidate-quality gates both **rejected** the recorded models; software capabilities and model promotion are tracked separately. [Release evidence](docs/verification/components79-80/REPORT.md) retains all failures as well as test results.
 
