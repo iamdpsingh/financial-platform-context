@@ -1,0 +1,594 @@
+{
+  "schema_version": "standalone-completion-v1",
+  "recorded_at": "2026-12-09",
+  "operating_scope": "LOCAL_RELEASES_FREE_PUBLIC_SOURCES_AND_FREE_TIERS_ONLY",
+  "paid_services_required": false,
+  "project_ids": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "project_count": 15,
+  "arthaventure_allowed": false,
+  "next_phase": "ArthaVenture only after all 15 full acceptance gates and documentation close",
+  "projects": [
+    {
+      "id": 81,
+      "name": "Self-Improving AI Trading Agent",
+      "repository_name": "self-improving-ai-trading-agent",
+      "repository": "https://github.com/iamdpsingh/self-improving-ai-trading-agent",
+      "observed_base_commit": "5730c2621a6e03350b6a7d2b2e96ddf61ce0af06",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Integrate canonical exact fills into a versioned paper mode; reconcile latency, fees, cash/inventory, corporate actions and restart without rewriting legacy sessions.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/2",
+      "review_commit": "477506812a31d592d64a885c2a22761acc3975ec",
+      "tests_python312": 123,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/3",
+        "commit": "2ce6a833211688f9e64505828fbe20154fb8f431",
+        "tests_python312": 129,
+        "coverage": "91.29%"
+      }
+    },
+    {
+      "id": 82,
+      "name": "Advanced RAG System",
+      "repository_name": "advanced-rag-system",
+      "repository": "https://github.com/iamdpsingh/advanced-rag-system",
+      "observed_base_commit": "313855e5a104961bf8b7c40a61d758f88dc35420",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify free-source ingestion/capture, retention/revocation and frozen annotated evidence-quality/operational benchmarks after the empty-ACL/temporal corrections.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/advanced-rag-system/pull/1",
+      "review_commit": "f130da503c72f77de133f37b6ad8a45a8c1aff20",
+      "tests_python312": 33,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/advanced-rag-system/pull/2",
+        "commit": "c52e1220f3ca1e29405c940ce166bc3c1c183d9d",
+        "tests_python312": 39,
+        "coverage": "91.80%"
+      }
+    },
+    {
+      "id": 83,
+      "name": "Autonomous Research AI System",
+      "repository_name": "autonomous-research-ai-system",
+      "repository": "https://github.com/iamdpsingh/autonomous-research-ai-system",
+      "observed_base_commit": "77a0414d715f6d3ab4b39d85e53f0197a572cff8",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify v1 domain tools, verifier/sandbox trust boundaries and zero-external-cost operation with independent negative/failure/recovery benchmarks.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/autonomous-research-ai-system/pull/1",
+      "review_commit": "a7e3bbd31990b86dbfa89e5ed7790ac36a403d1c",
+      "tests_python312": 29,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/autonomous-research-ai-system/pull/3",
+        "commit": "ce4bae4e3de44eba4c02b96920a5616b22049146",
+        "tests_python312": 35,
+        "coverage": "93.37%"
+      }
+    },
+    {
+      "id": 84,
+      "alias": "MDP-01",
+      "name": "10-K Risk-Language Detector",
+      "repository_name": "10k-risk-language-detector",
+      "repository": "https://github.com/iamdpsingh/10k-risk-language-detector",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        17,
+        6,
+        24
+      ],
+      "tested_source": "345002a4ff5df50909dc7f74c392e2eda43af88f",
+      "plan": "docs/planning/standalone-fintech-projects.md#84",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "345002a4ff5df50909dc7f74c392e2eda43af88f",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify SEC raw capture, filing selection, section extraction/alignment and a cited issuer/year review workflow on reviewed layouts.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/2",
+      "review_commit": "b932a9145e06629f0e24f0202e59fb438bf9e2d7",
+      "tests_python312": 64,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/3",
+        "commit": "7c4cba15cdcc6d15a5b37285b1393c5a18695110",
+        "tests_python312": 74,
+        "coverage": "92.48%"
+      }
+    },
+    {
+      "id": 85,
+      "alias": "MDP-02",
+      "name": "Insider-Trade Watcher",
+      "repository_name": "insider-trade-watcher",
+      "repository": "https://github.com/iamdpsingh/insider-trade-watcher",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        18,
+        17,
+        72
+      ],
+      "tested_source": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
+      "plan": "docs/planning/standalone-fintech-projects.md#85",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "dca5aeca877b078606015dcc66b4e3c91d5168e3",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Implement safe Form4 XML normalization, owner/footnote handling and explicit amendment mapping before source-qualified cluster monitoring.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/2",
+      "review_commit": "51a2eb92a2d97b21e0c9081caadbbf0fb81aa0a5",
+      "tests_python312": 67,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/3",
+        "commit": "1b301cff26fa1ad56520aa9a6908d34b7eaa78d1",
+        "tests_python312": 77,
+        "coverage": "93.10%"
+      }
+    },
+    {
+      "id": 86,
+      "alias": "MDP-03",
+      "name": "Options Flow Scanner",
+      "repository_name": "options-flow-scanner",
+      "repository": "https://github.com/iamdpsingh/options-flow-scanner",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        28,
+        25,
+        68
+      ],
+      "tested_source": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
+      "plan": "docs/planning/standalone-fintech-projects.md#86",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "7fb2900c3df4ad4f6cb071b724109ee0f5514a6b",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify a zero-cost chain snapshot adapter, actual volume/OI coverage and unavailable behavior; retain indicative-feed limits and never infer aggressor intent.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/options-flow-scanner/pull/2",
+      "review_commit": "8a92ae2eaa079b26c76d4031b42b5c98e275ba45",
+      "tests_python312": 67,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/options-flow-scanner/pull/3",
+        "commit": "aef3a4210efbde09767c745348feca15c944a213",
+        "tests_python312": 77,
+        "coverage": "92.91%"
+      }
+    },
+    {
+      "id": 87,
+      "alias": "MDP-04",
+      "name": "Crash Replay Stress-Tester",
+      "repository_name": "crash-replay-stress-tester",
+      "repository": "https://github.com/iamdpsingh/crash-replay-stress-tester",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        61,
+        63,
+        51,
+        25
+      ],
+      "tested_source": "911652944382100b44120e24d06ae46a5fd1830a",
+      "plan": "docs/planning/standalone-fintech-projects.md#87",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "911652944382100b44120e24d06ae46a5fd1830a",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify free historical coverage and explicit corporate-action/benchmark/cost conventions; independently reconcile portfolio replay and recoverability.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/2",
+      "review_commit": "3dc6d15504e14eada0c4869b55c05523708b4ac1",
+      "tests_python312": 68,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/3",
+        "commit": "96657e794781ba89d93f40a5e968c9e12e0749ac",
+        "tests_python312": 78,
+        "coverage": "93.04%"
+      }
+    },
+    {
+      "id": 88,
+      "alias": "MDP-05",
+      "name": "Earnings-Call Tone Tracker",
+      "repository_name": "earnings-call-tone-tracker",
+      "repository": "https://github.com/iamdpsingh/earnings-call-tone-tracker",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        20,
+        31,
+        73,
+        25
+      ],
+      "tested_source": "488c23788a2fc8b803c5b8ff3468db12e929941c",
+      "plan": "docs/planning/standalone-fintech-projects.md#88",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "488c23788a2fc8b803c5b8ff3468db12e929941c",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Execute an identified free sentiment model on rights-cleared transcripts with speaker/section attribution and a frozen annotated evaluation.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/2",
+      "review_commit": "2f098b36fb19f0de1b078b72ced2e6df7dc7d70f",
+      "tests_python312": 66,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/3",
+        "commit": "14148cba9e3b0c1ff064cc2234f994bd98bf5f0d",
+        "tests_python312": 76,
+        "coverage": "92.71%"
+      }
+    },
+    {
+      "id": 89,
+      "alias": "MDP-06",
+      "name": "Sector Correlation Heatmap",
+      "repository_name": "sector-correlation-heatmap",
+      "repository": "https://github.com/iamdpsingh/sector-correlation-heatmap",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        29,
+        25,
+        54
+      ],
+      "tested_source": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
+      "plan": "docs/planning/standalone-fintech-projects.md#89",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "94ffa2a3086410b7ecf61634d6d22aed3fcd5ab0",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify free price panels, sector/proxy definitions, missingness and accessible heatmap/report workflows with independent covariance references.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/2",
+      "review_commit": "f89ee4d6a9ff51dc244216a58aea60497d36fe10",
+      "tests_python312": 66,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/3",
+        "commit": "c5764d6d968a7cb94a049d4425c79ca1d3d2a090",
+        "tests_python312": 76,
+        "coverage": "92.73%"
+      }
+    },
+    {
+      "id": 90,
+      "alias": "MDP-07",
+      "name": "Dividend Cashflow Forecaster",
+      "repository_name": "dividend-cashflow-forecaster",
+      "repository": "https://github.com/iamdpsingh/dividend-cashflow-forecaster",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        51,
+        25,
+        68,
+        72
+      ],
+      "tested_source": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
+      "plan": "docs/planning/standalone-fintech-projects.md#90",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "d6cafd2df50403b2576a0f8e2ffa5aceae367d0c",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify free declared dividend/corporate-action capture, record/payment conventions and independently reconciled forecast/actual cash flows.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/2",
+      "review_commit": "dca745a444b9c1f1ff2e6779dc3b13299423c4f7",
+      "tests_python312": 66,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/3",
+        "commit": "36561dc89558ed4da4ca42589388c0ba324c3403",
+        "tests_python312": 76,
+        "coverage": "92.65%"
+      }
+    },
+    {
+      "id": 91,
+      "alias": "MDP-08",
+      "name": "Order-Book Visualizer",
+      "repository_name": "order-book-visualizer",
+      "repository": "https://github.com/iamdpsingh/order-book-visualizer",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        32,
+        43,
+        42,
+        61
+      ],
+      "tested_source": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
+      "plan": "docs/planning/standalone-fintech-projects.md#91",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "e297dc602e4472ec0759b23e1d8ef0d725cc06b1",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Qualify ETH/USD, streaming checksums, sequence recovery and coverage beyond isolated REST snapshots.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/3",
+      "review_commit": "b829374af2ea4fc0216c5ed3d038d23c810f1906",
+      "tests_python312": 85,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/order-book-visualizer/pull/4",
+        "commit": "ee2dcd3f42b784b05b4d6c00ef76126fc91e7eda",
+        "tests_python312": 78,
+        "coverage": "92.75%"
+      }
+    },
+    {
+      "id": 92,
+      "alias": "QSP-01",
+      "name": "Backtesting Engine from Scratch",
+      "repository_name": "backtesting-engine-from-scratch",
+      "repository": "https://github.com/iamdpsingh/backtesting-engine-from-scratch",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        47,
+        61,
+        49,
+        51,
+        50
+      ],
+      "tested_source": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+      "plan": "docs/planning/standalone-fintech-projects.md#92",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "1f75b19c73f7f3f47b6ed30d3d08d37e3c2cddf8",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Implement durable mid-tape checkpoint/restart plus independent cash/position/fee/action/FX reconciliation and source/calendar/universe coverage.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/2",
+      "review_commit": "f362f926c9874533f82e55c252c232d4b3ad8fd9",
+      "tests_python312": 96,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/3",
+        "commit": "1f4983ce1c4782ff4740079e36ef07cabfdf10ab",
+        "tests_python312": 103,
+        "coverage": "91.23%"
+      }
+    },
+    {
+      "id": 93,
+      "alias": "QSP-02",
+      "name": "Option Pricer",
+      "repository_name": "option-pricer",
+      "repository": "https://github.com/iamdpsingh/option-pricer",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        28,
+        27,
+        25,
+        80
+      ],
+      "tested_source": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+      "plan": "docs/planning/standalone-fintech-projects.md#93",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "c4870a86c4839e7961b2fdbea9ca1bb2c9367ead",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Implement and evaluate calibrated surfaces/convergence and supported settlement/payoff coverage using free or operator-supplied snapshots.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/option-pricer/pull/2",
+      "review_commit": "2a23cb635899110c505db0e7f310057d4ec61f0a",
+      "tests_python312": 77,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/option-pricer/pull/3",
+        "commit": "b7878fdab679de1e548a48f12837bdc8cd53c5ed",
+        "tests_python312": 84,
+        "coverage": "92.51%"
+      }
+    },
+    {
+      "id": 94,
+      "alias": "QSP-03",
+      "name": "Robust Strategy",
+      "repository_name": "robust-strategy",
+      "repository": "https://github.com/iamdpsingh/robust-strategy",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        47,
+        49,
+        65,
+        67
+      ],
+      "tested_source": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+      "plan": "docs/planning/standalone-fintech-projects.md#94",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "d6802b93addf946722fa337556eeccfc8b1bdb6f",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Expand frozen walk-forward/regime/perturbation evaluation, complete trial provenance and independent promotion/rollback lifecycle gates.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/robust-strategy/pull/2",
+      "review_commit": "e88a3bcf4fa5add337d38c648838659a4081a811",
+      "tests_python312": 74,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/robust-strategy/pull/3",
+        "commit": "398f0459f3e1772e6e28f9abee41caf5b445aab0",
+        "tests_python312": 81,
+        "coverage": "94.72%"
+      }
+    },
+    {
+      "id": 95,
+      "alias": "QSP-04",
+      "name": "Risk Model",
+      "repository_name": "risk-model",
+      "repository": "https://github.com/iamdpsingh/risk-model",
+      "source_location": "STANDALONE_REPOSITORY",
+      "full_project_status": "IN_PROGRESS",
+      "implementation_status": "OFFLINE_DOMAIN_AND_PRIVATE_WORKSPACE",
+      "related_original_ids": [
+        54,
+        53,
+        55,
+        56,
+        59,
+        63,
+        64,
+        52
+      ],
+      "tested_source": "b2c2ceec08a63348142a221c0064b589672ed628",
+      "plan": "docs/planning/standalone-fintech-projects.md#95",
+      "runtime_registry": "standalone-runtime-projects.json",
+      "evidence": "docs/verification/fintech-20261206/REPORT.md",
+      "observed_base_commit": "b2c2ceec08a63348142a221c0064b589672ed628",
+      "full_acceptance": "OPEN",
+      "required_gates": {
+        "domain_and_financial_correctness": "OPEN",
+        "free_source_rights_capture_and_coverage": "OPEN",
+        "independent_quality_and_failure_evaluation": "OPEN",
+        "usable_interfaces_and_documentation": "OPEN",
+        "recovery_security_and_operating_qualification": "OPEN"
+      },
+      "next_work": "Implement independent risk calibration/coverage backtests, nonlinear/factor/liquidity scope and exact position/valuation reconciliation.",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/risk-model/pull/2",
+      "review_commit": "74a1d20284ca0d6b580cc71e2f2ffb07de882816",
+      "tests_python312": 74,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/risk-model/pull/3",
+        "commit": "95230c4c6d5b3875f7fce0f4f61c6c1a406416da",
+        "tests_python312": 81,
+        "coverage": "92.20%"
+      }
+    }
+  ]
+}
