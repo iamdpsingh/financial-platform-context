@@ -91,3 +91,56 @@ Projects 81–83 require the original audit key for existing databases and a new
 | 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/3) | [`95230c4c6d`](https://github.com/iamdpsingh/risk-model/commit/95230c4c6d5b3875f7fce0f4f61c6c1a406416da) | 81 | 92.20% |
 
 [Project 83's separate bootstrap review](https://github.com/iamdpsingh/autonomous-research-ai-system/pull/2) passed 41 tests, including seeded full-array comparisons. This statistical change has its own revision. The recovery reviews do not establish full provider, research quality or operating acceptance.
+
+## Filing and risk validation reviews
+
+These revisions add styled Item 1A extraction, reviewed local Form 4 import and VaR coverage studies. Their Python 3.12 suites use synthetic evidence. The Form 4 and VaR command examples also ran in their source checkouts. Full acceptance remains open.
+
+| ID | Review | Tested revision | Passed | Coverage | Remaining verification |
+|---|---|---|---:|---:|---|
+| 84 | [10-K Risk-Language Detector](https://github.com/iamdpsingh/10k-risk-language-detector/pull/4) | [`012bcb0844`](https://github.com/iamdpsingh/10k-risk-language-detector/commit/012bcb084403177b6bd6218e365f11eabcce739d) | 78 | 92.68% | Qualify Item 1A extraction and alignment on a reviewed real filing corpus. Add provenance for raw SEC capture and filing selection. |
+| 85 | [Insider-Trade Watcher](https://github.com/iamdpsingh/insider-trade-watcher/pull/4) | [`35a485c8a6`](https://github.com/iamdpsingh/insider-trade-watcher/commit/35a485c8a6f6e053e37115775d151ae8dd1ef11e) | 86 | 90.46% | Qualify original Form 4 imports against real filings and add acquisition provenance and explicit amendment linkage. |
+| 93 | [Option Pricer](https://github.com/iamdpsingh/option-pricer/pull/4) | [`3cc1f4f7c4`](https://github.com/iamdpsingh/option-pricer/commit/3cc1f4f7c4aa3b483a2e5782e36029c8a9a5dfe8) | 90 | 92.52% | Calibrate volatility surfaces against reviewed snapshots and extend convergence checks across the supported moneyness, expiry and settlement scope. |
+| 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/4) | [`7f043934ba`](https://github.com/iamdpsingh/risk-model/commit/7f043934ba5b41c46252e9d34cfe87c08d1e7c1a) | 93 | 92.59% | Verify the VaR workflow on independently reconciled frozen portfolio outcomes. Extend validation to exception independence, ES and nonlinear exposure. |
+
+## Installed workflow verification
+
+All 15 clean wheels passed the documented smoke or CLI workflow on Python 3.12. See the [tested revisions and recovery evidence](../verification/installed-standalones-2026-12-09/REPORT.md).
+
+## Backtester restart evidence
+
+Project 92 can resume an immutable tape from a signed checkpoint without replaying its prefix. The [checkpoint PR](https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/4) passed 110 Python 3.12 tests at 91.76% coverage. The [tested revision](https://github.com/iamdpsingh/backtesting-engine-from-scratch/commit/2700f816975a65b5cb244976be755afa58ffc645) reproduced the full ledger and state hash at every cut of a tape containing a duplicate and a partial fill. A separate process resumed the saved file. Source and broader real-market accounting qualification remain open.
+
+## Free inverse option activity evidence
+
+Project 86's [Deribit review](https://github.com/iamdpsingh/options-flow-scanner/pull/4) screened a live keyless BTC response. The [tested revision](https://github.com/iamdpsingh/options-flow-scanner/commit/c817ad9b329afd287133fab5a8d4f2785a08301d) passed 85 Python 3.12 tests at 92.32% coverage. It preserves fractional venue amounts, labels delayed open interest, and excludes unusable rows. The original equity-chain workflow retains its separate semantics.
+
+## Local stress, tone, sector and income workflows
+
+Each workflow ran on its repository's synthetic data and passed its documented command and full Python 3.12 tests. The central record lists the remaining source and domain criteria for each project.
+
+| ID | Review | Tested revision | Tests | Coverage |
+|---:|---|---|---:|---:|
+| 87 | [Same-session stress benchmark](https://github.com/iamdpsingh/crash-replay-stress-tester/pull/4) | [`61ce6186b6`](https://github.com/iamdpsingh/crash-replay-stress-tester/commit/61ce6186b69c388255854b1d503f137e8257fd67) | 81 | 92.75% |
+| 88 | [Offline tone inference](https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/4) | [`eaee4898e8`](https://github.com/iamdpsingh/earnings-call-tone-tracker/commit/eaee4898e8fcfe916c4f4f13ccd90e8d350171e7) | 84 | 92.70% |
+| 89 | [Terminal heatmap and CSV](https://github.com/iamdpsingh/sector-correlation-heatmap/pull/4) | [`4eddc16f8b`](https://github.com/iamdpsingh/sector-correlation-heatmap/commit/4eddc16f8bee8150d0033563c3cb62c477b31419) | 78 | 93.31% |
+| 90 | [Dividend cash reconciliation](https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/4) | [`48d391ec75`](https://github.com/iamdpsingh/dividend-cashflow-forecaster/commit/48d391ec7580db2a75ea47e971a691e32b776b68) | 79 | 92.82% |
+
+## Paper execution, recovery and venue stream evidence
+
+Paper trading reconciles simulated fills to the exact FIFO ledger. RAG verifies full snapshot bytes before restoring. The strategy workspace can apply signed reviewer decisions and roll back a prior selection. The order-book workflow validates every frame against the exchange checksum. Live BTC/USD and ETH/USD each supplied a verified snapshot and four updates. Venue data was not retained.
+
+| ID | Review | Tested revision | Python 3.12 tests |
+|---:|---|---|---:|
+| 81 | [Exact cash-only paper execution](https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/4) | [`bb087bcb44`](https://github.com/iamdpsingh/self-improving-ai-trading-agent/commit/bb087bcb447098cec15133d14d8ba07e8e3198c6) | 133 |
+| 82 | [Signed full database backup recovery](https://github.com/iamdpsingh/advanced-rag-system/pull/3) | [`3e8d35db8b`](https://github.com/iamdpsingh/advanced-rag-system/commit/3e8d35db8b9df6c30988a0cecf02237603faf24a) | 43 |
+| 91 | [Checksum-verified Kraken WebSocket snapshots and updates](https://github.com/iamdpsingh/order-book-visualizer/pull/6) | [`4904c76a42`](https://github.com/iamdpsingh/order-book-visualizer/commit/4904c76a425965cd380b50b175b2075a25e2f078) | 99 |
+| 94 | [Signed paper strategy review, activation and rollback](https://github.com/iamdpsingh/robust-strategy/pull/4) | [`18df54d1ad`](https://github.com/iamdpsingh/robust-strategy/commit/18df54d1adc7188d2a895becc8ac0290fb8c097b) | 88 |
+
+## Research report verification
+
+All 52 tests and 12 frozen deterministic benchmark tasks passed. The verifier rejects omitted hypotheses, invalid metrics and absent negative-results disclosure.
+
+| ID | Review | Tested revision | Python 3.12 tests |
+|---:|---|---|---:|
+| 83 | [Complete research reports and negative evidence](https://github.com/iamdpsingh/autonomous-research-ai-system/pull/4) | [`492de2596c`](https://github.com/iamdpsingh/autonomous-research-ai-system/commit/492de2596c5c5089dd239f3303a2bc1f2f05d41d) | 52 |

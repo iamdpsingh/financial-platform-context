@@ -1,0 +1,2084 @@
+[
+  {
+    "repository_name": "self-improving-ai-trading-agent",
+    "id": 81,
+    "sha": "58c5e5753f9e3735876a0d858ca340877d8963bb",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/self_improving_ai_trading_agent-0.4.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/python",
+          "$TEMP/src/scripts/smoke.py"
+        ],
+        "exit": 0,
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "repository_name": "advanced-rag-system",
+    "id": 82,
+    "sha": "02bde322ca7ed17b248267f0836681d40537fd56",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/advanced_rag_system-0.3.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/python",
+          "$TEMP/src/scripts/smoke.py"
+        ],
+        "exit": 0,
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "repository_name": "autonomous-research-ai-system",
+    "id": 83,
+    "sha": "2d017fa2ec984933be3bff94fa78bad878465cf8",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/autonomous_research_ai_system-1.0.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/python",
+          "$TEMP/src/scripts/smoke.py"
+        ],
+        "exit": 0,
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "repository_name": "10k-risk-language-detector",
+    "id": 84,
+    "sha": "4e8b5779ff9e15314a39bf2875d3c43fc7b1953a",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/10k_risk_language_detector-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/10k-risk-language-detector",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/10k-risk-language-detector-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/10k-risk-language-detector-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/10k-risk-language-detector-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/10k-risk-language-detector-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/10k-risk-language-detector-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/10k-risk-language-detector-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "insider-trade-watcher",
+    "id": 85,
+    "sha": "b44a042f20424e3838626fc942fce81a33ea7142",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/insider_trade_watcher-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/insider-trade-watcher",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/insider-trade-watcher-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/insider-trade-watcher-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/insider-trade-watcher-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/insider-trade-watcher-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/insider-trade-watcher-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/insider-trade-watcher-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "options-flow-scanner",
+    "id": 86,
+    "sha": "f6010b0d2b8e5115e1f1f57278bebb2a2233f76b",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/options_flow_scanner-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/options-flow-scanner",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/options-flow-scanner-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/options-flow-scanner-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/options-flow-scanner-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/options-flow-scanner-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/options-flow-scanner-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/options-flow-scanner-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "crash-replay-stress-tester",
+    "id": 87,
+    "sha": "de45cdd1ffba14d82da0020512bfc56d84aacbd4",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/crash_replay_stress_tester-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/crash-replay-stress-tester",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/crash-replay-stress-tester-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/crash-replay-stress-tester-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/crash-replay-stress-tester-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/crash-replay-stress-tester-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/crash-replay-stress-tester-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/crash-replay-stress-tester-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "earnings-call-tone-tracker",
+    "id": 88,
+    "sha": "e964a2a87c5ede47e930e808ce8ffd3a255a3ef1",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/earnings_call_tone_tracker-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/earnings-call-tone-tracker",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/earnings-call-tone-tracker-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/earnings-call-tone-tracker-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/earnings-call-tone-tracker-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/earnings-call-tone-tracker-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/earnings-call-tone-tracker-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/earnings-call-tone-tracker-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "sector-correlation-heatmap",
+    "id": 89,
+    "sha": "9092e76f44f69d619d6b3677a0f14aa628c2e64a",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/sector_correlation_heatmap-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/sector-correlation-heatmap",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/sector-correlation-heatmap-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/sector-correlation-heatmap-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/sector-correlation-heatmap-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/sector-correlation-heatmap-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/sector-correlation-heatmap-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/sector-correlation-heatmap-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "dividend-cashflow-forecaster",
+    "id": 90,
+    "sha": "11a9e26701e164e5920d040711cb731f0a9b9bb2",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/dividend_cashflow_forecaster-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/dividend-cashflow-forecaster",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/dividend-cashflow-forecaster-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/dividend-cashflow-forecaster-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/dividend-cashflow-forecaster-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/dividend-cashflow-forecaster-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/dividend-cashflow-forecaster-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/dividend-cashflow-forecaster-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "order-book-visualizer",
+    "id": 91,
+    "sha": "388b82720fa50c1e299a9f8af213318eee7c8140",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/order_book_visualizer-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/order-book-visualizer",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/order-book-visualizer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/order-book-visualizer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/order-book-visualizer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/order-book-visualizer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/order-book-visualizer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/order-book-visualizer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "backtesting-engine-from-scratch",
+    "id": 92,
+    "sha": "afe1c196b89a72f32cffdb059c90144883f7d86d",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/backtesting_engine_from_scratch-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/backtesting-engine-from-scratch",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/backtesting-engine-from-scratch-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/backtesting-engine-from-scratch-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/backtesting-engine-from-scratch-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/backtesting-engine-from-scratch-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/backtesting-engine-from-scratch-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/backtesting-engine-from-scratch-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "option-pricer",
+    "id": 93,
+    "sha": "27bb533e3187c63686550f56e29974c38d972785",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/option_pricer-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/option-pricer",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/option-pricer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/option-pricer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/option-pricer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/option-pricer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/option-pricer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/option-pricer-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "robust-strategy",
+    "id": 94,
+    "sha": "ff2bba5ab17641df536b93643030d1227d6d5df1",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/robust_strategy-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/robust-strategy",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/robust-strategy-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/robust-strategy-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/robust-strategy-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/robust-strategy-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/robust-strategy-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/robust-strategy-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "repository_name": "risk-model",
+    "id": 95,
+    "sha": "44c62f75bc1651bfade49a52905687a8c264fe12",
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "uv",
+          "build",
+          "--offline",
+          "--out-dir",
+          "$TEMP/dist"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "export",
+          "--locked",
+          "--no-dev",
+          "--no-emit-project",
+          "--output-file",
+          "$TEMP/constraints.txt"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "venv",
+          "--python",
+          "3.12",
+          "$TEMP/env"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "uv",
+          "pip",
+          "install",
+          "--offline",
+          "--python",
+          "$TEMP/env/bin/python",
+          "-r",
+          "$TEMP/constraints.txt",
+          "$TEMP/dist/risk_model-0.1.0-py3-none-any.whl"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/risk-model",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--policy",
+          "$TEMP/src/examples/policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/risk-model-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "init",
+          "--policy",
+          "$TEMP/src/examples/workspace-policy.json"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/risk-model-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "run",
+          "--file",
+          "$TEMP/src/examples/request.json",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/risk-model-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "backup",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/risk-model-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "restore",
+          "--principal",
+          "researcher",
+          "--directory",
+          "$TEMP/backup",
+          "--acknowledge-rollback"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/risk-model-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "researcher",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 0,
+        "expected": 0
+      },
+      {
+        "command": [
+          "$TEMP/env/bin/risk-model-workspace",
+          "--root",
+          "$TEMP/workspace",
+          "get",
+          "--principal",
+          "ungranted",
+          "--operation-key",
+          "release"
+        ],
+        "exit": 2,
+        "expected": 2
+      }
+    ]
+  }
+]
