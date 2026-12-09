@@ -531,7 +531,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Implement durable mid-tape checkpoint/restart plus independent cash/position/fee/action/FX reconciliation and source/calendar/universe coverage.",
+      "next_work": "Independently reconcile financing, settlement and FX on broader frozen tapes and qualify source, calendar and historical universe coverage.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/2",
       "review_commit": "f362f926c9874533f82e55c252c232d4b3ad8fd9",
@@ -547,6 +547,12 @@
         "checked_commit": "afe1c196b89a72f32cffdb059c90144883f7d86d",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "checkpoint_review": {
+        "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/4",
+        "tested_commit": "2700f816975a65b5cb244976be755afa58ffc645",
+        "tests_python312": 110,
+        "coverage": "91.76%"
       }
     },
     {

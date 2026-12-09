@@ -106,3 +106,7 @@ These revisions add styled Item 1A extraction, reviewed local Form 4 import and 
 ## Installed workflow verification
 
 All 15 clean wheels passed the documented smoke or CLI workflow on Python 3.12. See the [tested revisions and recovery evidence](../verification/installed-standalones-2026-12-09/REPORT.md).
+
+## Backtester restart evidence
+
+Project 92 can resume an immutable tape from a signed checkpoint without replaying its prefix. The [checkpoint PR](https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/4) passed 110 Python 3.12 tests at 91.76% coverage. The [tested revision](https://github.com/iamdpsingh/backtesting-engine-from-scratch/commit/2700f816975a65b5cb244976be755afa58ffc645) reproduced the full ledger and state hash at every cut of a tape containing a duplicate and a partial fill. A separate process resumed the saved file. Source and broader real-market accounting qualification remain open.
