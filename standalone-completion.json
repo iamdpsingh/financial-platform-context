@@ -346,11 +346,11 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify free venue L2 capture and explicit snapshot/update/checksum/sequence semantics; preserve recovery/coverage and usable source drilldown.",
+      "next_work": "Qualify ETH/USD, streaming checksums, sequence recovery and coverage beyond isolated REST snapshots.",
       "new_source_status": "DRAFT_REVIEW",
       "review_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/2",
-      "review_commit": "ec35adf488d60d835350085479b181d5dd310620",
-      "tests_python312": 68
+      "review_commit": "b829374af2ea4fc0216c5ed3d038d23c810f1906",
+      "tests_python312": 85
     },
     {
       "id": 92,

@@ -58,8 +58,10 @@ The table records the revisions tested locally. These reviews leave the release 
 | 88 | [Earnings-Call Tone Tracker](https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/2) | [`2f098b36fb`](https://github.com/iamdpsingh/earnings-call-tone-tracker/commit/2f098b36fb19f0de1b078b72ced2e6df7dc7d70f) | 66 |
 | 89 | [Sector Correlation Heatmap](https://github.com/iamdpsingh/sector-correlation-heatmap/pull/2) | [`f89ee4d6a9`](https://github.com/iamdpsingh/sector-correlation-heatmap/commit/f89ee4d6a9ff51dc244216a58aea60497d36fe10) | 66 |
 | 90 | [Dividend Cashflow Forecaster](https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/2) | [`dca745a444`](https://github.com/iamdpsingh/dividend-cashflow-forecaster/commit/dca745a444b9c1f1ff2e6779dc3b13299423c4f7) | 66 |
-| 91 | [Order-Book Visualizer](https://github.com/iamdpsingh/order-book-visualizer/pull/2) | [`ec35adf488`](https://github.com/iamdpsingh/order-book-visualizer/commit/ec35adf488d60d835350085479b181d5dd310620) | 68 |
+| 91 | [Order-Book Visualizer](https://github.com/iamdpsingh/order-book-visualizer/pull/2) | [`b829374af2`](https://github.com/iamdpsingh/order-book-visualizer/commit/b829374af2ea4fc0216c5ed3d038d23c810f1906) | 85 |
 | 92 | [Backtesting Engine from Scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/2) | [`f362f926c9`](https://github.com/iamdpsingh/backtesting-engine-from-scratch/commit/f362f926c9874533f82e55c252c232d4b3ad8fd9) | 96 |
 | 93 | [Option Pricer](https://github.com/iamdpsingh/option-pricer/pull/2) | [`2a23cb6358`](https://github.com/iamdpsingh/option-pricer/commit/2a23cb635899110c505db0e7f310057d4ec61f0a) | 77 |
 | 94 | [Robust Strategy](https://github.com/iamdpsingh/robust-strategy/pull/2) | [`e88a3bcf4f`](https://github.com/iamdpsingh/robust-strategy/commit/e88a3bcf4fa5add337d38c648838659a4081a811) | 74 |
 | 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/2) | [`74a1d20284`](https://github.com/iamdpsingh/risk-model/commit/74a1d20284ca0d6b580cc71e2f2ffb07de882816) | 74 |
+
+Project 91 also validated a live BTC/USD snapshot of five levels per side. The optional terminal viewer keeps raw receipts local. Streaming continuity remains open.
