@@ -302,7 +302,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify free historical coverage and explicit corporate-action/benchmark/cost conventions; independently reconcile portfolio replay and recoverability.",
+      "next_work": "Qualify real adjusted price histories, verified calendar sessions, FX and ongoing costs.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/2",
       "review_commit": "3dc6d15504e14eada0c4869b55c05523708b4ac1",
@@ -318,6 +318,12 @@
         "checked_commit": "de45cdd1ffba14d82da0020512bfc56d84aacbd4",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/4",
+        "tested_commit": "61ce6186b69c388255854b1d503f137e8257fd67",
+        "tests_python312": 81,
+        "coverage": "92.75%"
       }
     },
     {
@@ -348,7 +354,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Execute an identified free sentiment model on rights-cleared transcripts with speaker/section attribution and a frozen annotated evaluation.",
+      "next_work": "Evaluate on a reviewed transcript corpus and compare against an independent financial sentiment model.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/2",
       "review_commit": "2f098b36fb19f0de1b078b72ced2e6df7dc7d70f",
@@ -364,6 +370,12 @@
         "checked_commit": "e964a2a87c5ede47e930e808ce8ffd3a255a3ef1",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/4",
+        "tested_commit": "eaee4898e8fcfe916c4f4f13ccd90e8d350171e7",
+        "tests_python312": 84,
+        "coverage": "92.70%"
       }
     },
     {
@@ -393,7 +405,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify free price panels, sector/proxy definitions, missingness and accessible heatmap/report workflows with independent covariance references.",
+      "next_work": "Qualify sector proxies and a real adjusted price panel with known coverage.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/2",
       "review_commit": "f89ee4d6a9ff51dc244216a58aea60497d36fe10",
@@ -409,6 +421,12 @@
         "checked_commit": "9092e76f44f69d619d6b3677a0f14aa628c2e64a",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/4",
+        "tested_commit": "4eddc16f8bee8150d0033563c3cb62c477b31419",
+        "tests_python312": 78,
+        "coverage": "93.31%"
       }
     },
     {
@@ -439,7 +457,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify free declared dividend/corporate-action capture, record/payment conventions and independently reconciled forecast/actual cash flows.",
+      "next_work": "Qualify declarations and statement sources and verify entitlement, reversals, withholding and FX.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/2",
       "review_commit": "dca745a444b9c1f1ff2e6779dc3b13299423c4f7",
@@ -455,6 +473,12 @@
         "checked_commit": "11a9e26701e164e5920d040711cb731f0a9b9bb2",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/4",
+        "tested_commit": "48d391ec7580db2a75ea47e971a691e32b776b68",
+        "tests_python312": 79,
+        "coverage": "92.82%"
       }
     },
     {

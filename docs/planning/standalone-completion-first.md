@@ -114,3 +114,14 @@ Project 92 can resume an immutable tape from a signed checkpoint without replayi
 ## Free inverse option activity evidence
 
 Project 86's [Deribit review](https://github.com/iamdpsingh/options-flow-scanner/pull/4) screened a live keyless BTC response. The [tested revision](https://github.com/iamdpsingh/options-flow-scanner/commit/c817ad9b329afd287133fab5a8d4f2785a08301d) passed 85 Python 3.12 tests at 92.32% coverage. It preserves fractional venue amounts, labels delayed open interest, and excludes unusable rows. The original equity-chain workflow retains its separate semantics.
+
+## Local stress, tone, sector and income workflows
+
+Each workflow ran on its repository's synthetic data and passed its documented command and full Python 3.12 tests. The central record lists the remaining source and domain criteria for each project.
+
+| ID | Review | Tested revision | Tests | Coverage |
+|---:|---|---|---:|---:|
+| 87 | [Same-session stress benchmark](https://github.com/iamdpsingh/crash-replay-stress-tester/pull/4) | [`61ce6186b6`](https://github.com/iamdpsingh/crash-replay-stress-tester/commit/61ce6186b69c388255854b1d503f137e8257fd67) | 81 | 92.75% |
+| 88 | [Offline tone inference](https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/4) | [`eaee4898e8`](https://github.com/iamdpsingh/earnings-call-tone-tracker/commit/eaee4898e8fcfe916c4f4f13ccd90e8d350171e7) | 84 | 92.70% |
+| 89 | [Terminal heatmap and CSV](https://github.com/iamdpsingh/sector-correlation-heatmap/pull/4) | [`4eddc16f8b`](https://github.com/iamdpsingh/sector-correlation-heatmap/commit/4eddc16f8bee8150d0033563c3cb62c477b31419) | 78 | 93.31% |
+| 90 | [Dividend cash reconciliation](https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/4) | [`48d391ec75`](https://github.com/iamdpsingh/dividend-cashflow-forecaster/commit/48d391ec7580db2a75ea47e971a691e32b776b68) | 79 | 92.82% |
