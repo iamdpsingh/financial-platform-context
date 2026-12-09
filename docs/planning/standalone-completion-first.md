@@ -110,3 +110,7 @@ All 15 clean wheels passed the documented smoke or CLI workflow on Python 3.12. 
 ## Backtester restart evidence
 
 Project 92 can resume an immutable tape from a signed checkpoint without replaying its prefix. The [checkpoint PR](https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/4) passed 110 Python 3.12 tests at 91.76% coverage. The [tested revision](https://github.com/iamdpsingh/backtesting-engine-from-scratch/commit/2700f816975a65b5cb244976be755afa58ffc645) reproduced the full ledger and state hash at every cut of a tape containing a duplicate and a partial fill. A separate process resumed the saved file. Source and broader real-market accounting qualification remain open.
+
+## Free inverse option activity evidence
+
+Project 86's [Deribit review](https://github.com/iamdpsingh/options-flow-scanner/pull/4) screened a live keyless BTC response. The [tested revision](https://github.com/iamdpsingh/options-flow-scanner/commit/c817ad9b329afd287133fab5a8d4f2785a08301d) passed 85 Python 3.12 tests at 92.32% coverage. It preserves fractional venue amounts, labels delayed open interest, and excludes unusable rows. The original equity-chain workflow retains its separate semantics.

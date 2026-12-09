@@ -249,7 +249,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify a zero-cost chain snapshot adapter, actual volume/OI coverage and unavailable behavior; retain indicative-feed limits and never infer aggressor intent.",
+      "next_work": "Qualify ETH and repeated venue observations, and resolve the separate free equity-chain volume and OI coverage requirement.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/options-flow-scanner/pull/2",
       "review_commit": "8a92ae2eaa079b26c76d4031b42b5c98e275ba45",
@@ -265,6 +265,13 @@
         "checked_commit": "f6010b0d2b8e5115e1f1f57278bebb2a2233f76b",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "free_source_review": {
+        "url": "https://github.com/iamdpsingh/options-flow-scanner/pull/4",
+        "tested_commit": "c817ad9b329afd287133fab5a8d4f2785a08301d",
+        "tests_python312": 85,
+        "coverage": "92.32%",
+        "live_btc": "PASS"
       }
     },
     {
