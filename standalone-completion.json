@@ -48,6 +48,12 @@
         "commit": "2ce6a833211688f9e64505828fbe20154fb8f431",
         "tests_python312": 129,
         "coverage": "91.29%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "58c5e5753f9e3735876a0d858ca340877d8963bb",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -74,6 +80,12 @@
         "commit": "c52e1220f3ca1e29405c940ce166bc3c1c183d9d",
         "tests_python312": 39,
         "coverage": "91.80%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "02bde322ca7ed17b248267f0836681d40537fd56",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -100,6 +112,12 @@
         "commit": "ce4bae4e3de44eba4c02b96920a5616b22049146",
         "tests_python312": 35,
         "coverage": "93.37%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "2d017fa2ec984933be3bff94fa78bad878465cf8",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -145,6 +163,12 @@
         "tested_commit": "012bcb084403177b6bd6218e365f11eabcce739d",
         "tests_python312": 78,
         "coverage": "92.68%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "4e8b5779ff9e15314a39bf2875d3c43fc7b1953a",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -190,6 +214,12 @@
         "tested_commit": "35a485c8a6f6e053e37115775d151ae8dd1ef11e",
         "tests_python312": 86,
         "coverage": "90.46%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "b44a042f20424e3838626fc942fce81a33ea7142",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -229,6 +259,12 @@
         "commit": "aef3a4210efbde09767c745348feca15c944a213",
         "tests_python312": 77,
         "coverage": "92.91%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "f6010b0d2b8e5115e1f1f57278bebb2a2233f76b",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -269,6 +305,12 @@
         "commit": "96657e794781ba89d93f40a5e968c9e12e0749ac",
         "tests_python312": 78,
         "coverage": "93.04%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "de45cdd1ffba14d82da0020512bfc56d84aacbd4",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -309,6 +351,12 @@
         "commit": "14148cba9e3b0c1ff064cc2234f994bd98bf5f0d",
         "tests_python312": 76,
         "coverage": "92.71%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "e964a2a87c5ede47e930e808ce8ffd3a255a3ef1",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -348,6 +396,12 @@
         "commit": "c5764d6d968a7cb94a049d4425c79ca1d3d2a090",
         "tests_python312": 76,
         "coverage": "92.73%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "9092e76f44f69d619d6b3677a0f14aa628c2e64a",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -388,6 +442,12 @@
         "commit": "36561dc89558ed4da4ca42589388c0ba324c3403",
         "tests_python312": 76,
         "coverage": "92.65%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "11a9e26701e164e5920d040711cb731f0a9b9bb2",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -418,7 +478,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify ETH/USD, streaming checksums, sequence recovery and coverage beyond isolated REST snapshots.",
+      "next_work": "Implement venue streaming checksums, sequence recovery and coverage beyond verified REST snapshot replay.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/3",
       "review_commit": "b829374af2ea4fc0216c5ed3d038d23c810f1906",
@@ -428,6 +488,18 @@
         "commit": "ee2dcd3f42b784b05b4d6c00ef76126fc91e7eda",
         "tests_python312": 78,
         "coverage": "92.75%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "388b82720fa50c1e299a9f8af213318eee7c8140",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "receipt_replay_review": {
+        "url": "https://github.com/iamdpsingh/order-book-visualizer/pull/5",
+        "commit": "0e96b633bea3cbffe72d5c2cbe9d3a83873c283b",
+        "tests_python312": 96,
+        "eth_usd_capture_replay": "PASS"
       }
     },
     {
@@ -469,6 +541,12 @@
         "commit": "1f4983ce1c4782ff4740079e36ef07cabfdf10ab",
         "tests_python312": 103,
         "coverage": "91.23%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "afe1c196b89a72f32cffdb059c90144883f7d86d",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -515,6 +593,12 @@
         "tested_commit": "3cc1f4f7c4aa3b483a2e5782e36029c8a9a5dfe8",
         "tests_python312": 90,
         "coverage": "92.52%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "27bb533e3187c63686550f56e29974c38d972785",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -562,6 +646,12 @@
         "commit": "398f0459f3e1772e6e28f9abee41caf5b445aab0",
         "tests_python312": 81,
         "coverage": "94.72%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "ff2bba5ab17641df536b93643030d1227d6d5df1",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     },
     {
@@ -612,6 +702,12 @@
         "tested_commit": "7f043934ba5b41c46252e9d34cfe87c08d1e7c1a",
         "tests_python312": 93,
         "coverage": "92.59%"
+      },
+      "installed_workflow": {
+        "status": "PASS",
+        "checked_commit": "44c62f75bc1651bfade49a52905687a8c264fe12",
+        "python": "3.12",
+        "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
       }
     }
   ]

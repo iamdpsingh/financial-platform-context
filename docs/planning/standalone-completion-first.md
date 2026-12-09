@@ -102,3 +102,7 @@ These revisions add styled Item 1A extraction, reviewed local Form 4 import and 
 | 85 | [Insider-Trade Watcher](https://github.com/iamdpsingh/insider-trade-watcher/pull/4) | [`35a485c8a6`](https://github.com/iamdpsingh/insider-trade-watcher/commit/35a485c8a6f6e053e37115775d151ae8dd1ef11e) | 86 | 90.46% | Qualify original Form 4 imports against real filings and add acquisition provenance and explicit amendment linkage. |
 | 93 | [Option Pricer](https://github.com/iamdpsingh/option-pricer/pull/4) | [`3cc1f4f7c4`](https://github.com/iamdpsingh/option-pricer/commit/3cc1f4f7c4aa3b483a2e5782e36029c8a9a5dfe8) | 90 | 92.52% | Calibrate volatility surfaces against reviewed snapshots and extend convergence checks across the supported moneyness, expiry and settlement scope. |
 | 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/4) | [`7f043934ba`](https://github.com/iamdpsingh/risk-model/commit/7f043934ba5b41c46252e9d34cfe87c08d1e7c1a) | 93 | 92.59% | Verify the VaR workflow on independently reconciled frozen portfolio outcomes. Extend validation to exception independence, ES and nonlinear exposure. |
+
+## Installed workflow verification
+
+All 15 clean wheels passed the documented smoke or CLI workflow on Python 3.12. See the [tested revisions and recovery evidence](../verification/installed-standalones-2026-12-09/REPORT.md).
