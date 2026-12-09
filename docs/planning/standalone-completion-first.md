@@ -42,7 +42,7 @@ Fresh software baselines for 82/83 are recorded separately from full acceptance.
 
 Work through the project-owned gaps while maintaining this inventory and each repo's requirements, contracts, examples, test/evaluation evidence, setup/operation/recovery notes, supported/deferred behavior and one concrete next task. Keep financial/scientific uncertainty visible. Update the main registry/roadmap only with exact verified source/evidence, and preserve IDs 01–95. ArthaVenture development resumes only after all 15 standalone projects close their documented full-project gates.
 
-## Draft reviews for 9 December 2026
+## Pull requests for 9 December 2026
 
 The table records the revisions tested locally. These reviews leave the release criteria above open. Each wheel was built and installed in isolation and its CLI help ran successfully. Projects 81–83 also passed the same test counts under Python 3.13. The shared decimal fix in 84–95 rejects out-of-range values before rounding and isolates calculations from caller settings.
 
@@ -58,7 +58,7 @@ The table records the revisions tested locally. These reviews leave the release 
 | 88 | [Earnings-Call Tone Tracker](https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/2) | [`2f098b36fb`](https://github.com/iamdpsingh/earnings-call-tone-tracker/commit/2f098b36fb19f0de1b078b72ced2e6df7dc7d70f) | 66 |
 | 89 | [Sector Correlation Heatmap](https://github.com/iamdpsingh/sector-correlation-heatmap/pull/2) | [`f89ee4d6a9`](https://github.com/iamdpsingh/sector-correlation-heatmap/commit/f89ee4d6a9ff51dc244216a58aea60497d36fe10) | 66 |
 | 90 | [Dividend Cashflow Forecaster](https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/2) | [`dca745a444`](https://github.com/iamdpsingh/dividend-cashflow-forecaster/commit/dca745a444b9c1f1ff2e6779dc3b13299423c4f7) | 66 |
-| 91 | [Order-Book Visualizer](https://github.com/iamdpsingh/order-book-visualizer/pull/2) | [`b829374af2`](https://github.com/iamdpsingh/order-book-visualizer/commit/b829374af2ea4fc0216c5ed3d038d23c810f1906) | 85 |
+| 91 | [Order-Book Visualizer](https://github.com/iamdpsingh/order-book-visualizer/pull/3) | [`b829374af2`](https://github.com/iamdpsingh/order-book-visualizer/commit/b829374af2ea4fc0216c5ed3d038d23c810f1906) | 85 |
 | 92 | [Backtesting Engine from Scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/2) | [`f362f926c9`](https://github.com/iamdpsingh/backtesting-engine-from-scratch/commit/f362f926c9874533f82e55c252c232d4b3ad8fd9) | 96 |
 | 93 | [Option Pricer](https://github.com/iamdpsingh/option-pricer/pull/2) | [`2a23cb6358`](https://github.com/iamdpsingh/option-pricer/commit/2a23cb635899110c505db0e7f310057d4ec61f0a) | 77 |
 | 94 | [Robust Strategy](https://github.com/iamdpsingh/robust-strategy/pull/2) | [`e88a3bcf4f`](https://github.com/iamdpsingh/robust-strategy/commit/e88a3bcf4fa5add337d38c648838659a4081a811) | 74 |

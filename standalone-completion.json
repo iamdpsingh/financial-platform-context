@@ -39,7 +39,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Integrate canonical exact fills into a versioned paper mode; reconcile latency, fees, cash/inventory, corporate actions and restart without rewriting legacy sessions.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/2",
       "review_commit": "477506812a31d592d64a885c2a22761acc3975ec",
       "tests_python312": 123
@@ -59,7 +59,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify free-source ingestion/capture, retention/revocation and frozen annotated evidence-quality/operational benchmarks after the empty-ACL/temporal corrections.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/advanced-rag-system/pull/1",
       "review_commit": "f130da503c72f77de133f37b6ad8a45a8c1aff20",
       "tests_python312": 33
@@ -79,7 +79,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify v1 domain tools, verifier/sandbox trust boundaries and zero-external-cost operation with independent negative/failure/recovery benchmarks.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/autonomous-research-ai-system/pull/1",
       "review_commit": "a7e3bbd31990b86dbfa89e5ed7790ac36a403d1c",
       "tests_python312": 29
@@ -112,7 +112,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify SEC raw capture, filing selection, section extraction/alignment and a cited issuer/year review workflow on reviewed layouts.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/2",
       "review_commit": "b932a9145e06629f0e24f0202e59fb438bf9e2d7",
       "tests_python312": 64
@@ -145,7 +145,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Implement safe Form4 XML normalization, owner/footnote handling and explicit amendment mapping before source-qualified cluster monitoring.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/2",
       "review_commit": "51a2eb92a2d97b21e0c9081caadbbf0fb81aa0a5",
       "tests_python312": 67
@@ -178,7 +178,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify a zero-cost chain snapshot adapter, actual volume/OI coverage and unavailable behavior; retain indicative-feed limits and never infer aggressor intent.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/options-flow-scanner/pull/2",
       "review_commit": "8a92ae2eaa079b26c76d4031b42b5c98e275ba45",
       "tests_python312": 67
@@ -212,7 +212,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify free historical coverage and explicit corporate-action/benchmark/cost conventions; independently reconcile portfolio replay and recoverability.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/2",
       "review_commit": "3dc6d15504e14eada0c4869b55c05523708b4ac1",
       "tests_python312": 68
@@ -246,7 +246,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Execute an identified free sentiment model on rights-cleared transcripts with speaker/section attribution and a frozen annotated evaluation.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/2",
       "review_commit": "2f098b36fb19f0de1b078b72ced2e6df7dc7d70f",
       "tests_python312": 66
@@ -279,7 +279,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify free price panels, sector/proxy definitions, missingness and accessible heatmap/report workflows with independent covariance references.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/2",
       "review_commit": "f89ee4d6a9ff51dc244216a58aea60497d36fe10",
       "tests_python312": 66
@@ -313,7 +313,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify free declared dividend/corporate-action capture, record/payment conventions and independently reconciled forecast/actual cash flows.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/2",
       "review_commit": "dca745a444b9c1f1ff2e6779dc3b13299423c4f7",
       "tests_python312": 66
@@ -347,8 +347,8 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Qualify ETH/USD, streaming checksums, sequence recovery and coverage beyond isolated REST snapshots.",
-      "new_source_status": "DRAFT_REVIEW",
-      "review_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/2",
+      "new_source_status": "REVIEW_RECORDED",
+      "review_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/3",
       "review_commit": "b829374af2ea4fc0216c5ed3d038d23c810f1906",
       "tests_python312": 85
     },
@@ -382,7 +382,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Implement durable mid-tape checkpoint/restart plus independent cash/position/fee/action/FX reconciliation and source/calendar/universe coverage.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/2",
       "review_commit": "f362f926c9874533f82e55c252c232d4b3ad8fd9",
       "tests_python312": 96
@@ -416,7 +416,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Implement and evaluate calibrated surfaces/convergence and supported settlement/payoff coverage using free or operator-supplied snapshots.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/option-pricer/pull/2",
       "review_commit": "2a23cb635899110c505db0e7f310057d4ec61f0a",
       "tests_python312": 77
@@ -457,7 +457,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Expand frozen walk-forward/regime/perturbation evaluation, complete trial provenance and independent promotion/rollback lifecycle gates.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/robust-strategy/pull/2",
       "review_commit": "e88a3bcf4fa5add337d38c648838659a4081a811",
       "tests_python312": 74
@@ -495,7 +495,7 @@
         "recovery_security_and_operating_qualification": "OPEN"
       },
       "next_work": "Implement independent risk calibration/coverage backtests, nonlinear/factor/liquidity scope and exact position/valuation reconciliation.",
-      "new_source_status": "DRAFT_REVIEW",
+      "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/risk-model/pull/2",
       "review_commit": "74a1d20284ca0d6b580cc71e2f2ffb07de882816",
       "tests_python312": 74
