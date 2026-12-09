@@ -42,7 +42,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/2",
       "review_commit": "477506812a31d592d64a885c2a22761acc3975ec",
-      "tests_python312": 123
+      "tests_python312": 123,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/3",
+        "commit": "2ce6a833211688f9e64505828fbe20154fb8f431",
+        "tests_python312": 129,
+        "coverage": "91.29%"
+      }
     },
     {
       "id": 82,
@@ -62,7 +68,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/advanced-rag-system/pull/1",
       "review_commit": "f130da503c72f77de133f37b6ad8a45a8c1aff20",
-      "tests_python312": 33
+      "tests_python312": 33,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/advanced-rag-system/pull/2",
+        "commit": "c52e1220f3ca1e29405c940ce166bc3c1c183d9d",
+        "tests_python312": 39,
+        "coverage": "91.80%"
+      }
     },
     {
       "id": 83,
@@ -82,7 +94,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/autonomous-research-ai-system/pull/1",
       "review_commit": "a7e3bbd31990b86dbfa89e5ed7790ac36a403d1c",
-      "tests_python312": 29
+      "tests_python312": 29,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/autonomous-research-ai-system/pull/3",
+        "commit": "ce4bae4e3de44eba4c02b96920a5616b22049146",
+        "tests_python312": 35,
+        "coverage": "93.37%"
+      }
     },
     {
       "id": 84,
@@ -115,7 +133,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/2",
       "review_commit": "b932a9145e06629f0e24f0202e59fb438bf9e2d7",
-      "tests_python312": 64
+      "tests_python312": 64,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/3",
+        "commit": "7c4cba15cdcc6d15a5b37285b1393c5a18695110",
+        "tests_python312": 74,
+        "coverage": "92.48%"
+      }
     },
     {
       "id": 85,
@@ -148,7 +172,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/2",
       "review_commit": "51a2eb92a2d97b21e0c9081caadbbf0fb81aa0a5",
-      "tests_python312": 67
+      "tests_python312": 67,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/3",
+        "commit": "1b301cff26fa1ad56520aa9a6908d34b7eaa78d1",
+        "tests_python312": 77,
+        "coverage": "93.10%"
+      }
     },
     {
       "id": 86,
@@ -181,7 +211,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/options-flow-scanner/pull/2",
       "review_commit": "8a92ae2eaa079b26c76d4031b42b5c98e275ba45",
-      "tests_python312": 67
+      "tests_python312": 67,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/options-flow-scanner/pull/3",
+        "commit": "aef3a4210efbde09767c745348feca15c944a213",
+        "tests_python312": 77,
+        "coverage": "92.91%"
+      }
     },
     {
       "id": 87,
@@ -215,7 +251,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/2",
       "review_commit": "3dc6d15504e14eada0c4869b55c05523708b4ac1",
-      "tests_python312": 68
+      "tests_python312": 68,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/crash-replay-stress-tester/pull/3",
+        "commit": "96657e794781ba89d93f40a5e968c9e12e0749ac",
+        "tests_python312": 78,
+        "coverage": "93.04%"
+      }
     },
     {
       "id": 88,
@@ -249,7 +291,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/2",
       "review_commit": "2f098b36fb19f0de1b078b72ced2e6df7dc7d70f",
-      "tests_python312": 66
+      "tests_python312": 66,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/3",
+        "commit": "14148cba9e3b0c1ff064cc2234f994bd98bf5f0d",
+        "tests_python312": 76,
+        "coverage": "92.71%"
+      }
     },
     {
       "id": 89,
@@ -282,7 +330,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/2",
       "review_commit": "f89ee4d6a9ff51dc244216a58aea60497d36fe10",
-      "tests_python312": 66
+      "tests_python312": 66,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/sector-correlation-heatmap/pull/3",
+        "commit": "c5764d6d968a7cb94a049d4425c79ca1d3d2a090",
+        "tests_python312": 76,
+        "coverage": "92.73%"
+      }
     },
     {
       "id": 90,
@@ -316,7 +370,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/2",
       "review_commit": "dca745a444b9c1f1ff2e6779dc3b13299423c4f7",
-      "tests_python312": 66
+      "tests_python312": 66,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/3",
+        "commit": "36561dc89558ed4da4ca42589388c0ba324c3403",
+        "tests_python312": 76,
+        "coverage": "92.65%"
+      }
     },
     {
       "id": 91,
@@ -350,7 +410,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/3",
       "review_commit": "b829374af2ea4fc0216c5ed3d038d23c810f1906",
-      "tests_python312": 85
+      "tests_python312": 85,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/order-book-visualizer/pull/4",
+        "commit": "ee2dcd3f42b784b05b4d6c00ef76126fc91e7eda",
+        "tests_python312": 78,
+        "coverage": "92.75%"
+      }
     },
     {
       "id": 92,
@@ -385,7 +451,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/2",
       "review_commit": "f362f926c9874533f82e55c252c232d4b3ad8fd9",
-      "tests_python312": 96
+      "tests_python312": 96,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/3",
+        "commit": "1f4983ce1c4782ff4740079e36ef07cabfdf10ab",
+        "tests_python312": 103,
+        "coverage": "91.23%"
+      }
     },
     {
       "id": 93,
@@ -419,7 +491,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/option-pricer/pull/2",
       "review_commit": "2a23cb635899110c505db0e7f310057d4ec61f0a",
-      "tests_python312": 77
+      "tests_python312": 77,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/option-pricer/pull/3",
+        "commit": "b7878fdab679de1e548a48f12837bdc8cd53c5ed",
+        "tests_python312": 84,
+        "coverage": "92.51%"
+      }
     },
     {
       "id": 94,
@@ -460,7 +538,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/robust-strategy/pull/2",
       "review_commit": "e88a3bcf4fa5add337d38c648838659a4081a811",
-      "tests_python312": 74
+      "tests_python312": 74,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/robust-strategy/pull/3",
+        "commit": "398f0459f3e1772e6e28f9abee41caf5b445aab0",
+        "tests_python312": 81,
+        "coverage": "94.72%"
+      }
     },
     {
       "id": 95,
@@ -498,7 +582,13 @@
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/risk-model/pull/2",
       "review_commit": "74a1d20284ca0d6b580cc71e2f2ffb07de882816",
-      "tests_python312": 74
+      "tests_python312": 74,
+      "recovery_review": {
+        "url": "https://github.com/iamdpsingh/risk-model/pull/3",
+        "commit": "95230c4c6d5b3875f7fce0f4f61c6c1a406416da",
+        "tests_python312": 81,
+        "coverage": "92.20%"
+      }
     }
   ]
 }

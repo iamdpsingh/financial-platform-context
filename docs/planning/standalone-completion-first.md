@@ -65,3 +65,29 @@ The table records the revisions tested locally. These reviews leave the release 
 | 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/2) | [`74a1d20284`](https://github.com/iamdpsingh/risk-model/commit/74a1d20284ca0d6b580cc71e2f2ffb07de882816) | 74 |
 
 Project 91 also validated a live BTC/USD snapshot of five levels per side. The optional terminal viewer keeps raw receipts local. Streaming continuity remains open.
+
+## Workspace security and recovery reviews
+
+These independent topic branches passed 1,164 tests across 15 local suites. The counts apply to the listed commits, which can have different base revisions from the earlier reviews. Do not add the earlier totals to these counts or treat a PR as a merged dependency.
+
+Projects 81–83 require the original audit key for existing databases and a new backup destination. Projects 84–95 revalidate workspace grants and file privacy before protected operations and restore from a verified private copy. Eight regression cases failed on each of the previous 12 workspace implementations. The new tests also cover replacement of an external backup at SQLite open time.
+
+| ID | Recovery review | Revision | Tests passed | Coverage |
+|---|---|---|---:|---:|
+| 81 | [Self-Improving AI Trading Agent](https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/3) | [`2ce6a83321`](https://github.com/iamdpsingh/self-improving-ai-trading-agent/commit/2ce6a833211688f9e64505828fbe20154fb8f431) | 129 | 91.29% |
+| 82 | [Advanced RAG System](https://github.com/iamdpsingh/advanced-rag-system/pull/2) | [`c52e1220f3`](https://github.com/iamdpsingh/advanced-rag-system/commit/c52e1220f3ca1e29405c940ce166bc3c1c183d9d) | 39 | 91.80% |
+| 83 | [Autonomous Research AI System](https://github.com/iamdpsingh/autonomous-research-ai-system/pull/3) | [`ce4bae4e3d`](https://github.com/iamdpsingh/autonomous-research-ai-system/commit/ce4bae4e3de44eba4c02b96920a5616b22049146) | 35 | 93.37% |
+| 84 | [10-K Risk-Language Detector](https://github.com/iamdpsingh/10k-risk-language-detector/pull/3) | [`7c4cba15cd`](https://github.com/iamdpsingh/10k-risk-language-detector/commit/7c4cba15cdcc6d15a5b37285b1393c5a18695110) | 74 | 92.48% |
+| 85 | [Insider-Trade Watcher](https://github.com/iamdpsingh/insider-trade-watcher/pull/3) | [`1b301cff26`](https://github.com/iamdpsingh/insider-trade-watcher/commit/1b301cff26fa1ad56520aa9a6908d34b7eaa78d1) | 77 | 93.10% |
+| 86 | [Options Flow Scanner](https://github.com/iamdpsingh/options-flow-scanner/pull/3) | [`aef3a4210e`](https://github.com/iamdpsingh/options-flow-scanner/commit/aef3a4210efbde09767c745348feca15c944a213) | 77 | 92.91% |
+| 87 | [Crash Replay Stress-Tester](https://github.com/iamdpsingh/crash-replay-stress-tester/pull/3) | [`96657e7947`](https://github.com/iamdpsingh/crash-replay-stress-tester/commit/96657e794781ba89d93f40a5e968c9e12e0749ac) | 78 | 93.04% |
+| 88 | [Earnings-Call Tone Tracker](https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/3) | [`14148cba9e`](https://github.com/iamdpsingh/earnings-call-tone-tracker/commit/14148cba9e3b0c1ff064cc2234f994bd98bf5f0d) | 76 | 92.71% |
+| 89 | [Sector Correlation Heatmap](https://github.com/iamdpsingh/sector-correlation-heatmap/pull/3) | [`c5764d6d96`](https://github.com/iamdpsingh/sector-correlation-heatmap/commit/c5764d6d968a7cb94a049d4425c79ca1d3d2a090) | 76 | 92.73% |
+| 90 | [Dividend Cashflow Forecaster](https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/3) | [`36561dc895`](https://github.com/iamdpsingh/dividend-cashflow-forecaster/commit/36561dc89558ed4da4ca42589388c0ba324c3403) | 76 | 92.65% |
+| 91 | [Order-Book Visualizer](https://github.com/iamdpsingh/order-book-visualizer/pull/4) | [`ee2dcd3f42`](https://github.com/iamdpsingh/order-book-visualizer/commit/ee2dcd3f42b784b05b4d6c00ef76126fc91e7eda) | 78 | 92.75% |
+| 92 | [Backtesting Engine from Scratch](https://github.com/iamdpsingh/backtesting-engine-from-scratch/pull/3) | [`1f4983ce1c`](https://github.com/iamdpsingh/backtesting-engine-from-scratch/commit/1f4983ce1c4782ff4740079e36ef07cabfdf10ab) | 103 | 91.23% |
+| 93 | [Option Pricer](https://github.com/iamdpsingh/option-pricer/pull/3) | [`b7878fdab6`](https://github.com/iamdpsingh/option-pricer/commit/b7878fdab679de1e548a48f12837bdc8cd53c5ed) | 84 | 92.51% |
+| 94 | [Robust Strategy](https://github.com/iamdpsingh/robust-strategy/pull/3) | [`398f0459f3`](https://github.com/iamdpsingh/robust-strategy/commit/398f0459f3e1772e6e28f9abee41caf5b445aab0) | 81 | 94.72% |
+| 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/3) | [`95230c4c6d`](https://github.com/iamdpsingh/risk-model/commit/95230c4c6d5b3875f7fce0f4f61c6c1a406416da) | 81 | 92.20% |
+
+[Project 83's separate bootstrap review](https://github.com/iamdpsingh/autonomous-research-ai-system/pull/2) passed 41 tests, including seeded full-array comparisons. This statistical change has its own revision. The recovery reviews do not establish full provider, research quality or operating acceptance.
