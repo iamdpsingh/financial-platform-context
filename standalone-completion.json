@@ -112,7 +112,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify v1 domain tools, verifier/sandbox trust boundaries and zero-external-cost operation with independent negative/failure/recovery benchmarks.",
+      "next_work": "Evaluate independent research quality on reviewed corpora and qualify local workspace and tool boundaries.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/autonomous-research-ai-system/pull/1",
       "review_commit": "a7e3bbd31990b86dbfa89e5ed7790ac36a403d1c",
@@ -128,6 +128,11 @@
         "checked_commit": "2d017fa2ec984933be3bff94fa78bad878465cf8",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "latest_workflow_review": {
+        "url": "https://github.com/iamdpsingh/autonomous-research-ai-system/pull/4",
+        "tested_commit": "492de2596c5c5089dd239f3303a2bc1f2f05d41d",
+        "tests_python312": 52
       }
     },
     {

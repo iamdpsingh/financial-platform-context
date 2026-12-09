@@ -136,3 +136,11 @@ Paper trading reconciles simulated fills to the exact FIFO ledger. RAG verifies 
 | 82 | [Signed full database backup recovery](https://github.com/iamdpsingh/advanced-rag-system/pull/3) | [`3e8d35db8b`](https://github.com/iamdpsingh/advanced-rag-system/commit/3e8d35db8b9df6c30988a0cecf02237603faf24a) | 43 |
 | 91 | [Checksum-verified Kraken WebSocket snapshots and updates](https://github.com/iamdpsingh/order-book-visualizer/pull/6) | [`4904c76a42`](https://github.com/iamdpsingh/order-book-visualizer/commit/4904c76a425965cd380b50b175b2075a25e2f078) | 99 |
 | 94 | [Signed paper strategy review, activation and rollback](https://github.com/iamdpsingh/robust-strategy/pull/4) | [`18df54d1ad`](https://github.com/iamdpsingh/robust-strategy/commit/18df54d1adc7188d2a895becc8ac0290fb8c097b) | 88 |
+
+## Research report verification
+
+All 52 tests and 12 frozen deterministic benchmark tasks passed. The verifier rejects omitted hypotheses, invalid metrics and absent negative-results disclosure.
+
+| ID | Review | Tested revision | Python 3.12 tests |
+|---:|---|---|---:|
+| 83 | [Complete research reports and negative evidence](https://github.com/iamdpsingh/autonomous-research-ai-system/pull/4) | [`492de2596c`](https://github.com/iamdpsingh/autonomous-research-ai-system/commit/492de2596c5c5089dd239f3303a2bc1f2f05d41d) | 52 |
