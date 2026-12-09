@@ -499,7 +499,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Implement and evaluate calibrated surfaces/convergence and supported settlement/payoff coverage using free or operator-supplied snapshots.",
+      "next_work": "Calibrate volatility surfaces against reviewed snapshots and extend convergence checks across the supported moneyness, expiry and settlement scope.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/option-pricer/pull/2",
       "review_commit": "2a23cb635899110c505db0e7f310057d4ec61f0a",
@@ -509,6 +509,12 @@
         "commit": "b7878fdab679de1e548a48f12837bdc8cd53c5ed",
         "tests_python312": 84,
         "coverage": "92.51%"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/option-pricer/pull/4",
+        "tested_commit": "3cc1f4f7c4aa3b483a2e5782e36029c8a9a5dfe8",
+        "tests_python312": 90,
+        "coverage": "92.52%"
       }
     },
     {
