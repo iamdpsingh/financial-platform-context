@@ -1,0 +1,231 @@
+{
+  "schema_version": "standalone-release-index-v1",
+  "date": "2026-12-10",
+  "releases": [
+    {
+      "name": "Self-Improving AI Trading Agent",
+      "repository": "https://github.com/iamdpsingh/self-improving-ai-trading-agent",
+      "id": 81,
+      "url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "58c5e5753f9e3735876a0d858ca340877d8963bb",
+      "package_version": "0.4.0",
+      "asset_digests": {
+        "self_improving_ai_trading_agent-0.4.0-py3-none-any.whl": "sha256:fa7c48c40fbed6c1884b669cc1be461085c5215260b1c49ce663e25035fb1b66",
+        "self_improving_ai_trading_agent-0.4.0.tar.gz": "sha256:f1f1b5ae5f8cdb5cba3c2e7e3feb1a50bab7c1d6e3d03914da9246a4f6b2b2ae",
+        "SHA256SUMS.txt": "sha256:39fd3ae8c2d93dd303b2afc1789bd4222b27f41c52ec3a999dc2a9c9cf15c69b",
+        "verification.json": "sha256:1405aaaf7e9f392f044f9b3adbcddd2e6bbbb685703343b1e6bf9fe2b3ed01ab"
+      }
+    },
+    {
+      "name": "Advanced RAG System",
+      "repository": "https://github.com/iamdpsingh/advanced-rag-system",
+      "id": 82,
+      "url": "https://github.com/iamdpsingh/advanced-rag-system/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "02bde322ca7ed17b248267f0836681d40537fd56",
+      "package_version": "0.3.0",
+      "asset_digests": {
+        "advanced_rag_system-0.3.0-py3-none-any.whl": "sha256:57fae65fda03a357bdaec79fad26a8003ad1f2140ec7030b807fa0aee4ca057d",
+        "advanced_rag_system-0.3.0.tar.gz": "sha256:b71a625299534f40260d141f170a381b5bfbaeb29944efc615100c932b648e4e",
+        "SHA256SUMS.txt": "sha256:f30536b400abfbccc1017c403f65903acc3d2a039ea3b01a51709b264e43ae9c",
+        "verification.json": "sha256:f60d45161e1988863316d674f647885905717b782ce7a8964a7b4fd53fc4b977"
+      }
+    },
+    {
+      "name": "Autonomous Research AI System",
+      "repository": "https://github.com/iamdpsingh/autonomous-research-ai-system",
+      "id": 83,
+      "url": "https://github.com/iamdpsingh/autonomous-research-ai-system/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "2d017fa2ec984933be3bff94fa78bad878465cf8",
+      "package_version": "1.0.0",
+      "asset_digests": {
+        "autonomous_research_ai_system-1.0.0-py3-none-any.whl": "sha256:b0a8afb3837c3896f7870bbcd102e57d597d867a6d35e715981d4903011d1542",
+        "autonomous_research_ai_system-1.0.0.tar.gz": "sha256:a7bf9d2491df37a81e95134905d5a65331d4e119c751e9cc5cf661e2d918dace",
+        "SHA256SUMS.txt": "sha256:f1101c962abd4563e4bc17a817690d479306c41f77aca26bee5e6a6c93b154dc",
+        "verification.json": "sha256:9081afe4cef665c56a52635ad2bcb3a5e08ceed3dafa5178046f20c06d2fa05b"
+      }
+    },
+    {
+      "name": "10-K Risk-Language Detector",
+      "repository": "https://github.com/iamdpsingh/10k-risk-language-detector",
+      "id": 84,
+      "url": "https://github.com/iamdpsingh/10k-risk-language-detector/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "4e8b5779ff9e15314a39bf2875d3c43fc7b1953a",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "10k_risk_language_detector-0.1.0-py3-none-any.whl": "sha256:cd5fa92264588a770da8682d26157715cb902486edaed17399dd4b9f3eab31a8",
+        "10k_risk_language_detector-0.1.0.tar.gz": "sha256:97dafe3b6ee746249199142cce5bb86fdaebfd5172357ec9ff2dad35b1842675",
+        "SHA256SUMS.txt": "sha256:89b7423d4bbb4ab14cf7b808ee9f971cfb576a68b30aa9d78294334bf1f66b76",
+        "verification.json": "sha256:079e6833feaaaf0a616a695fcdb8dedc7e34674eb0bcae6f33c0c01a687551b5"
+      }
+    },
+    {
+      "name": "Insider-Trade Watcher",
+      "repository": "https://github.com/iamdpsingh/insider-trade-watcher",
+      "id": 85,
+      "url": "https://github.com/iamdpsingh/insider-trade-watcher/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "b44a042f20424e3838626fc942fce81a33ea7142",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "insider_trade_watcher-0.1.0-py3-none-any.whl": "sha256:ec04b59d282b729e6816e26d926ba68532151bb801933f4b735cb381585639b1",
+        "insider_trade_watcher-0.1.0.tar.gz": "sha256:65679b29b5f3a5102bd6e802edbe6c0a7224f83dfcd65541d24853123def0623",
+        "SHA256SUMS.txt": "sha256:f70b032921ed6e94b3c3dd5c3f6b90f6578d08bce6110b585d7abcfda9e5f6e9",
+        "verification.json": "sha256:9c6e4537f6a3d5de340dc76b36b1eb5a7bbd678934050204de20e56f5fbd705c"
+      }
+    },
+    {
+      "name": "Options Flow Scanner",
+      "repository": "https://github.com/iamdpsingh/options-flow-scanner",
+      "id": 86,
+      "url": "https://github.com/iamdpsingh/options-flow-scanner/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "c6ff75359b09ef6da57548ef2730cc81b015c4f6",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "options_flow_scanner-0.1.0-py3-none-any.whl": "sha256:f844faf3f6b90e1ecb26379046efa3593b9db1dd75ceb3ff92b02920c12ddc15",
+        "options_flow_scanner-0.1.0.tar.gz": "sha256:72b2b3f479c6e0e98a2e90e2cdc7ecb066f3459088ad0bb410388d8878f985c4",
+        "SHA256SUMS.txt": "sha256:4ffe5526cb02e9d04e422ba31dca482c6ff59350bddeb9d9c8f1ceae7df6e0a1",
+        "verification.json": "sha256:96ab0986e4ae655f51670086f5b44b73ca93504017ce6e33651f606aa34f359d"
+      }
+    },
+    {
+      "name": "Crash Replay Stress-Tester",
+      "repository": "https://github.com/iamdpsingh/crash-replay-stress-tester",
+      "id": 87,
+      "url": "https://github.com/iamdpsingh/crash-replay-stress-tester/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "de45cdd1ffba14d82da0020512bfc56d84aacbd4",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "crash_replay_stress_tester-0.1.0-py3-none-any.whl": "sha256:a450fb9645535d019050040af45c83fc703a7fafd15cb31bb7b76ffd18c9367a",
+        "crash_replay_stress_tester-0.1.0.tar.gz": "sha256:9470c44efea39255f4f91cc9a97ce3582eca4e96a26c8dd4681ce45cc9a09e8c",
+        "SHA256SUMS.txt": "sha256:967580f2cce7f0a922633f366e643b48adb0ba833fb3ff862f400b47ac93cd5c",
+        "verification.json": "sha256:11a984bfb7f87574bb03c4eea92da76a21ab958240061ddb11ef95ce54a493c6"
+      }
+    },
+    {
+      "name": "Earnings-Call Tone Tracker",
+      "repository": "https://github.com/iamdpsingh/earnings-call-tone-tracker",
+      "id": 88,
+      "url": "https://github.com/iamdpsingh/earnings-call-tone-tracker/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "e964a2a87c5ede47e930e808ce8ffd3a255a3ef1",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "earnings_call_tone_tracker-0.1.0-py3-none-any.whl": "sha256:a88dcfd787aa80c8b2456631168792817e0d01db87439d12e1802bab7ea934bf",
+        "earnings_call_tone_tracker-0.1.0.tar.gz": "sha256:3339ae273af47c255b3edbe72b5accd3d9661082b283a713427c9d6d1cbf7214",
+        "SHA256SUMS.txt": "sha256:4b18eb80d3cef123942027698a09a691a96261693e32bdef67b190c4fe0deeda",
+        "verification.json": "sha256:3e63997ed4e61aeeee4e1d55e7ee0b31d61191b7dc75e6b439397edc26091562"
+      }
+    },
+    {
+      "name": "Sector Correlation Heatmap",
+      "repository": "https://github.com/iamdpsingh/sector-correlation-heatmap",
+      "id": 89,
+      "url": "https://github.com/iamdpsingh/sector-correlation-heatmap/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "9092e76f44f69d619d6b3677a0f14aa628c2e64a",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "sector_correlation_heatmap-0.1.0-py3-none-any.whl": "sha256:ad880713c6a0d6bf1a10ff56bdfd0fabc361668f24b82b193a150dd2cf7394bd",
+        "sector_correlation_heatmap-0.1.0.tar.gz": "sha256:8e170b887822a6b1edb9e3aae7b703cd23952d481ad92f6647f3245da479bafc",
+        "SHA256SUMS.txt": "sha256:9fa22597a84c92d455bddb06b14f08559c63d07d77fffe571433a5ee135310f8",
+        "verification.json": "sha256:2721bb1822febca23e374d83838c27ca466bdb7815f5ef1a9f66c237f3f8f0d4"
+      }
+    },
+    {
+      "name": "Dividend Cashflow Forecaster",
+      "repository": "https://github.com/iamdpsingh/dividend-cashflow-forecaster",
+      "id": 90,
+      "url": "https://github.com/iamdpsingh/dividend-cashflow-forecaster/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "11a9e26701e164e5920d040711cb731f0a9b9bb2",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "dividend_cashflow_forecaster-0.1.0-py3-none-any.whl": "sha256:ea66e330ab06415deb69124100fa9703f1c219d92275c414fd34c4f915c6f49d",
+        "dividend_cashflow_forecaster-0.1.0.tar.gz": "sha256:f7dd1043020de14b562ae40d45ff0ea25318a8c95ce658ea73ea7c432126c842",
+        "SHA256SUMS.txt": "sha256:e99323cb20477cc32ee3cef0c1dee012a6e4a2c792742148b9c7a9bf7e2e9bd8",
+        "verification.json": "sha256:46910c123d1583521041d68f6e3459fc80de57d5ba8241bfdbedbb261b77edd4"
+      }
+    },
+    {
+      "name": "Order-Book Visualizer",
+      "repository": "https://github.com/iamdpsingh/order-book-visualizer",
+      "id": 91,
+      "url": "https://github.com/iamdpsingh/order-book-visualizer/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "55d9c3d973290111efc651e53aef5ba138dad1d0",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "order_book_visualizer-0.1.0-py3-none-any.whl": "sha256:6424465584a1f910bf1a64037b7aae924f75a42d495131d3b817ba87a3274ad2",
+        "order_book_visualizer-0.1.0.tar.gz": "sha256:5e8e0785b0651f174ccbb53a8ff4606b82b6e8e7bd8da022b2f178a47f0b77ae",
+        "SHA256SUMS.txt": "sha256:ec0af43a92deecba6c3ba34a3c9881e120ffec05214c971632fc04626db81673",
+        "verification.json": "sha256:f4a1b659e87e6c9a720a39ec54d1d1231d025a6e3f32062b20c1df33c6800370"
+      }
+    },
+    {
+      "name": "Backtesting Engine from Scratch",
+      "repository": "https://github.com/iamdpsingh/backtesting-engine-from-scratch",
+      "id": 92,
+      "url": "https://github.com/iamdpsingh/backtesting-engine-from-scratch/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "19c8a6a7eb20630140a338c07776277cb616a0c0",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "backtesting_engine_from_scratch-0.1.0-py3-none-any.whl": "sha256:80baf0a2a8a6cc1c875e9844d4c2f83672b66f46598e934c237df0988114241c",
+        "backtesting_engine_from_scratch-0.1.0.tar.gz": "sha256:e5d2a1e34b3504f87c62c697303334e7dab1bd5ee5173b9c708ce94806130093",
+        "SHA256SUMS.txt": "sha256:515820aaa14f2b50a17b441aa9530a30a7e7c4c92e5a552bd375c3fc891e85f2",
+        "verification.json": "sha256:eae8410ec274b0115792b0947c6befe0b7a444b8845de0fb33972ca64436d9d9"
+      }
+    },
+    {
+      "name": "Option Pricer",
+      "repository": "https://github.com/iamdpsingh/option-pricer",
+      "id": 93,
+      "url": "https://github.com/iamdpsingh/option-pricer/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "27bb533e3187c63686550f56e29974c38d972785",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "option_pricer-0.1.0-py3-none-any.whl": "sha256:48d7508e72d4a125383d37cb243d977699632ac3b696530c684982a5e8150ecd",
+        "option_pricer-0.1.0.tar.gz": "sha256:acac00e07d35ee49498338d226948a6abd047722245eea571f8531b605b968bb",
+        "SHA256SUMS.txt": "sha256:000814c8dc9889e8463843d6c31a46ac1614d19e681236eba7dfcdf467083365",
+        "verification.json": "sha256:9fad579ee9575beb260de896c86ce8d9182c2a473dcf36a9e0c4b71c6b5bfed1"
+      }
+    },
+    {
+      "name": "Robust Strategy",
+      "repository": "https://github.com/iamdpsingh/robust-strategy",
+      "id": 94,
+      "url": "https://github.com/iamdpsingh/robust-strategy/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "ff2bba5ab17641df536b93643030d1227d6d5df1",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "robust_strategy-0.1.0-py3-none-any.whl": "sha256:8d0bd918a734a27ca74e4a2faba6b65df30a74458188232ca180644a9d86c190",
+        "robust_strategy-0.1.0.tar.gz": "sha256:cea48799ae1e35a932ed47a00a5d79e42bb567ed9d45ae306cc8fa7b7f43ab38",
+        "SHA256SUMS.txt": "sha256:a89ede02d99924b0d88cf119d4ba2283511dfe161ccfcce7e20e79e7fa34fd34",
+        "verification.json": "sha256:65d98681400f217502acdeb508636affe59f5a14d4ce37c0f401d60700e38705"
+      }
+    },
+    {
+      "name": "Risk Model",
+      "repository": "https://github.com/iamdpsingh/risk-model",
+      "id": 95,
+      "url": "https://github.com/iamdpsingh/risk-model/releases/tag/standalone-2026.12.10",
+      "tag": "standalone-2026.12.10",
+      "tested_commit": "44c62f75bc1651bfade49a52905687a8c264fe12",
+      "package_version": "0.1.0",
+      "asset_digests": {
+        "risk_model-0.1.0-py3-none-any.whl": "sha256:816277f52089c4e9d6464e7f09459f9d198118f4d1248b54053abe9b7d1b2487",
+        "risk_model-0.1.0.tar.gz": "sha256:b064ddf9ece4da6abd671200f4d6fe84c100455b2c694a9f99e73db126f66c13",
+        "SHA256SUMS.txt": "sha256:d6eb5d9c51818734f94c9d95ffdb3ceca38be71524fc99da0fa04357e1c041f4",
+        "verification.json": "sha256:e302143934c4c28d340091bf5482a122cbecae47e636bd96c40151f60ba66c8b"
+      }
+    }
+  ]
+}

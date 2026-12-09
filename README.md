@@ -100,3 +100,7 @@ The twelve independent projects are first-class components **84–95**, alongsid
 ## Standalone-first and free-only direction — 2026-12-09
 
 Complete all **15 standalone projects 81–95**, with proper documentation and their full acceptance evidence, before beginning ArthaVenture. The operating target is local releases using free public sources/free tiers; no paid service is required. Follow [completion order and gaps](docs/planning/standalone-completion-first.md), [free data policy](docs/planning/FREE_DATA_POLICY.md) and [machine completion state](standalone-completion.json). ArthaVenture remains on hold; passing bounded software checks does not close the full standalone requirements.
+
+## Published standalone releases
+
+[Install projects 81–95 from their 10 December 2026 releases](docs/releases/STANDALONE-2026.12.10.md).
