@@ -38,7 +38,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Integrate canonical exact fills into a versioned paper mode; reconcile latency, fees, cash/inventory, corporate actions and restart without rewriting legacy sessions.",
+      "next_work": "Qualify broader fills, instruments, real market input coverage and persistent sessions.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/2",
       "review_commit": "477506812a31d592d64a885c2a22761acc3975ec",
@@ -54,6 +54,11 @@
         "checked_commit": "58c5e5753f9e3735876a0d858ca340877d8963bb",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "latest_workflow_review": {
+        "url": "https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/4",
+        "tested_commit": "bb087bcb447098cec15133d14d8ba07e8e3198c6",
+        "tests_python312": 133
       }
     },
     {
@@ -70,7 +75,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify free-source ingestion/capture, retention/revocation and frozen annotated evidence-quality/operational benchmarks after the empty-ACL/temporal corrections.",
+      "next_work": "Validate retrieval quality and local source retention with an independently reviewed corpus.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/advanced-rag-system/pull/1",
       "review_commit": "f130da503c72f77de133f37b6ad8a45a8c1aff20",
@@ -86,6 +91,11 @@
         "checked_commit": "02bde322ca7ed17b248267f0836681d40537fd56",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "latest_workflow_review": {
+        "url": "https://github.com/iamdpsingh/advanced-rag-system/pull/3",
+        "tested_commit": "3e8d35db8b9df6c30988a0cecf02237603faf24a",
+        "tests_python312": 43
       }
     },
     {
@@ -509,7 +519,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Implement venue streaming checksums, sequence recovery and coverage beyond verified REST snapshot replay.",
+      "next_work": "Qualify sustained live coverage, reproducible recorded-feed replay and long-run resource limits.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/order-book-visualizer/pull/3",
       "review_commit": "b829374af2ea4fc0216c5ed3d038d23c810f1906",
@@ -531,6 +541,11 @@
         "commit": "0e96b633bea3cbffe72d5c2cbe9d3a83873c283b",
         "tests_python312": 96,
         "eth_usd_capture_replay": "PASS"
+      },
+      "latest_workflow_review": {
+        "url": "https://github.com/iamdpsingh/order-book-visualizer/pull/6",
+        "tested_commit": "4904c76a425965cd380b50b175b2075a25e2f078",
+        "tests_python312": 99
       }
     },
     {
@@ -673,7 +688,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Expand frozen walk-forward/regime/perturbation evaluation, complete trial provenance and independent promotion/rollback lifecycle gates.",
+      "next_work": "Evaluate frozen walk-forward and regime tests and independently qualify promotion against real data.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/robust-strategy/pull/2",
       "review_commit": "e88a3bcf4fa5add337d38c648838659a4081a811",
@@ -689,6 +704,11 @@
         "checked_commit": "ff2bba5ab17641df536b93643030d1227d6d5df1",
         "python": "3.12",
         "evidence": "docs/verification/installed-standalones-2026-12-09/results.json"
+      },
+      "latest_workflow_review": {
+        "url": "https://github.com/iamdpsingh/robust-strategy/pull/4",
+        "tested_commit": "18df54d1adc7188d2a895becc8ac0290fb8c097b",
+        "tests_python312": 88
       }
     },
     {

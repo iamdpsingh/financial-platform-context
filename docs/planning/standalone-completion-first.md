@@ -125,3 +125,14 @@ Each workflow ran on its repository's synthetic data and passed its documented c
 | 88 | [Offline tone inference](https://github.com/iamdpsingh/earnings-call-tone-tracker/pull/4) | [`eaee4898e8`](https://github.com/iamdpsingh/earnings-call-tone-tracker/commit/eaee4898e8fcfe916c4f4f13ccd90e8d350171e7) | 84 | 92.70% |
 | 89 | [Terminal heatmap and CSV](https://github.com/iamdpsingh/sector-correlation-heatmap/pull/4) | [`4eddc16f8b`](https://github.com/iamdpsingh/sector-correlation-heatmap/commit/4eddc16f8bee8150d0033563c3cb62c477b31419) | 78 | 93.31% |
 | 90 | [Dividend cash reconciliation](https://github.com/iamdpsingh/dividend-cashflow-forecaster/pull/4) | [`48d391ec75`](https://github.com/iamdpsingh/dividend-cashflow-forecaster/commit/48d391ec7580db2a75ea47e971a691e32b776b68) | 79 | 92.82% |
+
+## Paper execution, recovery and venue stream evidence
+
+Paper trading reconciles simulated fills to the exact FIFO ledger. RAG verifies full snapshot bytes before restoring. The strategy workspace can apply signed reviewer decisions and roll back a prior selection. The order-book workflow validates every frame against the exchange checksum. Live BTC/USD and ETH/USD each supplied a verified snapshot and four updates. Venue data was not retained.
+
+| ID | Review | Tested revision | Python 3.12 tests |
+|---:|---|---|---:|
+| 81 | [Exact cash-only paper execution](https://github.com/iamdpsingh/self-improving-ai-trading-agent/pull/4) | [`bb087bcb44`](https://github.com/iamdpsingh/self-improving-ai-trading-agent/commit/bb087bcb447098cec15133d14d8ba07e8e3198c6) | 133 |
+| 82 | [Signed full database backup recovery](https://github.com/iamdpsingh/advanced-rag-system/pull/3) | [`3e8d35db8b`](https://github.com/iamdpsingh/advanced-rag-system/commit/3e8d35db8b9df6c30988a0cecf02237603faf24a) | 43 |
+| 91 | [Checksum-verified Kraken WebSocket snapshots and updates](https://github.com/iamdpsingh/order-book-visualizer/pull/6) | [`4904c76a42`](https://github.com/iamdpsingh/order-book-visualizer/commit/4904c76a425965cd380b50b175b2075a25e2f078) | 99 |
+| 94 | [Signed paper strategy review, activation and rollback](https://github.com/iamdpsingh/robust-strategy/pull/4) | [`18df54d1ad`](https://github.com/iamdpsingh/robust-strategy/commit/18df54d1adc7188d2a895becc8ac0290fb8c097b) | 88 |
