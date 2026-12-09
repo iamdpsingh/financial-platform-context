@@ -91,3 +91,13 @@ Projects 81–83 require the original audit key for existing databases and a new
 | 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/3) | [`95230c4c6d`](https://github.com/iamdpsingh/risk-model/commit/95230c4c6d5b3875f7fce0f4f61c6c1a406416da) | 81 | 92.20% |
 
 [Project 83's separate bootstrap review](https://github.com/iamdpsingh/autonomous-research-ai-system/pull/2) passed 41 tests, including seeded full-array comparisons. This statistical change has its own revision. The recovery reviews do not establish full provider, research quality or operating acceptance.
+
+## Filing and risk validation reviews
+
+These revisions add styled Item 1A extraction, reviewed local Form 4 import and VaR coverage studies. Their Python 3.12 suites use synthetic evidence. The Form 4 and VaR command examples also ran in their source checkouts. Full acceptance remains open.
+
+| ID | Review | Tested revision | Passed | Coverage | Remaining verification |
+|---|---|---|---:|---:|---|
+| 84 | [10-K Risk-Language Detector](https://github.com/iamdpsingh/10k-risk-language-detector/pull/4) | [`012bcb0844`](https://github.com/iamdpsingh/10k-risk-language-detector/commit/012bcb084403177b6bd6218e365f11eabcce739d) | 78 | 92.68% | Qualify Item 1A extraction and alignment on a reviewed real filing corpus. Add provenance for raw SEC capture and filing selection. |
+| 85 | [Insider-Trade Watcher](https://github.com/iamdpsingh/insider-trade-watcher/pull/4) | [`35a485c8a6`](https://github.com/iamdpsingh/insider-trade-watcher/commit/35a485c8a6f6e053e37115775d151ae8dd1ef11e) | 86 | 90.46% | Qualify original Form 4 imports against real filings and add acquisition provenance and explicit amendment linkage. |
+| 95 | [Risk Model](https://github.com/iamdpsingh/risk-model/pull/4) | [`7f043934ba`](https://github.com/iamdpsingh/risk-model/commit/7f043934ba5b41c46252e9d34cfe87c08d1e7c1a) | 93 | 92.59% | Verify the VaR workflow on independently reconciled frozen portfolio outcomes. Extend validation to exception independence, ES and nonlinear exposure. |

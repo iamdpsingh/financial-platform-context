@@ -129,7 +129,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Qualify SEC raw capture, filing selection, section extraction/alignment and a cited issuer/year review workflow on reviewed layouts.",
+      "next_work": "Qualify Item 1A extraction and alignment on a reviewed real filing corpus. Add provenance for raw SEC capture and filing selection.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/2",
       "review_commit": "b932a9145e06629f0e24f0202e59fb438bf9e2d7",
@@ -139,6 +139,12 @@
         "commit": "7c4cba15cdcc6d15a5b37285b1393c5a18695110",
         "tests_python312": 74,
         "coverage": "92.48%"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/10k-risk-language-detector/pull/4",
+        "tested_commit": "012bcb084403177b6bd6218e365f11eabcce739d",
+        "tests_python312": 78,
+        "coverage": "92.68%"
       }
     },
     {
@@ -168,7 +174,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Implement safe Form4 XML normalization, owner/footnote handling and explicit amendment mapping before source-qualified cluster monitoring.",
+      "next_work": "Qualify original Form 4 imports against real filings and add acquisition provenance and explicit amendment linkage.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/2",
       "review_commit": "51a2eb92a2d97b21e0c9081caadbbf0fb81aa0a5",
@@ -178,6 +184,12 @@
         "commit": "1b301cff26fa1ad56520aa9a6908d34b7eaa78d1",
         "tests_python312": 77,
         "coverage": "93.10%"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/insider-trade-watcher/pull/4",
+        "tested_commit": "35a485c8a6f6e053e37115775d151ae8dd1ef11e",
+        "tests_python312": 86,
+        "coverage": "90.46%"
       }
     },
     {
@@ -578,7 +590,7 @@
         "usable_interfaces_and_documentation": "OPEN",
         "recovery_security_and_operating_qualification": "OPEN"
       },
-      "next_work": "Implement independent risk calibration/coverage backtests, nonlinear/factor/liquidity scope and exact position/valuation reconciliation.",
+      "next_work": "Verify the VaR workflow on independently reconciled frozen portfolio outcomes. Extend validation to exception independence, ES and nonlinear exposure.",
       "new_source_status": "REVIEW_RECORDED",
       "review_url": "https://github.com/iamdpsingh/risk-model/pull/2",
       "review_commit": "74a1d20284ca0d6b580cc71e2f2ffb07de882816",
@@ -588,6 +600,12 @@
         "commit": "95230c4c6d5b3875f7fce0f4f61c6c1a406416da",
         "tests_python312": 81,
         "coverage": "92.20%"
+      },
+      "domain_review": {
+        "url": "https://github.com/iamdpsingh/risk-model/pull/4",
+        "tested_commit": "7f043934ba5b41c46252e9d34cfe87c08d1e7c1a",
+        "tests_python312": 93,
+        "coverage": "92.59%"
       }
     }
   ]
