@@ -206,3 +206,7 @@ Full-project status stays IN PROGRESS. Local commits and executable consumer rec
 ## Standalone identity migration and four quantitative registrations — 2026-12-05
 
 The user clarified independent ownership and required neutral names/publication for all eight existing MDP products, plus four new standalone quantitative products. Current canonical names/URLs, tested pins, setup/implementation states and publication evidence are in the [twelve-project catalog](STANDALONE_PROJECTS.md). The new QSP products are planning/setup repositories with implementation NOT_STARTED. Neutral naming and GitHub publication do not close full advanced-product acceptance or original component/domain integrations. Original 01–83 source/IDs and archived histories remain preserved.
+
+## Standalone-first and free-only direction — 2026-12-09
+
+Complete all **15 standalone projects 81–95**, with proper documentation and their full acceptance evidence, before beginning ArthaVenture. The operating target is local releases using free public sources/free tiers; no paid service is required. Follow [completion order and gaps](docs/planning/standalone-completion-first.md), [free data policy](docs/planning/FREE_DATA_POLICY.md) and [machine completion state](standalone-completion.json). ArthaVenture remains on hold; passing bounded software checks does not close the full standalone requirements.

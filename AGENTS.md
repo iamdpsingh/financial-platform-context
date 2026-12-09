@@ -57,3 +57,11 @@ The user clarified that the eight MDP projects are independent products reusable
 User clarification on 2026-12-05 promotes the twelve neutral standalone products to formal IDs 84–95, preserving MDP/QSP aliases and 01–83. Treat them as full standalone fintech products at the same main scope/registry/roadmap level as 81–83. Read docs/planning/standalone-fintech-projects.md and standalone-fintech-projects.json. Source remains in independent sibling repos; do not copy it into the 01–80 implementation-folder catalog. Project 81 is also included in the current fintech quality work.
 
 The user explicitly prohibits pushes on 2026-12-05, Asia/Kolkata. Keep all current work local, use honest feature-based commits and actual test/source evidence, and defer publication until 2026-12-06 or later. Local pre-push guards enforce the date; never bypass them, force-push or backdate/manufacture commits. This overrides older instructions to push immediately after milestones. Tomorrow's publication must reconcile remotes and only include explicitly prepared, tested work.
+
+## Standalone-first and free-only direction — 2026-12-09
+
+Complete all **15 standalone projects 81–95**, with proper documentation and their full acceptance evidence, before beginning ArthaVenture. The operating target is local releases using free public sources/free tiers; no paid service is required. Follow [completion order and gaps](docs/planning/standalone-completion-first.md), [free data policy](docs/planning/FREE_DATA_POLICY.md) and [machine completion state](standalone-completion.json). ArthaVenture remains on hold; passing bounded software checks does not close the full standalone requirements.
+
+## Pull request workflow
+
+Submit changes through a draft pull request from a topic branch in this repository. Never push directly to the default branch. Include verification results and known gaps in the pull request. Leave merging to the reviewer.
